@@ -8,6 +8,6 @@ Public archetype repositories (CKMs)
 1. The global openEHR CKM, http://www.openehr.org/ckm/
 2. The Norwegian CKM, http://arketyper.no/ckm/
 
-Project knowledge manager, http://104.155.87.223:8080/km/, where GDL guidelines can be viewed and tested online.
+Project knowledge manager, http://ccm.cambiocds.com, where GDL guidelines can be viewed and tested online.
 Currently it's limited to the project team but will be made publicly accessible soon.
 
