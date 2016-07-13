@@ -6,6 +6,12 @@ Feel free to give them a try!
 
 ### Applications
 #### 
+Group                     | Domain          | First Appearance
+------------------------- | --------------- | ----------------
+ShinRa                    | Mako Reactors   | FFVII
+Moogles                   | MogNet          | FFIII
+Vana'diel Chocobo Society | Chocobo Raising | FFXI:TOAU
+
 
 | Name of Guideline| Purpose | Archetypes |
 | -----------|-------------| -------------|
