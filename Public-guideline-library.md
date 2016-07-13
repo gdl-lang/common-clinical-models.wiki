@@ -5,7 +5,7 @@ This page will be used to showcase the clinical models developed for this projec
 Feel free to give them a try! 
 
 ### Applications
-#### [BMI Calculation (EN)](http://104.155.87.223:8080/km/views/execution/Body_Mass_Index_Calculation.v1.dsv?token=426f64795f4d6173735f496e6465785f43616c63756c6174696f6e2e7631:1467985170021:286fde4c31d65d063d4e2b759557d1ea&language=en&expiration=1498918866)
+#### qSOFA [(EN)](http://104.155.103.229:8080/km/views/execution/qSofa.v1.dsv?token=71536f66612e7631:1469035730833:a35c38901dbca28dc4cd26e4f428aeaf&language=en) / [(SV)](http://104.155.103.229:8080/km/views/execution/qSofa.v1.dsv?token=71536f66612e7631:1469035730833:a35c38901dbca28dc4cd26e4f428aeaf&language=sv)
 ## 
 ...
  
