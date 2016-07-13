@@ -5,7 +5,16 @@ This page will be used to showcase the clinical models developed for this projec
 Feel free to give them a try! 
 
 ### Applications
-#### qSOFA ([EN](http://104.155.103.229:8080/km/views/execution/qSofa.v1.dsv?token=71536f66612e7631:1469035730833:a35c38901dbca28dc4cd26e4f428aeaf&language=en))/([SV](http://104.155.103.229:8080/km/views/execution/qSofa.v1.dsv?token=71536f66612e7631:1469035730833:a35c38901dbca28dc4cd26e4f428aeaf&language=sv))
+#### 
+
+| Guideline name | Purpose          | Archetypes |
+| ------------- |:-------------:| -----:|
+| col 3 is      | right-aligned | $1600 |
+| col 2 is      | centered      |   $12 |
+| zebra stripes | are neat      |    $1 |
+
+
+qSOFA ([EN](http://104.155.103.229:8080/km/views/execution/qSofa.v1.dsv?token=71536f66612e7631:1469035730833:a35c38901dbca28dc4cd26e4f428aeaf&language=en))/([SV](http://104.155.103.229:8080/km/views/execution/qSofa.v1.dsv?token=71536f66612e7631:1469035730833:a35c38901dbca28dc4cd26e4f428aeaf&language=sv))
 
 ##
 ...
