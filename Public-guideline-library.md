@@ -108,7 +108,7 @@ This page will be used to showcase the clinical models developed for this projec
 ----------
 <b>qSOFA</b> (quick Sepsis Organ Failure Assessment)
 ####Description
-- qSOFA is an acronym for quick Sepsis Related Organ Failure Assessment. It is used to identify patients with suspected infection who have a greater risk of poor outcome outside of the intensive care unit. qSOFA consists of three criteria: altered mental state (GCS\u003c15), fast respiratory rate (≥22 breaths per min), and low blood pressure (SBP≤100 mmHg). Each criteria is worth one point.
+- qSOFA is an acronym for quick Sepsis Related Organ Failure Assessment. It is used to identify patients with suspected infection who have a greater risk of poor outcome outside of the intensive care unit. qSOFA consists of three criteria: altered mental state (GCS<15), fast respiratory rate (≥22 breaths per min), and low blood pressure (SBP≤100 mmHg). Each criteria is worth one point.
 
 ####Archetype dependencies
 - openEHR-EHR-OBSERVATION.qsofa.v1 (NEW)
