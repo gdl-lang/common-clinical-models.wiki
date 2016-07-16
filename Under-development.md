@@ -2,9 +2,7 @@
 
 This page will keep you up-to-speed with what we're focusing on at the moment.
 
-If you have an idea about a field a field that we have not yet covered - *feel free to let us know!*
-
-Cheers.
+If you have an idea about a field a field that we have not yet covered - **feel free to let us know!**
 
 ###Under development
 -----------
