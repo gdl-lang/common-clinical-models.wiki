@@ -7,7 +7,7 @@ This page will be used to showcase the clinical models developed for this projec
 
 ### <b>Applications</b>
 ----------
-<b>qSOFA</b> (quick Sepsis Organ Failure Assessment)
+<b>qSOFA</b> (quick Sepsis Related Organ Failure Assessment)
 ####Purpose
 - To identify patients with confirmed or suspected infection with high risk for poor outcome outside of the intensive care unit.
 
