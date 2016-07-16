@@ -94,7 +94,7 @@ This page will be used to showcase the clinical models developed for this projec
 - MEWS acts as a 'track and trigger' system (reaction system) that is used to provide an objective indication of the degree of disease in a patient, so that actions can be put in at the right time.
 
 ####Archetype dependencies
-- openEHR-EHR-OBSERVATION.avpu.v1 (Nasjonal IKT CKM)
+- openEHR-EHR-OBSERVATION.avpu.v1 (Norwegian CKM)
 - openEHR-EHR-OBSERVATION.blood_pressure.v1 (openEHR CKM)
 - openEHR-EHR-OBSERVATION.body_temperature.v1 (openEHR CKM)
 - openEHR-EHR-OBSERVATION.urine_output.v1 (NEW)
