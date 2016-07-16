@@ -8,48 +8,12 @@ This page will be used to showcase the clinical models developed for this projec
 ### <b>Applications</b>
 ----------
 <b>qSOFA</b> (quick Sepsis Organ Failure Assessment)
-####- Purpose
- - To identify patients with confirmed or suspected infection with high risk for poor outcome outside of the intensive care unit.
+####Purpose
+- To identify patients with confirmed or suspected infection with high risk for poor outcome outside of the intensive care unit.
 
-####- Archetype dependencies
- - openEHR-EHR-OBSERVATION.qsofa.v1 (NEW)
- - openEHR-EHR-EVALUATION.qsofa_assessment.v1 (NEW)
-
-
-####Launch ([ENG](http://104.155.103.229:8080/km/views/execution/qSofa.v1.dsv?token=71536f66612e7631:1469035730833:a35c38901dbca28dc4cd26e4f428aeaf&language=en))/([SWE](http://104.155.103.229:8080/km/views/execution/qSofa.v1.dsv?token=71536f66612e7631:1469035730833:a35c38901dbca28dc4cd26e4f428aeaf&language=sv))
-
-----------
-<b>qSOFA</b> (quick Sepsis Organ Failure Assessment)
-####- Purpose
- - To identify patients with confirmed or suspected infection with high risk for poor outcome outside of the intensive care unit.
-
-####- Archetype dependencies
- - openEHR-EHR-OBSERVATION.qsofa.v1 (NEW)
- - openEHR-EHR-EVALUATION.qsofa_assessment.v1 (NEW)
-
-
-####Launch ([ENG](http://104.155.103.229:8080/km/views/execution/qSofa.v1.dsv?token=71536f66612e7631:1469035730833:a35c38901dbca28dc4cd26e4f428aeaf&language=en))/([SWE](http://104.155.103.229:8080/km/views/execution/qSofa.v1.dsv?token=71536f66612e7631:1469035730833:a35c38901dbca28dc4cd26e4f428aeaf&language=sv))
-
-----------
-<b>qSOFA</b> (quick Sepsis Organ Failure Assessment)
-####- Purpose
- - To identify patients with confirmed or suspected infection with high risk for poor outcome outside of the intensive care unit.
-
-####- Archetype dependencies
- - openEHR-EHR-OBSERVATION.qsofa.v1 (NEW)
- - openEHR-EHR-EVALUATION.qsofa_assessment.v1 (NEW)
-
-
-####Launch ([ENG](http://104.155.103.229:8080/km/views/execution/qSofa.v1.dsv?token=71536f66612e7631:1469035730833:a35c38901dbca28dc4cd26e4f428aeaf&language=en))/([SWE](http://104.155.103.229:8080/km/views/execution/qSofa.v1.dsv?token=71536f66612e7631:1469035730833:a35c38901dbca28dc4cd26e4f428aeaf&language=sv))
-
-----------
-<b>qSOFA</b> (quick Sepsis Organ Failure Assessment)
-####- Purpose
- - To identify patients with confirmed or suspected infection with high risk for poor outcome outside of the intensive care unit.
-
-####- Archetype dependencies
- - openEHR-EHR-OBSERVATION.qsofa.v1 (NEW)
- - openEHR-EHR-EVALUATION.qsofa_assessment.v1 (NEW)
+####Archetype dependencies
+- openEHR-EHR-OBSERVATION.qsofa.v1 (NEW)
+- openEHR-EHR-EVALUATION.qsofa_assessment.v1 (NEW)
 
 
 ####Launch ([ENG](http://104.155.103.229:8080/km/views/execution/qSofa.v1.dsv?token=71536f66612e7631:1469035730833:a35c38901dbca28dc4cd26e4f428aeaf&language=en))/([SWE](http://104.155.103.229:8080/km/views/execution/qSofa.v1.dsv?token=71536f66612e7631:1469035730833:a35c38901dbca28dc4cd26e4f428aeaf&language=sv))
