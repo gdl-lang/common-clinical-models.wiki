@@ -7,7 +7,7 @@ Feel free to give them a try!
 
 
 ### <b>Applications</b>
-
+<br><br>
 
 <b>qSOFA</b> (quick Sepsis Organ Failure Assessment)
 ####- Purpose
