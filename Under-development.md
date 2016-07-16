@@ -1,8 +1,8 @@
-##What we're currently working on
+##What we're working on
 
-This page will keep you up-to-speed with what we're focusing on at the moment.
+This page will keep you up-to-speed with what we're focused on at the moment.
 
-If you have an idea about a field a field that we have not yet covered - **feel free to let us know!**
+If you have a suggestion about an area that we have not yet covered - **feel free to let us know!**
 
 ###Apps in progress
 -----------
