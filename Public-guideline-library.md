@@ -4,7 +4,7 @@ This page will be used to showcase the clinical models developed for this projec
 
 Feel free to give them a try! 
 
-## Applications
+### Applications
 ----------
 
 <b>qSOFA</b> (quick Sepsis Organ Failure Assessment)
