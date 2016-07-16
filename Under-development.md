@@ -8,6 +8,6 @@ If you have a suggestion about an area that we have not yet covered - **feel fre
 -----------
 ####Centor criteria
 ####NEWS (National Early Warning Score)
-####DFRI (Downton Fall Index)
+####DFRI (Downton Fall Risk Index)
 
 ####... *and more!*
