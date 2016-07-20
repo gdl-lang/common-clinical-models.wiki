@@ -40,7 +40,7 @@ This page will be used to showcase the clinical models developed for this projec
 - openEHR-EHR-OBSERVATION.body_weight.v1 (openEHR CKM)
 - openEHR-EHR-OBSERVATION.height.v1 (openEHR CKM)
 
-####Launch ([ENG](http://104.155.103.229:8080/km/views/execution/qSofa.v1.dsv?token=71536f66612e7631:1469035730833:a35c38901dbca28dc4cd26e4f428aeaf&language=en))/([SWE](http://104.155.103.229:8080/km/views/execution/qSofa.v1.dsv?token=71536f66612e7631:1469035730833:a35c38901dbca28dc4cd26e4f428aeaf&language=sv))
+####Launch ([ENG](http://104.155.103.229:8080/km/views/execution/BSA_Dubois.v1.dsv?token=4253415f4475626f69732e7631:1483228800000:d1ffa155811428c8924176f663ebb004&language=en))/([SWE](http://104.155.103.229:8080/km/views/execution/BSA_Dubois.v1.dsv?token=4253415f4475626f69732e7631:1483228800000:d1ffa155811428c8924176f663ebb004&language=sv))
 
 ----------
 <b>BSA (Mosteller)</b> (Body Surface Area)
@@ -52,7 +52,7 @@ This page will be used to showcase the clinical models developed for this projec
 - openEHR-EHR-OBSERVATION.body_weight.v1 (openEHR CKM)
 - openEHR-EHR-OBSERVATION.height.v1 (openEHR CKM)
 
-####Launch ([ENG](http://104.155.103.229:8080/km/views/execution/qSofa.v1.dsv?token=71536f66612e7631:1469035730833:a35c38901dbca28dc4cd26e4f428aeaf&language=en))/([SWE](http://104.155.103.229:8080/km/views/execution/qSofa.v1.dsv?token=71536f66612e7631:1469035730833:a35c38901dbca28dc4cd26e4f428aeaf&language=sv))
+####Launch ([ENG](http://104.155.103.229:8080/km/views/execution/BSA_Mosteller.v1.dsv?token=4253415f4d6f7374656c6c65722e7631:1483228800000:b3698cbf97e792a5b5e205169aa9f8a6&language=en))/([SWE](http://104.155.103.229:8080/km/views/execution/BSA_Mosteller.v1.dsv?token=4253415f4d6f7374656c6c65722e7631:1483228800000:b3698cbf97e792a5b5e205169aa9f8a6&language=sv))
 
 ----------
 <b>CRB-65</b>
