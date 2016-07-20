@@ -86,7 +86,7 @@ This page will be used to showcase the clinical models developed for this projec
 ####Archetype dependency
 - openEHR-EHR-OBSERVATION.glasgow_coma_scale.v1 (openEHR CKM)
 
-####Launch ([ENG](http://104.155.103.229:8080/km/views/execution/qSofa.v1.dsv?token=71536f66612e7631:1469035730833:a35c38901dbca28dc4cd26e4f428aeaf&language=en))/([SWE](http://104.155.103.229:8080/km/views/execution/qSofa.v1.dsv?token=71536f66612e7631:1469035730833:a35c38901dbca28dc4cd26e4f428aeaf&language=sv))
+####Launch ([ENG](http://104.155.103.229:8080/km/views/execution/GCS.v1.dsv?token=4743532e7631:1483228800000:dbfd10e69d85ab238d29f690123a36a6&language=en))/([SWE](http://104.155.103.229:8080/km/views/execution/GCS.v1.dsv?token=4743532e7631:1483228800000:dbfd10e69d85ab238d29f690123a36a6&language=sv))
 
 ----------
 <b>MEWS</b> (Modified Early Warning Score)
@@ -103,7 +103,7 @@ This page will be used to showcase the clinical models developed for this projec
 - openEHR-EHR-OBSERVATION.respiration.v1 (openEHR CKM)
 
 
-####Launch ([ENG](http://104.155.103.229:8080/km/views/execution/qSofa.v1.dsv?token=71536f66612e7631:1469035730833:a35c38901dbca28dc4cd26e4f428aeaf&language=en))/([SWE](http://104.155.103.229:8080/km/views/execution/qSofa.v1.dsv?token=71536f66612e7631:1469035730833:a35c38901dbca28dc4cd26e4f428aeaf&language=sv))
+####Launch ([ENG](http://104.155.103.229:8080/km/views/execution/MEWS.v1.dsv?token=4d4557532e7631:1483228800000:ab2ed3b226ae43f6c9f7c0109d1da289&language=en))/([SWE](http://104.155.103.229:8080/km/views/execution/MEWS.v1.dsv?token=4d4557532e7631:1483228800000:ab2ed3b226ae43f6c9f7c0109d1da289&language=sv))
 
 ----------
 <b>qSOFA</b> (quick Sepsis Organ Failure Assessment)
@@ -126,7 +126,7 @@ This page will be used to showcase the clinical models developed for this projec
 - openEHR-EHR-EVALUATION.roag_assessment.v1 (NEW)
 
 
-####Launch ([ENG](http://104.155.103.229:8080/km/views/execution/qSofa.v1.dsv?token=71536f66612e7631:1469035730833:a35c38901dbca28dc4cd26e4f428aeaf&language=en))/([SWE](http://104.155.103.229:8080/km/views/execution/qSofa.v1.dsv?token=71536f66612e7631:1469035730833:a35c38901dbca28dc4cd26e4f428aeaf&language=sv))
+####Launch ([ENG](http://104.155.103.229:8080/km/views/execution/ROAG.v1.dsv?token=524f41472e7631:1483228800000:611073d7e0d938ecc03902634bd282a3&language=en))/([SWE](http://104.155.103.229:8080/km/views/execution/ROAG.v1.dsv?token=524f41472e7631:1483228800000:611073d7e0d938ecc03902634bd282a3&language=sv))
 
 ----------
 <b>Wells’ Criteria for DVT</b>
@@ -137,6 +137,6 @@ This page will be used to showcase the clinical models developed for this projec
 ####Archetype dependency
 - openEHR-EHR-OBSERVATION.wells_criteria_dvt.v1 (NEW)
 
-####Launch ([ENG](http://104.155.103.229:8080/km/views/execution/qSofa.v1.dsv?token=71536f66612e7631:1469035730833:a35c38901dbca28dc4cd26e4f428aeaf&language=en))/([SWE](http://104.155.103.229:8080/km/views/execution/qSofa.v1.dsv?token=71536f66612e7631:1469035730833:a35c38901dbca28dc4cd26e4f428aeaf&language=sv))
+####Launch ([ENG](http://104.155.103.229:8080/km/views/execution/Wells_DVT.v1.dsv?token=57656c6c735f4456542e7631:1483228800000:620cbe8fb761df7cc2f5980d04849b4c&language=en))/([SWE](http://104.155.103.229:8080/km/views/execution/Wells_DVT.v1.dsv?token=57656c6c735f4456542e7631:1483228800000:620cbe8fb761df7cc2f5980d04849b4c&language=sv))
 
 ----------
