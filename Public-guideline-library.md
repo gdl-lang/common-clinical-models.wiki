@@ -64,7 +64,7 @@ This page will be used to showcase the clinical models developed for this projec
 - openEHR-EHR-EVALUATION.crb_65_assessment.v1 (NEW)
 - openEHR-EHR-OBSERVATION.crb_65_questionnaire.v1 (NEW)
 
-####Launch ([ENG](http://104.155.103.229:8080/km/views/execution/qSofa.v1.dsv?token=71536f66612e7631:1469035730833:a35c38901dbca28dc4cd26e4f428aeaf&language=en))/([SWE](http://104.155.103.229:8080/km/views/execution/qSofa.v1.dsv?token=71536f66612e7631:1469035730833:a35c38901dbca28dc4cd26e4f428aeaf&language=sv))
+####Launch ([ENG](http://104.155.103.229:8080/km/views/execution/CRB-65.v1.dsv?token=4352422d36352e7631:1483228800000:27b95f16bb268440f0eca39f962e7a24&language=en))/([SWE](http://104.155.103.229:8080/km/views/execution/CRB-65.v1.dsv?token=4352422d36352e7631:1483228800000:27b95f16bb268440f0eca39f962e7a24&language=sv))
 
 ----------
 <b>CURB-65</b>
@@ -76,7 +76,7 @@ This page will be used to showcase the clinical models developed for this projec
 - openEHR-EHR-EVALUATION.curb_65_assessment.v1 (NEW)
 - openEHR-EHR-OBSERVATION.curb_65_questionnaire.v1 (NEW)
 
-####Launch ([ENG](http://104.155.103.229:8080/km/views/execution/qSofa.v1.dsv?token=71536f66612e7631:1469035730833:a35c38901dbca28dc4cd26e4f428aeaf&language=en))/([SWE](http://104.155.103.229:8080/km/views/execution/qSofa.v1.dsv?token=71536f66612e7631:1469035730833:a35c38901dbca28dc4cd26e4f428aeaf&language=sv))
+####Launch ([ENG](http://104.155.103.229:8080/km/views/execution/CURB-65.v1.dsv?token=435552422d36352e7631:1483228800000:96e6b1c40ae73632ace1c4ea39f50308&language=en))/([SWE](http://104.155.103.229:8080/km/views/execution/CURB-65.v1.dsv?token=435552422d36352e7631:1483228800000:96e6b1c40ae73632ace1c4ea39f50308&language=sv))
 
 ----------
 <b>GCS</b> (Glasgow Coma Scale)
