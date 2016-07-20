@@ -28,7 +28,7 @@ This page will be used to showcase the clinical models developed for this projec
 - openEHR-EHR-OBSERVATION.height.v1 (openEHR CKM)
 
 
-####Launch ([ENG](http://104.155.103.229:8080/km/views/execution/qSofa.v1.dsv?token=71536f66612e7631:1469035730833:a35c38901dbca28dc4cd26e4f428aeaf&language=en))/([SWE](http://104.155.103.229:8080/km/views/execution/qSofa.v1.dsv?token=71536f66612e7631:1469035730833:a35c38901dbca28dc4cd26e4f428aeaf&language=sv))
+####Launch ([ENG](http://104.155.103.229:8080/km/views/execution/BMI.v1.dsv?token=424d492e7631:1483228800000:951f2c316b5b370c12a7a790d9e854a3&language=en))/([SWE](http://104.155.103.229:8080/km/views/execution/BMI.v1.dsv?token=424d492e7631:1483228800000:951f2c316b5b370c12a7a790d9e854a3&language=sv))
 
 ----------
 <b>BSA (Dubois)</b> (Body Surface Area)
