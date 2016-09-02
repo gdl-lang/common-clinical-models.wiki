@@ -27,8 +27,7 @@ This page will be used to showcase the clinical models developed for this projec
 - openEHR-EHR-OBSERVATION.apgar.v1 (openEHR CKM)
 
 
-####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/Apgar.v1.dsv?token=41706761722e7631:1514678400000:00feb8aef9ac627d547ff33dfb53eb1e&language=en
-))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/Apgar.v1.dsv?token=41706761722e7631:1514678400000:00feb8aef9ac627d547ff33dfb53eb1e&language=sv))
+####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/Apgar.v1.dsv?token=41706761722e7631:1514678400000:00feb8aef9ac627d547ff33dfb53eb1e&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/Apgar.v1.dsv?token=41706761722e7631:1514678400000:00feb8aef9ac627d547ff33dfb53eb1e&language=sv))
 
 ----------
 <b>BMI</b> (Body Mass Index)
