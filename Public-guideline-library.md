@@ -114,7 +114,7 @@ This page will be used to showcase the clinical models developed for this projec
 - openEHR-EHR-OBSERVATION.qsofa.v1 (NEW)
 - openEHR-EHR-EVALUATION.qsofa_assessment.v1 (NEW)
 
-####Launch ([ENG](http://104.155.103.229:8080/km/views/execution/qSOFA.v1.dsv?token=71534f46412e7631:1483228800000:cc8fc3afdbbf9ade590aa534834b1d19&language=en))/([SWE](http://104.155.103.229:8080/km/views/execution/qSOFA.v1.dsv?token=71534f46412e7631:1483228800000:cc8fc3afdbbf9ade590aa534834b1d19&language=sv))
+####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/qSOFA.v1.dsv?token=71534f46412e7631:1514678400000:50094ad208b82300f369ba74f2f217bf&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/qSOFA.v1.dsv?token=71534f46412e7631:1514678400000:50094ad208b82300f369ba74f2f217bf&language=sv))
 
 ----------
 <b>ROAG</b> (Revised Oral Assessment Guide)
