@@ -40,8 +40,7 @@ This page will be used to showcase the clinical models developed for this projec
 - openEHR-EHR-OBSERVATION.height.v1 (openEHR CKM)
 
 
-####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/BMI.v1.dsv?token=424d492e7631:1514678400000:2f41ad7a3c01199005f1c2b281c4f5a5&language=en
-))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/BMI.v1.dsv?token=424d492e7631:1514678400000:2f41ad7a3c01199005f1c2b281c4f5a5&language=sv))
+####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/BMI.v1.dsv?token=424d492e7631:1514678400000:2f41ad7a3c01199005f1c2b281c4f5a5&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/BMI.v1.dsv?token=424d492e7631:1514678400000:2f41ad7a3c01199005f1c2b281c4f5a5&language=sv))
 
 ----------
 <b>BSA (Dubois)</b> (Body Surface Area)
@@ -66,8 +65,7 @@ This page will be used to showcase the clinical models developed for this projec
 - openEHR-EHR-OBSERVATION.body_weight.v1 (openEHR CKM)
 - openEHR-EHR-OBSERVATION.height.v1 (openEHR CKM)
 
-####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/BSA_Mosteller.v1.dsv?token=4253415f4d6f7374656c6c65722e7631:1514678400000:6599ad65c9562cc4c8d9618d1232e058&language=en
-))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/BSA_Mosteller.v1.dsv?token=4253415f4d6f7374656c6c65722e7631:1514678400000:6599ad65c9562cc4c8d9618d1232e058&language=sv))
+####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/BSA_Mosteller.v1.dsv?token=4253415f4d6f7374656c6c65722e7631:1514678400000:6599ad65c9562cc4c8d9618d1232e058&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/BSA_Mosteller.v1.dsv?token=4253415f4d6f7374656c6c65722e7631:1514678400000:6599ad65c9562cc4c8d9618d1232e058&language=sv))
 
 ----------
 <b>CRB-65</b>
