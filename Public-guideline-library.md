@@ -52,8 +52,7 @@ This page will be used to showcase the clinical models developed for this projec
 - openEHR-EHR-OBSERVATION.body_weight.v1 (openEHR CKM)
 - openEHR-EHR-OBSERVATION.height.v1 (openEHR CKM)
 
-####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/BSA_Dubois.v1.dsv?token=4253415f4475626f69732e7631:1514678400000:5f37b9d916bd6ec95cac1d8a6bce53b8&language=en
-))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/BSA_Dubois.v1.dsv?token=4253415f4475626f69732e7631:1514678400000:5f37b9d916bd6ec95cac1d8a6bce53b8&language=sv))
+####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/BSA_Dubois.v1.dsv?token=4253415f4475626f69732e7631:1514678400000:5f37b9d916bd6ec95cac1d8a6bce53b8&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/BSA_Dubois.v1.dsv?token=4253415f4475626f69732e7631:1514678400000:5f37b9d916bd6ec95cac1d8a6bce53b8&language=sv))
 
 ----------
 <b>BSA (Mosteller)</b> (Body Surface Area)
