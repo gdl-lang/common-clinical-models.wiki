@@ -7,6 +7,18 @@ This page will be used to showcase the clinical models developed for this projec
 
 ### <b>Applications</b>
 ----------
+<b>AIR Score</b>
+####Description
+- Scale used to determine the prognosis of patients presenting with suspected acute appendicitis. 
+
+####Archetype dependency
+- openEHR-EHR-OBSERVATION.air_score.v1 (NEW)
+- openEHR-EHR-EVALUATION.air_score_assessment.v1 (NEW)
+
+
+####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/AIR.v1.dsv?token=4149522e7631:1514678400000:4000ee37eb614b52f154fcac0affb8d6&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/AIR.v1.dsv?token=4149522e7631:1514678400000:4000ee37eb614b52f154fcac0affb8d6&language=sv))
+
+----------
 <b>Apgar Score</b>
 ####Description
 - Calculation of the Apgar score as a simple, repeatable method to document the state of the newborn infant immediately after birth. The clinical score is derived from assessment of respiratory effort, heart rate, reflex irritability, muscle tone and skin colour.
@@ -15,7 +27,8 @@ This page will be used to showcase the clinical models developed for this projec
 - openEHR-EHR-OBSERVATION.apgar.v1 (openEHR CKM)
 
 
-####Launch ([ENG](http://104.155.103.229:8080/km/views/execution/Apgar.v1.dsv?token=41706761722e7631:1483228800000:2b9e57158388b3c8926b15b2a49c1a28&language=en))/([SWE](http://104.155.103.229:8080/km/views/execution/Apgar.v1.dsv?token=41706761722e7631:1483228800000:2b9e57158388b3c8926b15b2a49c1a28&language=sv))
+####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/Apgar.v1.dsv?token=41706761722e7631:1514678400000:00feb8aef9ac627d547ff33dfb53eb1e&language=en
+))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/Apgar.v1.dsv?token=41706761722e7631:1514678400000:00feb8aef9ac627d547ff33dfb53eb1e&language=sv))
 
 ----------
 <b>BMI</b> (Body Mass Index)
@@ -28,7 +41,8 @@ This page will be used to showcase the clinical models developed for this projec
 - openEHR-EHR-OBSERVATION.height.v1 (openEHR CKM)
 
 
-####Launch ([ENG](http://104.155.103.229:8080/km/views/execution/BMI.v1.dsv?token=424d492e7631:1483228800000:951f2c316b5b370c12a7a790d9e854a3&language=en))/([SWE](http://104.155.103.229:8080/km/views/execution/BMI.v1.dsv?token=424d492e7631:1483228800000:951f2c316b5b370c12a7a790d9e854a3&language=sv))
+####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/BMI.v1.dsv?token=424d492e7631:1514678400000:2f41ad7a3c01199005f1c2b281c4f5a5&language=en
+))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/BMI.v1.dsv?token=424d492e7631:1514678400000:2f41ad7a3c01199005f1c2b281c4f5a5&language=sv))
 
 ----------
 <b>BSA (Dubois)</b> (Body Surface Area)
@@ -40,7 +54,8 @@ This page will be used to showcase the clinical models developed for this projec
 - openEHR-EHR-OBSERVATION.body_weight.v1 (openEHR CKM)
 - openEHR-EHR-OBSERVATION.height.v1 (openEHR CKM)
 
-####Launch ([ENG](http://104.155.103.229:8080/km/views/execution/BSA_Dubois.v1.dsv?token=4253415f4475626f69732e7631:1483228800000:d1ffa155811428c8924176f663ebb004&language=en))/([SWE](http://104.155.103.229:8080/km/views/execution/BSA_Dubois.v1.dsv?token=4253415f4475626f69732e7631:1483228800000:d1ffa155811428c8924176f663ebb004&language=sv))
+####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/BSA_Dubois.v1.dsv?token=4253415f4475626f69732e7631:1514678400000:5f37b9d916bd6ec95cac1d8a6bce53b8&language=en
+))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/BSA_Dubois.v1.dsv?token=4253415f4475626f69732e7631:1514678400000:5f37b9d916bd6ec95cac1d8a6bce53b8&language=sv))
 
 ----------
 <b>BSA (Mosteller)</b> (Body Surface Area)
@@ -52,7 +67,8 @@ This page will be used to showcase the clinical models developed for this projec
 - openEHR-EHR-OBSERVATION.body_weight.v1 (openEHR CKM)
 - openEHR-EHR-OBSERVATION.height.v1 (openEHR CKM)
 
-####Launch ([ENG](http://104.155.103.229:8080/km/views/execution/BSA_Mosteller.v1.dsv?token=4253415f4d6f7374656c6c65722e7631:1483228800000:b3698cbf97e792a5b5e205169aa9f8a6&language=en))/([SWE](http://104.155.103.229:8080/km/views/execution/BSA_Mosteller.v1.dsv?token=4253415f4d6f7374656c6c65722e7631:1483228800000:b3698cbf97e792a5b5e205169aa9f8a6&language=sv))
+####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/BSA_Mosteller.v1.dsv?token=4253415f4d6f7374656c6c65722e7631:1514678400000:6599ad65c9562cc4c8d9618d1232e058&language=en
+))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/BSA_Mosteller.v1.dsv?token=4253415f4d6f7374656c6c65722e7631:1514678400000:6599ad65c9562cc4c8d9618d1232e058&language=sv))
 
 ----------
 <b>CRB-65</b>
