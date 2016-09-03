@@ -67,7 +67,7 @@ This page will be used to showcase the clinical models developed for this projec
 ####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/BSA_Mosteller.v1.dsv?token=4253415f4d6f7374656c6c65722e7631:1514678400000:6599ad65c9562cc4c8d9618d1232e058&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/BSA_Mosteller.v1.dsv?token=4253415f4d6f7374656c6c65722e7631:1514678400000:6599ad65c9562cc4c8d9618d1232e058&language=sv))
 
 ----------
-<b>Centor Criteria</b>
+<b>The Centor Criteria</b>
 ####Description
 - The Centor Criteria is a scoring system used to aid clinical assessment in determining value of testing and treatment in patients presenting with a sore throat. It consists of several factors, each contributing points to the total score generating a recommendation; (absence of) Cough (0-1), Swollen/tender anterior cervical nodes (0-1), Temperature >38° (0-1), Tonsillar exudate or swelling and  Age range 45+ (-1), 15-44 (0), 3-14 (1).
 
@@ -135,6 +135,7 @@ This page will be used to showcase the clinical models developed for this projec
 <b>Glomerular Filtration Rate (CKD-EPI)</b>
 ####Description
 - Calculation of glomerular filtration rate (GFR) to asssess renal function using the CKD-EPI equation.
+
 ####Archetype dependencies
 - openEHR-EHR-OBSERVATION.basic_demographic.v1 (NEW)
 - openEHR-EHR-OBSERVATION.estimated_glomerular_filtration_rate.v1 (openEHR CKM)
