@@ -145,6 +145,22 @@ This page will be used to showcase the clinical models developed for this projec
 ####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/GFR_CKD-EPI.v1.dsv?token=4746525f434b442d4550492e7631:1514678400000:1e105fbf3d46bed78f2a0852959a0374&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/GFR_CKD-EPI.v1.dsv?token=4746525f434b442d4550492e7631:1514678400000:1e105fbf3d46bed78f2a0852959a0374&language=sv))
 
 ----------
+<b>Glomerular Filtration Rate (Cockcroft-Gault)</b>
+####Description
+- Calculation of the estimated glomerular filtration rate based on serum creatine lab test result according to the Cockcroft-Gault formula.
+
+####Archetype dependencies
+- openEHR-EHR-OBSERVATION.basic_demographic.v1 (NEW)
+- openEHR-EHR-OBSERVATION.body_weight.v1 (openEHR CKM)
+- openEHR-EHR-OBSERVATION.estimated_glomerular_filtration_rate.v1 (openEHR CKM)
+- openEHR-EHR-OBSERVATION.height.v1 (openEHR CKM)
+- openEHR-EHR-OBSERVATION.lab_test-urea_and_electrolytes.v1 (openEHR CKM)
+- openEHR-EHR-EVALUATION.stages_chronic_kidney_disease.v1 (NEW)
+
+####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/GFR_Cockcroft-Gault.v1.dsv?token=4746525f436f636b63726f66742d4761756c742e7631:1514678400000:af05fe19524f8e50828025a058ae4ce4&language=en
+))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/GFR_Cockcroft-Gault.v1.dsv?token=4746525f436f636b63726f66742d4761756c742e7631:1514678400000:af05fe19524f8e50828025a058ae4ce4&language=sv))
+
+----------
 <b>MEWS</b> (Modified Early Warning Score)
 ####Description
 - MEWS acts as a 'track and trigger' system (reaction system) that is used to provide an objective indication of the degree of disease in a patient, so that actions can be put in at the right time.
@@ -173,9 +189,21 @@ This page will be used to showcase the clinical models developed for this projec
 ####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/qSOFA.v1.dsv?token=71534f46412e7631:1514678400000:50094ad208b82300f369ba74f2f217bf&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/qSOFA.v1.dsv?token=71534f46412e7631:1514678400000:50094ad208b82300f369ba74f2f217bf&language=sv))
 
 ----------
+<b>The RAPS Scale</b> (Risk Assessment Pressure Sore)
+####Description
+- The RAPS scale is a risk assessment scale for predicting pressure sore development. The RAPS scale may be useful in clinical practice for patients undergoing treatment in medical wards and wards for infectious diseases.
+
+####Archetype dependencies
+- openEHR-EHR-OBSERVATION.raps_scale.v1 (NEW)
+- openEHR-EHR-EVALUATION.raps_scale_assessment.v1 (NEW)
+
+
+####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/RAPS.v1.dsv?token=524150532e7631:1514678400000:cc4eb02f5a09d46caa79168f20fa192e&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/RAPS.v1.dsv?token=524150532e7631:1514678400000:cc4eb02f5a09d46caa79168f20fa192e&language=sv))
+
+----------
 <b>ROAG</b> (Revised Oral Assessment Guide)
 ####Description
-- ROAG is used to document oral health in nine areas: voice, lips, oral mucosa, tongue, gums, teeth, saliva, swallowing, and presence of any prostheses or implants
+- ROAG is used to document oral health in nine areas: voice, lips, oral mucosa, tongue, gums, teeth, saliva, swallowing, and presence of any prostheses or implants.
 
 ####Archetype dependencies
 - openEHR-EHR-OBSERVATION.roag.v1 (NEW)
