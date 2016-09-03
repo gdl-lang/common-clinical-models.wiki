@@ -97,7 +97,7 @@ This page will be used to showcase the clinical models developed for this projec
 - openEHR-EHR-EVALUATION.crb_65_assessment.v1 (NEW)
 - openEHR-EHR-OBSERVATION.crb_65_questionnaire.v1 (NEW)
 
-####Launch ([ENG](http://104.155.103.229:8080/km/views/execution/CRB-65.v1.dsv?token=4352422d36352e7631:1483228800000:27b95f16bb268440f0eca39f962e7a24&language=en))/([SWE](http://104.155.103.229:8080/km/views/execution/CRB-65.v1.dsv?token=4352422d36352e7631:1483228800000:27b95f16bb268440f0eca39f962e7a24&language=sv))
+####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/CRB-65.v1.dsv?token=4352422d36352e7631:1514678400000:43d15834deb9d6b1212820c886c0f919&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/CRB-65.v1.dsv?token=4352422d36352e7631:1514678400000:43d15834deb9d6b1212820c886c0f919&language=sv))
 
 ----------
 <b>CURB-65</b>
@@ -109,7 +109,7 @@ This page will be used to showcase the clinical models developed for this projec
 - openEHR-EHR-EVALUATION.curb_65_assessment.v1 (NEW)
 - openEHR-EHR-OBSERVATION.curb_65_questionnaire.v1 (NEW)
 
-####Launch ([ENG](http://104.155.103.229:8080/km/views/execution/CURB-65.v1.dsv?token=435552422d36352e7631:1483228800000:96e6b1c40ae73632ace1c4ea39f50308&language=en))/([SWE](http://104.155.103.229:8080/km/views/execution/CURB-65.v1.dsv?token=435552422d36352e7631:1483228800000:96e6b1c40ae73632ace1c4ea39f50308&language=sv))
+####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/CURB-65.v1.dsv?token=435552422d36352e7631:1514678400000:cb26a6686ffc64a28a3fae499f571d3b&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/CURB-65.v1.dsv?token=435552422d36352e7631:1514678400000:cb26a6686ffc64a28a3fae499f571d3b&language=sv))
 
 ----------
 <b>GCS</b> (Glasgow Coma Scale)
@@ -119,7 +119,7 @@ This page will be used to showcase the clinical models developed for this projec
 ####Archetype dependency
 - openEHR-EHR-OBSERVATION.glasgow_coma_scale.v1 (openEHR CKM)
 
-####Launch ([ENG](http://104.155.103.229:8080/km/views/execution/GCS.v1.dsv?token=4743532e7631:1483228800000:dbfd10e69d85ab238d29f690123a36a6&language=en))/([SWE](http://104.155.103.229:8080/km/views/execution/GCS.v1.dsv?token=4743532e7631:1483228800000:dbfd10e69d85ab238d29f690123a36a6&language=sv))
+####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/GCS.v1.dsv?token=4743532e7631:1514678400000:8c150223ef6e2b2af35e3abf28d2f0a9&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/GCS.v1.dsv?token=4743532e7631:1514678400000:8c150223ef6e2b2af35e3abf28d2f0a9&language=sv))
 
 ----------
 <b>MEWS</b> (Modified Early Warning Score)
@@ -136,7 +136,7 @@ This page will be used to showcase the clinical models developed for this projec
 - openEHR-EHR-OBSERVATION.respiration.v1 (openEHR CKM)
 
 
-####Launch ([ENG](http://104.155.103.229:8080/km/views/execution/MEWS.v1.dsv?token=4d4557532e7631:1483228800000:ab2ed3b226ae43f6c9f7c0109d1da289&language=en))/([SWE](http://104.155.103.229:8080/km/views/execution/MEWS.v1.dsv?token=4d4557532e7631:1483228800000:ab2ed3b226ae43f6c9f7c0109d1da289&language=sv))
+####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/MEWS.v1.dsv?token=4d4557532e7631:1514678400000:1db139a03127b80da688132bd3091c1b&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/MEWS.v1.dsv?token=4d4557532e7631:1514678400000:1db139a03127b80da688132bd3091c1b&language=sv))
 
 ----------
 <b>qSOFA</b> (quick Sepsis Organ Failure Assessment)
@@ -159,7 +159,7 @@ This page will be used to showcase the clinical models developed for this projec
 - openEHR-EHR-EVALUATION.roag_assessment.v1 (NEW)
 
 
-####Launch ([ENG](http://104.155.103.229:8080/km/views/execution/ROAG.v1.dsv?token=524f41472e7631:1483228800000:611073d7e0d938ecc03902634bd282a3&language=en))/([SWE](http://104.155.103.229:8080/km/views/execution/ROAG.v1.dsv?token=524f41472e7631:1483228800000:611073d7e0d938ecc03902634bd282a3&language=sv))
+####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/ROAG.v1.dsv?token=524f41472e7631:1514678400000:b0b87f5ad25a1699b3b70c8ce3f0c1e3&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/ROAG.v1.dsv?token=524f41472e7631:1514678400000:b0b87f5ad25a1699b3b70c8ce3f0c1e3&language=sv))
 
 ----------
 <b>Wells’ Criteria for DVT</b>
@@ -170,6 +170,6 @@ This page will be used to showcase the clinical models developed for this projec
 ####Archetype dependency
 - openEHR-EHR-OBSERVATION.wells_criteria_dvt.v1 (NEW)
 
-####Launch ([ENG](http://104.155.103.229:8080/km/views/execution/Wells_DVT.v1.dsv?token=57656c6c735f4456542e7631:1483228800000:620cbe8fb761df7cc2f5980d04849b4c&language=en))/([SWE](http://104.155.103.229:8080/km/views/execution/Wells_DVT.v1.dsv?token=57656c6c735f4456542e7631:1483228800000:620cbe8fb761df7cc2f5980d04849b4c&language=sv))
+####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/Wells_DVT.v1.dsv?token=57656c6c735f4456542e7631:1514678400000:ac786fd99ac33814364e7e7d41580d58&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/Wells_DVT.v1.dsv?token=57656c6c735f4456542e7631:1514678400000:ac786fd99ac33814364e7e7d41580d58&language=sv))
 
 ----------
