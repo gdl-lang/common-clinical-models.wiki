@@ -7,7 +7,7 @@ This page will be used to showcase the clinical models developed for this projec
 
 ### <b>Applications</b>
 ----------
-<b>AIR Score</b>
+<b>AIR Score</b> (Appendicitis Inflammatory Response Score)
 ####Description
 - Scale used to determine the prognosis of patients presenting with suspected acute appendicitis. 
 
@@ -112,6 +112,16 @@ This page will be used to showcase the clinical models developed for this projec
 ####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/CURB-65.v1.dsv?token=435552422d36352e7631:1514678400000:cb26a6686ffc64a28a3fae499f571d3b&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/CURB-65.v1.dsv?token=435552422d36352e7631:1514678400000:cb26a6686ffc64a28a3fae499f571d3b&language=sv))
 
 ----------
+<b>DFRI</b> (Downton Fall Risk Index)
+####Description
+- Downton Fall Risk Index is an established instrument that has been used for a long time and in different types of care. It is important to not only focus on the total score. Points in different areas provide important information about risk areas where appropriate actions should be taken. The risk factors are added together for a total of 0-11, where three or more points indicate a high risk of falling.
+
+####Archetype dependencies
+- openEHR-EHR-OBSERVATION.downton_fall_risk_index.v1 (NEW)
+
+####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/DFRI.v1.dsv?token=444652492e7631:1514678400000:f09b2176f61f5f4152e4b08ce3a4f7f4&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/DFRI.v1.dsv?token=444652492e7631:1514678400000:f09b2176f61f5f4152e4b08ce3a4f7f4&language=sv))
+
+----------
 <b>GCS</b> (Glasgow Coma Scale)
 ####Description
 - Fifteen point scale used to assess impairment of consciousness in response to defined stimuli.
@@ -120,6 +130,18 @@ This page will be used to showcase the clinical models developed for this projec
 - openEHR-EHR-OBSERVATION.glasgow_coma_scale.v1 (openEHR CKM)
 
 ####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/GCS.v1.dsv?token=4743532e7631:1514678400000:8c150223ef6e2b2af35e3abf28d2f0a9&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/GCS.v1.dsv?token=4743532e7631:1514678400000:8c150223ef6e2b2af35e3abf28d2f0a9&language=sv))
+
+----------
+<b>Glomerular Filtration Rate (CKD-EPI)</b>
+####Description
+- Calculation of glomerular filtration rate (GFR) to asssess renal function using the CKD-EPI equation.
+####Archetype dependencies
+- openEHR-EHR-OBSERVATION.basic_demographic.v1 (NEW)
+- openEHR-EHR-OBSERVATION.estimated_glomerular_filtration_rate.v1 (openEHR CKM)
+- openEHR-EHR-OBSERVATION.lab_test-urea_and_electrolytes.v1 (openEHR CKM)
+- openEHR-EHR-EVALUATION.stages_chronic_kidney_disease.v1 (NEW)
+
+####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/GFR_CKD-EPI.v1.dsv?token=4746525f434b442d4550492e7631:1514678400000:1e105fbf3d46bed78f2a0852959a0374&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/GFR_CKD-EPI.v1.dsv?token=4746525f434b442d4550492e7631:1514678400000:1e105fbf3d46bed78f2a0852959a0374&language=sv))
 
 ----------
 <b>MEWS</b> (Modified Early Warning Score)
