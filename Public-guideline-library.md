@@ -157,8 +157,7 @@ This page will be used to showcase the clinical models developed for this projec
 - openEHR-EHR-OBSERVATION.lab_test-urea_and_electrolytes.v1 (openEHR CKM)
 - openEHR-EHR-EVALUATION.stages_chronic_kidney_disease.v1 (NEW)
 
-####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/GFR_Cockcroft-Gault.v1.dsv?token=4746525f436f636b63726f66742d4761756c742e7631:1514678400000:af05fe19524f8e50828025a058ae4ce4&language=en
-))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/GFR_Cockcroft-Gault.v1.dsv?token=4746525f436f636b63726f66742d4761756c742e7631:1514678400000:af05fe19524f8e50828025a058ae4ce4&language=sv))
+####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/GFR_Cockcroft-Gault.v1.dsv?token=4746525f436f636b63726f66742d4761756c742e7631:1514678400000:af05fe19524f8e50828025a058ae4ce4&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/GFR_Cockcroft-Gault.v1.dsv?token=4746525f436f636b63726f66742d4761756c742e7631:1514678400000:af05fe19524f8e50828025a058ae4ce4&language=sv))
 
 ----------
 <b>MEWS</b> (Modified Early Warning Score)
