@@ -199,6 +199,21 @@ This page will be used to showcase the clinical models developed for this projec
 ####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/MEWS.v1.dsv?token=4d4557532e7631:1514678400000:1db139a03127b80da688132bd3091c1b&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/MEWS.v1.dsv?token=4d4557532e7631:1514678400000:1db139a03127b80da688132bd3091c1b&language=sv))
 
 ----------
+<b>MNA</b> (Mini Nutritional Assessment)
+####Description
+- The Mini Nutritional Assessment (MNA) is a risk assessment tool for malnutrition. The tool is validated to help detect geriatric patients age 65 and above who are malnourished or at risk of developing malnutrition.
+
+####Archetype dependencies
+- openEHR-EHR-OBSERVATION.body_mass_index.v1 (openEHR CKM)
+- openEHR-EHR-OBSERVATION.body_weight.v1 (openEHR CKM)
+- openEHR-EHR-OBSERVATION.height.v1 (openEHR CKM)
+- openEHR-EHR-OBSERVATION.mini_nutritional_assessment.v1 (NEW)
+
+
+####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/MNA.v1.dsv?token=4d4e412e7631:1514678400000:302800f32aa7d78781f2e76214df0c07&language=en
+))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/MNA.v1.dsv?token=4d4e412e7631:1514678400000:302800f32aa7d78781f2e76214df0c07&language=sv))
+
+----------
 <b>MNS</b> (Modified Norton Scale)
 ####Description
 - The Norton scale was devised in 1960 as an additive scale to facilitate the prediction and prevention of pressure sore development.
