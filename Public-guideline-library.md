@@ -160,6 +160,29 @@ This page will be used to showcase the clinical models developed for this projec
 ####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/GFR_Cockcroft-Gault.v1.dsv?token=4746525f436f636b63726f66742d4761756c742e7631:1514678400000:af05fe19524f8e50828025a058ae4ce4&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/GFR_Cockcroft-Gault.v1.dsv?token=4746525f436f636b63726f66742d4761756c742e7631:1514678400000:af05fe19524f8e50828025a058ae4ce4&language=sv))
 
 ----------
+<b>MADRS</b> (Montgomery Åsberg Depression Rating Scale)
+####Description
+- The purpose of the test is to give a detailed assessment of a patients current state of mind, that can be used as a tool to evaluate depression and suicidal tendencies. The rating should be based on a clinical interview moving from broadly phrased questions about symptoms to more detailed ones which allow a precise rating of severity. The interviewer must decide whether the rating lies on the defined scale steps (0, 2, 4, 6) or between them (1, 3, 5) and then report the appropriate number. The items should be rated with regards to how the patient has done over the past week.
+
+####Archetype dependencies
+- openEHR-EHR-OBSERVATION.madrs.v1 (NEW)
+- openEHR-EHR-EVALUATION.madrs_s_depression_assessment.v1 (NEW)
+
+####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/MADRS.v1.dsv?token=4d414452532e7631:1514678400000:31ad3055dd850050e62efb1ef41c1a31&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/MADRS.v1.dsv?token=4d414452532e7631:1514678400000:31ad3055dd850050e62efb1ef41c1a31&language=sv))
+
+----------
+<b>MADRS-S</b> (Montgomery Åsberg Depression Rating Scale) (Self rated version)
+####Description
+- The purpose of this form is to give a detailed picture of your current state of mind. You should try to rate how you felt during the past three days. The form contains a variety of statements about how you can feel in different respects. The statements expressing varying degrees of discomfort, from the absence of discomfort to a maximum expressed discomfort. Choose the answer that you think best describes how you felt during the past three days. Do not think too long, try to work quickly.
+
+####Archetype dependencies
+- openEHR-EHR-OBSERVATION.madrs.v1 (NEW)
+- openEHR-EHR-OBSERVATION.madrs_s.v1 (NEW)
+- openEHR-EHR-EVALUATION.madrs_s_depression_assessment.v1 (NEW)
+
+####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/MADRS-S.v1.dsv?token=4d414452532d532e7631:1514678400000:5f6f0ad94c88469abdf90993cdc40a36&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/MADRS-S.v1.dsv?token=4d414452532d532e7631:1514678400000:5f6f0ad94c88469abdf90993cdc40a36&language=sv))
+
+----------
 <b>MEWS</b> (Modified Early Warning Score)
 ####Description
 - MEWS acts as a 'track and trigger' system (reaction system) that is used to provide an objective indication of the degree of disease in a patient, so that actions can be put in at the right time.
