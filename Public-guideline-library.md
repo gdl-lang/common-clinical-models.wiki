@@ -196,8 +196,17 @@ This page will be used to showcase the clinical models developed for this projec
 - openEHR-EHR-OBSERVATION.pulse.v1 (openEHR CKM)
 - openEHR-EHR-OBSERVATION.respiration.v1 (openEHR CKM)
 
-
 ####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/MEWS.v1.dsv?token=4d4557532e7631:1514678400000:1db139a03127b80da688132bd3091c1b&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/MEWS.v1.dsv?token=4d4557532e7631:1514678400000:1db139a03127b80da688132bd3091c1b&language=sv))
+
+----------
+<b>MNS</b> (Modified Norton Scale)
+####Description
+- The Norton scale was devised in 1960 as an additive scale to facilitate the prediction and prevention of pressure sore development.
+
+####Archetype dependencies
+- openEHR-EHR-OBSERVATION.modified_norton_scale.v1 (NEW)
+
+####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/MNS.v1.dsv?token=4d4e532e7631:1514678400000:6dbd82de6280e5642de702443c0c4471&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/MNS.v1.dsv?token=4d4e532e7631:1514678400000:6dbd82de6280e5642de702443c0c4471&language=sv))
 
 ----------
 <b>qSOFA</b> (quick Sepsis Organ Failure Assessment)
