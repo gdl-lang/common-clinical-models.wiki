@@ -210,8 +210,7 @@ This page will be used to showcase the clinical models developed for this projec
 - openEHR-EHR-OBSERVATION.mini_nutritional_assessment.v1 (NEW)
 
 
-####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/MNA.v1.dsv?token=4d4e412e7631:1514678400000:302800f32aa7d78781f2e76214df0c07&language=en
-))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/MNA.v1.dsv?token=4d4e412e7631:1514678400000:302800f32aa7d78781f2e76214df0c07&language=sv))
+####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/MNA.v1.dsv?token=4d4e412e7631:1514678400000:302800f32aa7d78781f2e76214df0c07&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/MNA.v1.dsv?token=4d4e412e7631:1514678400000:302800f32aa7d78781f2e76214df0c07&language=sv))
 
 ----------
 <b>MNS</b> (Modified Norton Scale)
