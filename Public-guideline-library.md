@@ -14,6 +14,9 @@ This page will be used to showcase the clinical models developed for this projec
 ####Archetype dependency
 - openEHR-EHR-OBSERVATION.air_score.v1 (NEW)
 - openEHR-EHR-EVALUATION.air_score_assessment.v1 (NEW)
+- openEHR-EHR-OBSERVATION.lab_test_c_reactive_protein.v1 (NEW)
+- openEHR-EHR-OBSERVATION.lab_test-full_blood_count.v1 (openEHR CKM)
+
 
 
 ####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/AIR.v1.dsv?token=4149522e7631:1514678400000:4000ee37eb614b52f154fcac0affb8d6&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/AIR.v1.dsv?token=4149522e7631:1514678400000:4000ee37eb614b52f154fcac0affb8d6&language=sv))
