@@ -79,17 +79,6 @@ This page will be used to showcase the clinical models developed for this projec
 - openEHR-EHR-EVALUATION.centor_criteria_assessment.v1 (NEW)
 
 ####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/Centor_Criteria.v1.dsv?token=43656e746f725f43726974657269612e7631:1514678400000:ecb0bde5a71b5acf2b5a3a699d951dec&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/Centor_Criteria.v1.dsv?token=43656e746f725f43726974657269612e7631:1514678400000:ecb0bde5a71b5acf2b5a3a699d951dec&language=sv))
-
-----------
-<b>COPD Assessment Form</b> (Chronic Obstructive Pulmonary Disease)
-####Description
-- This questionnaire will help you and your healthcare provider measure the impact COPD (chronic obstructive pulmonary disease) has on your wellbeing and daily life. The answers and test results can be used by you and your healthcare provider to help you improve the care of your COPD and get the ultimate benefit of the treatment. Enter the response that best describes how you currently feel. 
-
-####Archetype dependencies
-- openEHR-EHR-OBSERVATION.copd_assessment_test.v1 (NEW)
-
-####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/COPD_Assessment.v1.dsv?token=434f50445f4173736573736d656e742e7631:1514678400000:fb2ef62ef189962e340d0d06cc36a16a&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/COPD_Assessment.v1.dsv?token=434f50445f4173736573736d656e742e7631:1514678400000:fb2ef62ef189962e340d0d06cc36a16a&language=sv))
-
 ----------
 <b>CRB-65</b>
 ####Description
