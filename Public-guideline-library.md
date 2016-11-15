@@ -81,7 +81,7 @@ This page will be used to showcase the clinical models developed for this projec
 ----------
 <b>Corrected Calcium</b>
 ####Description
--Calculates the corrected calcium level in individuals with hypoalbuminaemia.
+- Calculates the corrected calcium level in individuals with hypoalbuminaemia.
 
 ####Archetype dependency
 - openEHR-EHR-OBSERVATION.lab_test-calcium_phosphate.v1 (NEW)
