@@ -7,6 +7,16 @@ This page will be used to showcase the clinical models developed for this projec
 
 ### <b>Applications</b>
 ----------
+<b>Albumin Creatinine Ratio</b>
+####Description
+- Calculates urinary albumin:creatinine ratio (ACR). The ACR is a surrogate for microalbuminuria and can be used for screening and monitoring individuals with conditions such as diabetes and hypertension which put them at higher risk of developing kidney disease. ACR is typically used for staging and monitoring the progression of kidney disease.
+
+####Archetype dependency
+- openEHR-EHR-OBSERVATION.lab_test-microalbumin.v1 (openEHR CKM)
+- openEHR-EHR-EVALUATION.acr_assessment_kdigo.v1 (NEW)
+
+####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/ACR.v1.dsv?token=4143522e7631:1514768400000:7d6b089d49b7a48a443f321702135185&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/ACR.v1.dsv?token=4143522e7631:1514768400000:7d6b089d49b7a48a443f321702135185&language=sv))
+----------
 <b>AIR Score</b> (Appendicitis Inflammatory Response Score)
 ####Description
 - Scale used to determine the prognosis of patients presenting with suspected acute appendicitis. 
