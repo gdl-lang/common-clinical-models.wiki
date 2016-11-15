@@ -140,6 +140,15 @@ This page will be used to showcase the clinical models developed for this projec
 - openEHR-EHR-OBSERVATION.estimated_average_glucose.v1 (NEW)
 
 ####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/eAG.v1.dsv?token=6541472e7631:1514768400000:9b62eebaad434c81652230a69d9936d5&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/eAG.v1.dsv?token=6541472e7631:1514768400000:9b62eebaad434c81652230a69d9936d5&language=sv))
+----------
+<b>GAD-7</b> (Generalized Anxiety Disorder)
+####Description
+- This protocol is used to identify individuals with generalized anxiety disorder (GAD) and assess the severity of anxiety symptoms using a 7-item self-reported questionnaire (GAD-7).
+
+####Archetype dependencies
+- openEHR-EHR-OBSERVATION.generalized_anxiety_disorder_7.v1 (NEW)
+
+####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/GAD-7.v1.dsv?token=4741442d372e7631:1514768400000:32f4e42393215b52e57003b945c64a84&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/GAD-7.v1.dsv?token=4741442d372e7631:1514768400000:32f4e42393215b52e57003b945c64a84&language=sv))
 
 ----------
 <b>GCS</b> (Glasgow Coma Scale)
