@@ -291,7 +291,7 @@ This page will be used to showcase the clinical models developed for this projec
 ####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/qSOFA.v1.dsv?token=71534f46412e7631:1514678400000:50094ad208b82300f369ba74f2f217bf&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/qSOFA.v1.dsv?token=71534f46412e7631:1514678400000:50094ad208b82300f369ba74f2f217bf&language=sv))
 
 ----------
-<b>The RAPS Scale</b> (Risk Assessment Pressure Sore)
+<b>Risk Assessment Pressure Sore</b> (RAPS)
 ####Description
 - The RAPS scale is a risk assessment scale for predicting pressure sore development. The RAPS scale may be useful in clinical practice for patients undergoing treatment in medical wards and wards for infectious diseases.
 
@@ -313,6 +313,20 @@ This page will be used to showcase the clinical models developed for this projec
 
 
 ####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/ROAG.v1.dsv?token=524f41472e7631:1514678400000:b0b87f5ad25a1699b3b70c8ce3f0c1e3&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/ROAG.v1.dsv?token=524f41472e7631:1514678400000:b0b87f5ad25a1699b3b70c8ce3f0c1e3&language=sv))
+
+----------
+<b>Thrombolysis in Myocardial Infarction Risk Index</b> (TIMI)
+####Description
+- The thrombolysis in myocardial infarction risk index: TIMI Risk Index (TRI) is a simple bedside score that predicts 30-day mortality in ST-elevation myocardial infarction (STEMI) patients. The index provides a mortality estimate in patients with ACS (Acute Coronary Syndrome) using only blood pressure, heart rate, and age.
+
+####Archetype dependencies
+- openEHR-EHR-OBSERVATION.basic_demographic.v1 (NEW)
+- openEHR-EHR-OBSERVATION.blood_pressure.v1 (openEHR CKM)
+- openEHR-EHR-OBSERVATION.pulse.v1 (Norwegian CKM)
+- openEHR-EHR-OBSERVATION.timi_risk_index.v1 (NEW)
+
+
+####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/TRI.v1.dsv?token=5452492e7631:1514768400000:17bb02e0b333d7b9a4f57dd74387a62a&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/TRI.v1.dsv?token=5452492e7631:1514768400000:17bb02e0b333d7b9a4f57dd74387a62a&language=sv))
 
 ----------
 <b>Wells’ Criteria for DVT</b>
