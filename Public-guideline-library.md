@@ -208,6 +208,15 @@ This page will be used to showcase the clinical models developed for this projec
 
 ####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/IBW.v1.dsv?token=4942572e7631:1514768400000:0a53f07d9fb1af7bf35b1441692995ca&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/IBW.v1.dsv?token=4942572e7631:1514768400000:0a53f07d9fb1af7bf35b1441692995ca&language=sv))
 ----------
+<b>LDL Calculated</b>
+####Description
+- This application calculates LDL cholesterol, which is part of a full lipid profile. Calculated LDL cholesterol concentration is used for risk stratification of coronary heart disease (CHD) events. Furthermore, it is used to set goals for therapy (reduction of LDL cholesterol levels), to determine need for therapeutic lifestyle changes (TLC), and to determine whether cholesterol lowering drug therapy should be considered.
+
+####Archetype dependencies
+- openEHR-EHR-OBSERVATION.lab_test-lipids.v1 (openEHR CKM)
+
+####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/LDL.v1.dsv?token=4c444c2e7631:1514768400000:e8fc3e902f20a27a674331f72c4acc35&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/LDL.v1.dsv?token=4c444c2e7631:1514768400000:e8fc3e902f20a27a674331f72c4acc35&language=sv))
+----------
 <b>MADRS</b> (Montgomery Åsberg Depression Rating Scale)
 ####Description
 - The purpose of the test is to give a detailed assessment of a patients current state of mind, that can be used as a tool to evaluate depression and suicidal tendencies. The rating should be based on a clinical interview moving from broadly phrased questions about symptoms to more detailed ones which allow a precise rating of severity. The interviewer must decide whether the rating lies on the defined scale steps (0, 2, 4, 6) or between them (1, 3, 5) and then report the appropriate number. The items should be rated with regards to how the patient has done over the past week.
