@@ -187,7 +187,15 @@ This page will be used to showcase the clinical models developed for this projec
 - openEHR-EHR-EVALUATION.stages_chronic_kidney_disease.v1 (NEW)
 
 ####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/GFR_Cockcroft-Gault.v1.dsv?token=4746525f436f636b63726f66742d4761756c742e7631:1514678400000:af05fe19524f8e50828025a058ae4ce4&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/GFR_Cockcroft-Gault.v1.dsv?token=4746525f436f636b63726f66742d4761756c742e7631:1514678400000:af05fe19524f8e50828025a058ae4ce4&language=sv))
+----------
+<b>HAD</b> (The Hospital Anxiety and Depression Scale)
+####Description
+- The Hospital Anxiety and Depression Scale is used to measure levels of anxiety and/or depression in the setting of non-psychiatric hospital clinics. The scale is intended for screening and is not to be considered a diagnostic tool in itself. 
 
+####Archetype dependencies
+- openEHR-EHR-OBSERVATION.hospital_anxiety_and_depression_scale.v1 (NEW)
+
+####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/HAD.v1.dsv?token=4841442e7631:1514768400000:a5d00b33081256bccc1b2d9271fbbaca&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/HAD.v1.dsv?token=4841442e7631:1514768400000:a5d00b33081256bccc1b2d9271fbbaca&language=sv))
 ----------
 <b>MADRS</b> (Montgomery Åsberg Depression Rating Scale)
 ####Description
