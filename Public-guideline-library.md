@@ -78,7 +78,16 @@ This page will be used to showcase the clinical models developed for this projec
 - openEHR-EHR-OBSERVATION.height.v1 (openEHR CKM)
 
 ####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/BSA_Mosteller.v1.dsv?token=4253415f4d6f7374656c6c65722e7631:1514678400000:6599ad65c9562cc4c8d9618d1232e058&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/BSA_Mosteller.v1.dsv?token=4253415f4d6f7374656c6c65722e7631:1514678400000:6599ad65c9562cc4c8d9618d1232e058&language=sv))
+----------
+<b>Corrected Calcium</b>
+####Description
+-Calculates the corrected calcium level in individuals with hypoalbuminaemia.
 
+####Archetype dependency
+- openEHR-EHR-OBSERVATION.lab_test-calcium_phosphate.v1 (NEW)
+- openEHR-EHR-OBSERVATION.lab_test-liver_function.v1 (openEHR CKM)
+
+####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/CCa.v1.dsv?token=4343612e7631:1514768400000:84ecdd1b5346bf603bcbd87034c65872&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/CCa.v1.dsv?token=4343612e7631:1514768400000:84ecdd1b5346bf603bcbd87034c65872&language=sv))
 ----------
 <b>The Centor Criteria</b>
 ####Description
