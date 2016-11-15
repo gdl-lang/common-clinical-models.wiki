@@ -131,6 +131,15 @@ This page will be used to showcase the clinical models developed for this projec
 - openEHR-EHR-OBSERVATION.downton_fall_risk_index.v1 (NEW)
 
 ####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/DFRI.v1.dsv?token=444652492e7631:1514678400000:f09b2176f61f5f4152e4b08ce3a4f7f4&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/DFRI.v1.dsv?token=444652492e7631:1514678400000:f09b2176f61f5f4152e4b08ce3a4f7f4&language=sv))
+----------
+<b>Estimated Average Glucose</b>
+####Description
+- Conversion of HbA1c to Estimated Average Glucose (eAG).
+
+####Archetype dependencies
+- openEHR-EHR-OBSERVATION.estimated_average_glucose.v1 (NEW)
+
+####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/eAG.v1.dsv?token=6541472e7631:1514768400000:9b62eebaad434c81652230a69d9936d5&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/eAG.v1.dsv?token=6541472e7631:1514768400000:9b62eebaad434c81652230a69d9936d5&language=sv))
 
 ----------
 <b>GCS</b> (Glasgow Coma Scale)
