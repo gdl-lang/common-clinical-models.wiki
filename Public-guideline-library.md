@@ -314,7 +314,7 @@ This page will be used to showcase the clinical models developed for this projec
 ####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/RAPS.v1.dsv?token=524150532e7631:1514678400000:cc4eb02f5a09d46caa79168f20fa192e&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/RAPS.v1.dsv?token=524150532e7631:1514678400000:cc4eb02f5a09d46caa79168f20fa192e&language=sv))
 
 ----------
-<b>ROAG</b> (Revised Oral Assessment Guide)
+<b>Revised Oral Assessment Guide</b> (ROAG)
 ####Description
 - ROAG is used to document oral health in nine areas: voice, lips, oral mucosa, tongue, gums, teeth, saliva, swallowing, and presence of any prostheses or implants.
 
@@ -324,6 +324,15 @@ This page will be used to showcase the clinical models developed for this projec
 
 
 ####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/ROAG.v1.dsv?token=524f41472e7631:1514678400000:b0b87f5ad25a1699b3b70c8ce3f0c1e3&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/ROAG.v1.dsv?token=524f41472e7631:1514678400000:b0b87f5ad25a1699b3b70c8ce3f0c1e3&language=sv))
+----------
+<b>Social Phobia Inventory</b> (SPIN)
+####Description
+- The Social Phobia Inventory was derived by Duke University's Behavioural Science Department. It is used to measure and screen for the extent of social phobia and anxiety disorder through 17 questions that require self-assessment around the three important aspects of fear, avoidance and psychological discomfort.
+
+####Archetype dependencies
+- openEHR-EHR-OBSERVATION.social_phobia_inventory.v1 (NEW)
+
+####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/SPIN.v1.dsv?token=5350494e2e7631:1514764800000:9a43e63f161befb574f8afb32e706a4b&language=en.))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/SPIN.v1.dsv?token=5350494e2e7631:1514764800000:9a43e63f161befb574f8afb32e706a4b&language=sv))
 
 ----------
 <b>Thrombolysis in Myocardial Infarction Risk Index</b> (TIMI)
