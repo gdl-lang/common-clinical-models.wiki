@@ -151,7 +151,7 @@ This page will be used to showcase the clinical models developed for this projec
 ####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/GAD-7.v1.dsv?token=4741442d372e7631:1514768400000:32f4e42393215b52e57003b945c64a84&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/GAD-7.v1.dsv?token=4741442d372e7631:1514768400000:32f4e42393215b52e57003b945c64a84&language=sv))
 
 ----------
-<b>GCS</b> (Glasgow Coma Scale)
+<b>Glasgow Coma Scale</b> (GCS)
 ####Description
 - Fifteen point scale used to assess impairment of consciousness in response to defined stimuli.
 
@@ -197,7 +197,7 @@ This page will be used to showcase the clinical models developed for this projec
 
 ####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/HAD.v1.dsv?token=4841442e7631:1514768400000:a5d00b33081256bccc1b2d9271fbbaca&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/HAD.v1.dsv?token=4841442e7631:1514768400000:a5d00b33081256bccc1b2d9271fbbaca&language=sv))
 ----------
-<b>Ideal Body Weight</b>
+<b>Ideal Body Weight</b> (IBW)
 ####Description
 - Ideal Body Weight (IBW) can be calculated in many ways and for varying purposes. This guideline relates to the Devine formula for calculating IBW as would be needed in order to assess medication doses appropriately and in cases when actual body weight must not be used. It is calculated from the height and weight with separate formulas for men and women.
 
@@ -240,7 +240,7 @@ This page will be used to showcase the clinical models developed for this projec
 ####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/MADRS-S.v1.dsv?token=4d414452532d532e7631:1514678400000:5f6f0ad94c88469abdf90993cdc40a36&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/MADRS-S.v1.dsv?token=4d414452532d532e7631:1514678400000:5f6f0ad94c88469abdf90993cdc40a36&language=sv))
 
 ----------
-<b>MEWS</b> (Modified Early Warning Score)
+<b>Modified Early Warning Score</b> (MEWS)
 ####Description
 - MEWS acts as a 'track and trigger' system (reaction system) that is used to provide an objective indication of the degree of disease in a patient, so that actions can be put in at the right time.
 
@@ -256,7 +256,7 @@ This page will be used to showcase the clinical models developed for this projec
 ####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/MEWS.v1.dsv?token=4d4557532e7631:1514678400000:1db139a03127b80da688132bd3091c1b&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/MEWS.v1.dsv?token=4d4557532e7631:1514678400000:1db139a03127b80da688132bd3091c1b&language=sv))
 
 ----------
-<b>MNA</b> (Mini Nutritional Assessment)
+<b>Mini Nutritional Assessment</b> (MNA)
 ####Description
 - The Mini Nutritional Assessment (MNA) is a risk assessment tool for malnutrition. The tool is validated to help detect geriatric patients age 65 and above who are malnourished or at risk of developing malnutrition.
 
@@ -270,7 +270,7 @@ This page will be used to showcase the clinical models developed for this projec
 ####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/MNA.v1.dsv?token=4d4e412e7631:1514678400000:302800f32aa7d78781f2e76214df0c07&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/MNA.v1.dsv?token=4d4e412e7631:1514678400000:302800f32aa7d78781f2e76214df0c07&language=sv))
 
 ----------
-<b>MNS</b> (Modified Norton Scale)
+<b>Modified Norton Scale</b> (MNS)
 ####Description
 - The Norton scale was devised in 1960 as an additive scale to facilitate the prediction and prevention of pressure sore development.
 
@@ -289,6 +289,15 @@ This page will be used to showcase the clinical models developed for this projec
 - openEHR-EHR-OBSERVATION.obsessive-compulsive_inventory_revised.v1 (NEW)
 
 ####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/OCI-R.v1.dsv?token=4f43492d522e7631:1514768400000:b35c8d36978c9e7aa569833e96b8e0e4&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/OCI-R.v1.dsv?token=4f43492d522e7631:1514768400000:b35c8d36978c9e7aa569833e96b8e0e4&language=sv))
+----------
+<b>Patient Health Questionnaire</b> (PHQ-9)
+####Description
+- The PHQ-9 relates to the 9 MDD (Major Depressive Disorder) module of the full PHQ and helps to assess the patient's degree of depression. The tool has an additional question which is not scored, but which helps the clinician get a sense of how impactful these symptoms are on their patient's life.
+
+####Archetype dependencies
+- openEHR-EHR-OBSERVATION.patient_health_questionnaire_9.v1 (NEW)
+
+####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/PHQ-9.v1.dsv?token=5048512d392e7631:1514764800000:ef13c777321f64dd87046da066a9ecd7&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/PHQ-9.v1.dsv?token=5048512d392e7631:1514764800000:ef13c777321f64dd87046da066a9ecd7&language=sv))
 ----------
 <b>Quick Inventory of Depressive Symptomology</b> (QIDS)
 ####Description
