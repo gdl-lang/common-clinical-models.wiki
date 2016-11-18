@@ -43,7 +43,7 @@ This page will be used to showcase the clinical models developed for this projec
 ####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/Apgar.v1.dsv?token=41706761722e7631:1514678400000:00feb8aef9ac627d547ff33dfb53eb1e&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/Apgar.v1.dsv?token=41706761722e7631:1514678400000:00feb8aef9ac627d547ff33dfb53eb1e&language=sv))
 
 ----------
-<b>BMI</b> (Body Mass Index)
+<b>Body Mass Index</b> (BMI)
 ####Description
 - Body Mass Index is a calculated ratio describing how an individual's body weight relates to the weight that is regarded as normal, or desirable, for the individual's height.
 
@@ -56,7 +56,7 @@ This page will be used to showcase the clinical models developed for this projec
 ####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/BMI.v1.dsv?token=424d492e7631:1514678400000:2f41ad7a3c01199005f1c2b281c4f5a5&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/BMI.v1.dsv?token=424d492e7631:1514678400000:2f41ad7a3c01199005f1c2b281c4f5a5&language=sv))
 
 ----------
-<b>BSA (Dubois)</b> (Body Surface Area)
+<b>Body Surface Area (Dubois)</b> (BSA)
 ####Description
 - The measured or calculated surface area of a human body, commonly referred to as BSA. Dubois' formula.
 
@@ -68,7 +68,7 @@ This page will be used to showcase the clinical models developed for this projec
 ####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/BSA_Dubois.v1.dsv?token=4253415f4475626f69732e7631:1514678400000:5f37b9d916bd6ec95cac1d8a6bce53b8&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/BSA_Dubois.v1.dsv?token=4253415f4475626f69732e7631:1514678400000:5f37b9d916bd6ec95cac1d8a6bce53b8&language=sv))
 
 ----------
-<b>BSA (Mosteller)</b> (Body Surface Area)
+<b>Body Surface Area (Mosteller)</b> (BSA)
 ####Description
 - The measured or calculated surface area of a human body, commonly referred to as BSA. Mosteller's formula.
 
@@ -79,7 +79,7 @@ This page will be used to showcase the clinical models developed for this projec
 
 ####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/BSA_Mosteller.v1.dsv?token=4253415f4d6f7374656c6c65722e7631:1514678400000:6599ad65c9562cc4c8d9618d1232e058&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/BSA_Mosteller.v1.dsv?token=4253415f4d6f7374656c6c65722e7631:1514678400000:6599ad65c9562cc4c8d9618d1232e058&language=sv))
 ----------
-<b>Corrected Calcium</b>
+<b>Calcium Corrected</b>
 ####Description
 - Calculates the corrected calcium level in individuals with hypoalbuminaemia.
 
@@ -89,15 +89,24 @@ This page will be used to showcase the clinical models developed for this projec
 
 ####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/CCa.v1.dsv?token=4343612e7631:1514768400000:84ecdd1b5346bf603bcbd87034c65872&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/CCa.v1.dsv?token=4343612e7631:1514768400000:84ecdd1b5346bf603bcbd87034c65872&language=sv))
 ----------
-<b>The Centor Criteria</b>
+<b>Calcium Corrected</b>
 ####Description
-- The Centor Criteria is a scoring system used to aid clinical assessment in determining value of testing and treatment in patients presenting with a sore throat. It consists of several factors, each contributing points to the total score generating a recommendation; (absence of) Cough (0-1), Swollen/tender anterior cervical nodes (0-1), Temperature >38° (0-1), Tonsillar exudate or swelling and  Age range 45+ (-1), 15-44 (0), 3-14 (1).
+- Calculates the corrected calcium level in individuals with hypoalbuminaemia.
+
+####Archetype dependency
+- openEHR-EHR-OBSERVATION.lab_test-calcium_phosphate.v1 (NEW)
+- openEHR-EHR-OBSERVATION.lab_test-liver_function.v1 (openEHR CKM)
+
+####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/CCa.v1.dsv?token=4343612e7631:1514768400000:84ecdd1b5346bf603bcbd87034c65872&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/CCa.v1.dsv?token=4343612e7631:1514768400000:84ecdd1b5346bf603bcbd87034c65872&language=sv))
+----------
+<b>CIWA</b>
+####Description
+- Scale used to assess severity of alcohol withdrawal. The revised Clinical Institute Withdrawal Assessment for alcohol scale (CIWA-Ar) is a 10-item scale based on the following parameters: 	Use to assess severity of alcohol withdrawal. The revised Clinical Institute Withdrawal Assessment for alcohol scale (CIWA-Ar) is a 10-item scale based on the following parameters:Nausea and vomiting (0-7p, Tremor (0-7p), Paroxysmal sweats (0-7p), Anxiety (0-7p), Agitation (0-7p), Tactile disturbances (0-7p), Auditory disturbances (0-7p), Visual disturbances (0-7p), Headache, fullness in head (0-7p), and Orientation and clouding of sensorium (0-4p).
 
 ####Archetype dependencies
-- openEHR-EHR-OBSERVATION.centor_criteria.v1 (NEW)
-- openEHR-EHR-EVALUATION.centor_criteria_assessment.v1 (NEW)
+- openEHR-EHR-OBSERVATION.ciwa_ar_questionnaire.v1
 
-####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/Centor_Criteria.v1.dsv?token=43656e746f725f43726974657269612e7631:1514678400000:ecb0bde5a71b5acf2b5a3a699d951dec&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/Centor_Criteria.v1.dsv?token=43656e746f725f43726974657269612e7631:1514678400000:ecb0bde5a71b5acf2b5a3a699d951dec&language=sv))
+####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/CIWA-Ar.v1.dsv?token=434957412d41722e7631:1514764800000:a52b9c185e593f97957ec3a0a99d3f22&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/CIWA-Ar.v1.dsv?token=434957412d41722e7631:1514764800000:a52b9c185e593f97957ec3a0a99d3f22&language=sv))
 ----------
 <b>CRB-65</b>
 ####Description
@@ -123,7 +132,7 @@ This page will be used to showcase the clinical models developed for this projec
 ####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/CURB-65.v1.dsv?token=435552422d36352e7631:1514678400000:cb26a6686ffc64a28a3fae499f571d3b&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/CURB-65.v1.dsv?token=435552422d36352e7631:1514678400000:cb26a6686ffc64a28a3fae499f571d3b&language=sv))
 
 ----------
-<b>DFRI</b> (Downton Fall Risk Index)
+<b>Downton Fall Risk Index</b> (DFRI)
 ####Description
 - Downton Fall Risk Index is an established instrument that has been used for a long time and in different types of care. It is important to not only focus on the total score. Points in different areas provide important information about risk areas where appropriate actions should be taken. The risk factors are added together for a total of 0-11, where three or more points indicate a high risk of falling.
 
