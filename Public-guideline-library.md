@@ -289,9 +289,18 @@ This page will be used to showcase the clinical models developed for this projec
 - openEHR-EHR-OBSERVATION.obsessive-compulsive_inventory_revised.v1 (NEW)
 
 ####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/OCI-R.v1.dsv?token=4f43492d522e7631:1514768400000:b35c8d36978c9e7aa569833e96b8e0e4&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/OCI-R.v1.dsv?token=4f43492d522e7631:1514768400000:b35c8d36978c9e7aa569833e96b8e0e4&language=sv))
+----------
+<b>Quick Inventory of Depressive Symptomology</b> (QIDS)
+####Description
+- A self-reporting method to quantify depressive symptoms from patients across 16 multiple choice questions which relate to 9 depression symptoms. This assessment can aid patients and providers to measure depressive symptoms over time for monitoring purposes.
+
+####Archetype dependencies
+- openEHR-EHR-OBSERVATION.quick_inventory_of_depressive_symptomology.v1 (NEW)
+
+####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/QIDS.v1.dsv?token=514944532e7631:1514764800000:33ce5ebe96200c800286bba39cf789a5&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/QIDS.v1.dsv?token=514944532e7631:1514764800000:33ce5ebe96200c800286bba39cf789a5&language=sv))
 
 ----------
-<b>qSOFA</b> (quick Sepsis Organ Failure Assessment)
+<b>quick Sepsis Organ Failure Assessment</b> (qSOFA)
 ####Description
 - qSOFA is an acronym for quick Sepsis Related Organ Failure Assessment. It is used to identify patients with suspected infection who have a greater risk of poor outcome outside of the intensive care unit. qSOFA consists of three criteria: altered mental state (GCS<15), fast respiratory rate (≥22 breaths per min), and low blood pressure (SBP≤100 mmHg). Each criteria is worth one point.
 
