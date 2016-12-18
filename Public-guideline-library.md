@@ -120,6 +120,16 @@ This page will be used to showcase the clinical models developed for this projec
 
 ####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/CCa.v1.dsv?token=4343612e7631:1514768400000:84ecdd1b5346bf603bcbd87034c65872&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/CCa.v1.dsv?token=4343612e7631:1514768400000:84ecdd1b5346bf603bcbd87034c65872&language=sv))
 ----------
+<b>CHA2DS2-VASc Score</b>
+####Description
+-
+
+####Archetype dependencies
+- openEHR-EHR-OBSERVATION.basic_demographic.v1
+- openEHR-EHR-OBSERVATION.chadsvasc_score.v1
+
+####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/CHA2DS2-VASc.v1.dsv?token=434841324453322d564153632e7631:1546300799000:ae41a8cdd978eae9c92992f0dc10b9ff&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/CHA2DS2-VASc.v1.dsv?token=434841324453322d564153632e7631:1546300799000:ae41a8cdd978eae9c92992f0dc10b9ff&language=sv))
+----------
 <b>CIWA</b>
 ####Description
 - Scale used to assess severity of alcohol withdrawal. The revised Clinical Institute Withdrawal Assessment for alcohol scale (CIWA-Ar) is a 10-item scale based on the following parameters: 	Use to assess severity of alcohol withdrawal. The revised Clinical Institute Withdrawal Assessment for alcohol scale (CIWA-Ar) is a 10-item scale based on the following parameters:Nausea and vomiting (0-7p, Tremor (0-7p), Paroxysmal sweats (0-7p), Anxiety (0-7p), Agitation (0-7p), Tactile disturbances (0-7p), Auditory disturbances (0-7p), Visual disturbances (0-7p), Headache, fullness in head (0-7p), and Orientation and clouding of sensorium (0-4p).
