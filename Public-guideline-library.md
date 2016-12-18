@@ -122,7 +122,7 @@ This page will be used to showcase the clinical models developed for this projec
 ----------
 <b>CHA2DS2-VASc Score</b>
 ####Description
--
+- Risk stratification for stroke based on the CHA2DS2-VASc score defined by the European Society of Cardiology (ESC) guidelines for management of atrial fibrillation. The result is interpreted as 0p - low risk, 1p - intermediate risk, 2p or more - high risk. For specific risk rates, please view model description or reference [4].
 
 ####Archetype dependencies
 - openEHR-EHR-OBSERVATION.basic_demographic.v1
