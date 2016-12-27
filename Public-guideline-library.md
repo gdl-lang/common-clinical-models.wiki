@@ -424,20 +424,8 @@ This page will be used to showcase the clinical models developed for this projec
 
 ####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/MEWS.v1.dsv?token=4d4557532e7631:1514678400000:1db139a03127b80da688132bd3091c1b&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/MEWS.v1.dsv?token=4d4557532e7631:1514678400000:1db139a03127b80da688132bd3091c1b&language=sv))
 
-----------
-<b>Mini Nutritional Assessment</b> (MNA)
-####Description
-- The Mini Nutritional Assessment (MNA) is a risk assessment tool for malnutrition. The tool is validated to help detect geriatric patients age 65 and above who are malnourished or at risk of developing malnutrition.
-
-####Archetype dependencies
-- openEHR-EHR-OBSERVATION.body_mass_index.v1 (openEHR CKM)
-- openEHR-EHR-OBSERVATION.body_weight.v1 (openEHR CKM)
-- openEHR-EHR-OBSERVATION.height.v1 (openEHR CKM)
-- openEHR-EHR-OBSERVATION.mini_nutritional_assessment.v1 (NEW)
-
-
-####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/MNA.v1.dsv?token=4d4e412e7631:1514678400000:302800f32aa7d78781f2e76214df0c07&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/MNA.v1.dsv?token=4d4e412e7631:1514678400000:302800f32aa7d78781f2e76214df0c07&language=sv))
-
+<b>Alternative version</b>
+####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/MEWS_alt.v1.dsv?token=4d4557535f616c742e7631:1546300799000:8469438b213e200f31b6befe6a8c4615&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/MEWS_alt.v1.dsv?token=4d4557535f616c742e7631:1546300799000:8469438b213e200f31b6befe6a8c4615&language=sv))
 ----------
 <b>Modified Norton Scale</b> (MNS)
 ####Description
@@ -447,6 +435,33 @@ This page will be used to showcase the clinical models developed for this projec
 - openEHR-EHR-OBSERVATION.modified_norton_scale.v1 (NEW)
 
 ####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/MNS.v1.dsv?token=4d4e532e7631:1514678400000:6dbd82de6280e5642de702443c0c4471&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/MNS.v1.dsv?token=4d4e532e7631:1514678400000:6dbd82de6280e5642de702443c0c4471&language=sv))
+----------
+<b>National Early Warning Score</b> (NEWS)
+####Description
+- NEWS (National Early Warning Score) is a clinical score developed to standardize an objective method used to indicate a patient's degree of clinical deterioration. The current version is issued by the UK Royal College of Physicians.
+
+####Archetype dependencies
+- openEHR-EHR-EVALUTAION.news_assessment.v1 (NEW)
+- openEHR-EHR-OBSERVATION.news_uk_rcp.v1 (OpenEHR CKM)
+- openEHR-EHR-OBSERVATION.blood pressure.v1 (OpenEHR CKM)
+- openEHR-EHR-OBSERVATION.oxygen_therapy.v1 (NEW)
+- openEHR-EHR-OBSERVATION.lab_test-blood_gases.v1 (OpenEHR CKM)
+- openEHR-EHR-OBSERVATION.avpu.v1 (Norwegian CKM)
+- openEHR-EHR-OBSERVATION.body_temperature.v1 (openEHR CKM)
+- openEHR-EHR-OBSERVATION.pulse.v1 (openEHR CKM)
+- openEHR-EHR-OBSERVATION.respiration.v1 (openEHR CKM)
+
+####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/NEWS.v1.dsv?token=4e4557532e7631:1546300799000:f952c2bcf75022bc22ebb9cecdd2ed7f&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/NEWS.v1.dsv?token=4e4557532e7631:1546300799000:f952c2bcf75022bc22ebb9cecdd2ed7f&language=sv))
+----------
+<b>NYHA - New York Heart Association Functional Classification</b>
+####Description
+- The NYHA: New York Heart Association Functional Classification allocates patients with heart failure into one of 4 categories across patient symptoms and objective assessment via a questionnaire format related to their limitations, if any, during physical activity.
+
+####Archetype dependencies
+- openEHR-EHR-OBSERVATION.nyha_questionnaire.v1 (NEW)
+- openEHR-EHR-EVALUATION.nyha_classification.v1 (NEW)
+
+####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/NYHA.v1.dsv?token=4e5948412e7631:1546300799000:8e910d27ef38dbcf65bd85dfc4988777&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/NYHA.v1.dsv?token=4e5948412e7631:1546300799000:8e910d27ef38dbcf65bd85dfc4988777&language=sv))
 
 ----------
 <b>Obsessive-Compulsive Inventory - Revised</b> (OCI-R)
@@ -457,7 +472,26 @@ This page will be used to showcase the clinical models developed for this projec
 ####Archetype dependencies
 - openEHR-EHR-OBSERVATION.obsessive-compulsive_inventory_revised.v1 (NEW)
 
-####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/OCI-R.v1.dsv?token=4f43492d522e7631:1514768400000:b35c8d36978c9e7aa569833e96b8e0e4&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/OCI-R.v1.dsv?token=4f43492d522e7631:1514768400000:b35c8d36978c9e7aa569833e96b8e0e4&language=sv))
+####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/OCI-R.v1.dsv?token=4f43492d522e7631:1546300799000:66d67a0e13da08f307e6f5d3973a5c61&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/OCI-R.v1.dsv?token=4f43492d522e7631:1546300799000:66d67a0e13da08f307e6f5d3973a5c61&language=sv))
+----------
+<b>Panic Disorder Severity Scale - Self-Rated</b> (PDSS-SR)
+####Description
+- The PDSS-SR is the self-reported version of the PDSS which helps to gather an assessment from the patient of their anxiety state and severity of panic attacks during the previous week. For score interpretation, please see detailed model description.
+
+####Archetype dependencies
+- openEHR-EHR-OBSERVATION.pdss_sr.v1 (NEW)
+
+####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/PDSS-SR.v1.dsv?token=504453532d53522e7631:1546300799000:3d8a031e1b6c48f4bb5c3d2abbf93960&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/PDSS-SR.v1.dsv?token=504453532d53522e7631:1546300799000:3d8a031e1b6c48f4bb5c3d2abbf93960&language=sv))
+----------
+<b>Parkland Formula</b> 
+####Description
+- The Parkland formula for burns is used to estimate fluid requirements during the first 24 hours in burn patients. The formula: TBSA (%) x Wt (kg) x 4mL.
+
+####Archetype dependencies
+- openEHR-EHR-OBSERVATION.parkland_formula_for_burns.v1 (NEW)
+- openEHR-EHR-OBSERVATION.body_weight.v1 (OpenEHR CKM)
+
+####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/Parkland_Formula.v1.dsv?token=5061726b6c616e645f466f726d756c612e7631:1546300799000:1005ea78071e50f94b7887d096b1d122&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/Parkland_Formula.v1.dsv?token=5061726b6c616e645f466f726d756c612e7631:1546300799000:1005ea78071e50f94b7887d096b1d122&language=sv))
 ----------
 <b>Patient Health Questionnaire</b> (PHQ-9)
 ####Description
@@ -466,7 +500,7 @@ This page will be used to showcase the clinical models developed for this projec
 ####Archetype dependencies
 - openEHR-EHR-OBSERVATION.patient_health_questionnaire_9.v1 (NEW)
 
-####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/PHQ-9.v1.dsv?token=5048512d392e7631:1514764800000:ef13c777321f64dd87046da066a9ecd7&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/PHQ-9.v1.dsv?token=5048512d392e7631:1514764800000:ef13c777321f64dd87046da066a9ecd7&language=sv))
+####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/PHQ-9.v1.dsv?token=5048512d392e7631:1546300799000:f41187c52372e00d0d3a943f224dd052&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/PHQ-9.v1.dsv?token=5048512d392e7631:1546300799000:f41187c52372e00d0d3a943f224dd052&language=sv))
 ----------
 <b>Quick Inventory of Depressive Symptomology</b> (QIDS)
 ####Description
@@ -475,7 +509,7 @@ This page will be used to showcase the clinical models developed for this projec
 ####Archetype dependencies
 - openEHR-EHR-OBSERVATION.quick_inventory_of_depressive_symptomology.v1 (NEW)
 
-####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/QIDS.v1.dsv?token=514944532e7631:1514764800000:33ce5ebe96200c800286bba39cf789a5&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/QIDS.v1.dsv?token=514944532e7631:1514764800000:33ce5ebe96200c800286bba39cf789a5&language=sv))
+####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/QIDS.v1.dsv?token=514944532e7631:1546300799000:bbe5f3e6ff0f704bb8e4bdae10732289&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/QIDS.v1.dsv?token=514944532e7631:1546300799000:bbe5f3e6ff0f704bb8e4bdae10732289&language=sv))
 
 ----------
 <b>quick Sepsis Organ Failure Assessment</b> (qSOFA)
@@ -486,7 +520,7 @@ This page will be used to showcase the clinical models developed for this projec
 - openEHR-EHR-OBSERVATION.qsofa.v1 (NEW)
 - openEHR-EHR-EVALUATION.qsofa_assessment.v1 (NEW)
 
-####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/qSOFA.v1.dsv?token=71534f46412e7631:1514678400000:50094ad208b82300f369ba74f2f217bf&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/qSOFA.v1.dsv?token=71534f46412e7631:1514678400000:50094ad208b82300f369ba74f2f217bf&language=sv))
+####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/qSOFA.v1.dsv?token=71534f46412e7631:1546300799000:01ab4f9ed555a4fe0ee7555fc017d713&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/qSOFA.v1.dsv?token=71534f46412e7631:1546300799000:01ab4f9ed555a4fe0ee7555fc017d713&language=sv))
 
 ----------
 <b>Risk Assessment Pressure Sore</b> (RAPS)
@@ -498,7 +532,7 @@ This page will be used to showcase the clinical models developed for this projec
 - openEHR-EHR-EVALUATION.raps_scale_assessment.v1 (NEW)
 
 
-####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/RAPS.v1.dsv?token=524150532e7631:1514678400000:cc4eb02f5a09d46caa79168f20fa192e&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/RAPS.v1.dsv?token=524150532e7631:1514678400000:cc4eb02f5a09d46caa79168f20fa192e&language=sv))
+####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/RAPS.v1.dsv?token=524150532e7631:1546300799000:197c310251907fe2df3e539994d19606&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/RAPS.v1.dsv?token=524150532e7631:1546300799000:197c310251907fe2df3e539994d19606&language=sv))
 
 ----------
 <b>Revised Oral Assessment Guide</b> (ROAG)
@@ -510,7 +544,20 @@ This page will be used to showcase the clinical models developed for this projec
 - openEHR-EHR-EVALUATION.roag_assessment.v1 (NEW)
 
 
-####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/ROAG.v1.dsv?token=524f41472e7631:1514678400000:b0b87f5ad25a1699b3b70c8ce3f0c1e3&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/ROAG.v1.dsv?token=524f41472e7631:1514678400000:b0b87f5ad25a1699b3b70c8ce3f0c1e3&language=sv))
+####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/ROAG.v1.dsv?token=524f41472e7631:1546300799000:0f0dabc061e4e9d7577860829911f6d1&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/ROAG.v1.dsv?token=524f41472e7631:1546300799000:0f0dabc061e4e9d7577860829911f6d1&language=sv))
+----------
+<b>Simplified Disease Activity Index</b> (SDAI)
+####Description
+- Simplified disease activity index (SDAI) is a composite score for assessing disease activity in individuals with rheumatoid arthritis (RA). It is the numerical sum of five parameters: the number of tender (0 - 28) and swollen (0 - 28) joints the patient has, the visual analogue scale scores for patient (0 - 10) and physician (0 - 10) global assessments of the level of disease activity [0.0 = low disease activity/patient doing very well; 10.0 = high disease activity/patient doing very poor], and the patient's circulating level of the inflammatory biomarker C-reactive protein (CRP).
+
+####Archetype dependency
+- openEHR-EHR-OBSERVATION.simplified_disease_activity_index.v1 (NEW)
+- openEHR-EHR-OBSERVATION.provider_global_assessment_arthritis_activity.v1 (NEW)
+- openEHR-EHR-OBSERVATION.patient_global_assessment_arthritis_activity.v1 (NEW)
+- openEHR-EHR-OBSERVATION.disease_activity_index_joint_score.v1 (NEW)
+- openEHR-EHR-OBSERVATION.lab_test_c_reactive_protein.v1 (NEW)
+
+####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/SDAI.v1.dsv?token=534441492e7631:1546300799000:463586cd52f7b0c324620fd3219ff927&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/SDAI.v1.dsv?token=534441492e7631:1546300799000:463586cd52f7b0c324620fd3219ff927&language=sv))
 ----------
 <b>Social Phobia Inventory</b> (SPIN)
 ####Description
@@ -519,7 +566,7 @@ This page will be used to showcase the clinical models developed for this projec
 ####Archetype dependencies
 - openEHR-EHR-OBSERVATION.social_phobia_inventory.v1 (NEW)
 
-####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/SPIN.v1.dsv?token=5350494e2e7631:1514764800000:9a43e63f161befb574f8afb32e706a4b&language=en.))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/SPIN.v1.dsv?token=5350494e2e7631:1514764800000:9a43e63f161befb574f8afb32e706a4b&language=sv))
+####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/SPIN.v1.dsv?token=5350494e2e7631:1546300799000:a25f68a0480d8381bae25363b231d43e&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/SPIN.v1.dsv?token=5350494e2e7631:1546300799000:a25f68a0480d8381bae25363b231d43e&language=sv))
 
 ----------
 <b>Thrombolysis in Myocardial Infarction Risk Index</b> (TIMI)
@@ -533,7 +580,7 @@ This page will be used to showcase the clinical models developed for this projec
 - openEHR-EHR-OBSERVATION.timi_risk_index.v1 (NEW)
 
 
-####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/TRI.v1.dsv?token=5452492e7631:1514768400000:17bb02e0b333d7b9a4f57dd74387a62a&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/TRI.v1.dsv?token=5452492e7631:1514768400000:17bb02e0b333d7b9a4f57dd74387a62a&language=sv))
+####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/TRI.v1.dsv?token=5452492e7631:1546300799000:80214541910854b64cabcd81cf3f197b&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/TRI.v1.dsv?token=5452492e7631:1546300799000:80214541910854b64cabcd81cf3f197b&language=sv))
 
 ----------
 <b>Wells’ Criteria for DVT</b>
@@ -544,6 +591,32 @@ This page will be used to showcase the clinical models developed for this projec
 ####Archetype dependency
 - openEHR-EHR-OBSERVATION.wells_criteria_dvt.v1 (NEW)
 
-####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/Wells_DVT.v1.dsv?token=57656c6c735f4456542e7631:1514678400000:ac786fd99ac33814364e7e7d41580d58&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/Wells_DVT.v1.dsv?token=57656c6c735f4456542e7631:1514678400000:ac786fd99ac33814364e7e7d41580d58&language=sv))
+####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/Wells_DVT.v1.dsv?token=57656c6c735f4456542e7631:1546300799000:52c403343e4dfdd2502b7106b4976dbd&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/Wells_DVT.v1.dsv?token=57656c6c735f4456542e7631:1546300799000:52c403343e4dfdd2502b7106b4976dbd&language=sv))
+----------
+<b>WHO Disability Assessment Schedule - 12 item</b> (WHODAS)
+####Description
+- World Health Organization Disability Assessment Schedule 2.0 enquires about difficulties or disabilities a patient may experience due to health/mental health issues in adults over 18 yrs. This is the 12 item short version used through self-assessment.
 
+####Archetype dependency
+- openEHR-EHR-OBSERVATION.whodas_2_0.v1 (NEW)
+
+####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/WHODAS_2.0_12_item_score.v1.dsv?token=57484f4441535f322e305f31325f6974656d5f73636f72652e7631:1546300799000:c7fad84324431f902e2407eeeb68d4d7&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/WHODAS_2.0_12_item_score.v1.dsv?token=57484f4441535f322e305f31325f6974656d5f73636f72652e7631:1546300799000:c7fad84324431f902e2407eeeb68d4d7&language=sv))
+----------
+<b>WHO Disability Assessment Schedule - 36 item</b> (WHODAS)
+####Description
+- World Health Organization Disability Assessment Schedule 2.0 enquires about difficulties or disabilities a patient may experience due to health/mental health issues in adults over 18 yrs. This is the 36 item version used through self-assessment and interview lead with both simple and complex scores (as well as the percentage scores for each domain) are calculated.
+
+####Archetype dependency
+- openEHR-EHR-OBSERVATION.whodas_2_0.v1 (NEW)
+
+####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/WHODAS_2.0_36_item_scores.v1.dsv?token=57484f4441535f322e305f33365f6974656d5f73636f7265732e7631:1546300799000:2cd8e5eae9ca8822e3cb88bbb8e2dff2&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/WHODAS_2.0_36_item_scores.v1.dsv?token=57484f4441535f322e305f33365f6974656d5f73636f7265732e7631:1546300799000:2cd8e5eae9ca8822e3cb88bbb8e2dff2&language=sv))
+----------
+<b>Young Mania Rating Scale</b> (YMRS)
+####Description
+- The Young Mania Rating Scale (YMRS) is used to measure severity of manic episodes. It consists of eleven items which the clinician rates based on the assessment of the patients current condition during the course of the interview.
+
+####Archetype dependency
+- openEHR-EHR-OBSERVATION.ymrs.v1 (NEW)
+
+####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/YMRS.v1.dsv?token=594d52532e7631:1546300799000:2acb717803c4d07e7e28fc472e882d18&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/YMRS.v1.dsv?token=594d52532e7631:1546300799000:2acb717803c4d07e7e28fc472e882d18&language=sv))
 ----------
