@@ -7,6 +7,18 @@ This page will be used to showcase the clinical models developed for this projec
 
 ### <b>Applications</b>
 ----------
+<b>ABCD2 Score</b>
+####Description
+- The ABCD2 Score is a risk prediction tool developed to aid clinical assessment in determining the risk of subsequent stroke in patients presenting with TIA. It is based on five parameters including age, blood pressure, clinical features of the TIA, symptom duration and diabetes mellitus.
+
+####Archetype dependency
+- openEHR-EHR-EVALUATION.abcd2_score.v1 (NEW)
+- openEHR-EHR-EVALUATION.basic_demographic.v1 (NEW)
+- openEHR-EHR-OBSERVATION.blood_pressure.v1 (openEHR CKM)
+
+
+####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/ABCD2.v1.dsv?token=41424344322e7631:1546300799000:29d369f63178b61a114751bf08656db9&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/ABCD2.v1.dsv?token=41424344322e7631:1546300799000:29d369f63178b61a114751bf08656db9&language=sv))
+----------
 <b>ACR/EULAR Rheumatoid Arthritis</b>
 ####Description
 - Criteria developed by the ACR (American College of Rheumatology)/EULAR (European League Against Rheumatism) working groups in 2010 used to identify early signs that would make a high likelihood of “definite RA” (Rheumatoid Arthritis) of otherwise undiagnosed patients with undifferentiated synovitis.
@@ -15,16 +27,6 @@ This page will be used to showcase the clinical models developed for this projec
 - openEHR-EHR-OBSERVATION.acr_eular_ra_classification.v1 (NEW)
 
 ####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/ACR-EULAR.v1.dsv?token=4143522d45554c41522e7631:1546300799000:bc317e8e201f225676a018d70a525273&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/ACR-EULAR.v1.dsv?token=4143522d45554c41522e7631:1546300799000:bc317e8e201f225676a018d70a525273&language=sv))
-----------
-<b>Albumin Creatinine Ratio</b>
-####Description
-- Calculates urinary albumin:creatinine ratio (ACR). The ACR is a surrogate for microalbuminuria and can be used for screening and monitoring individuals with conditions such as diabetes and hypertension which put them at higher risk of developing kidney disease. ACR is typically used for staging and monitoring the progression of kidney disease.
-
-####Archetype dependency
-- openEHR-EHR-OBSERVATION.lab_test-microalbumin.v1 (openEHR CKM)
-- openEHR-EHR-EVALUATION.acr_assessment_kdigo.v1 (NEW)
-
-####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/ACR.v1.dsv?token=4143522e7631:1514768400000:7d6b089d49b7a48a443f321702135185&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/ACR.v1.dsv?token=4143522e7631:1514768400000:7d6b089d49b7a48a443f321702135185&language=sv))
 ----------
 <b>AIR Score</b> (Appendicitis Inflammatory Response Score)
 ####Description
@@ -36,10 +38,18 @@ This page will be used to showcase the clinical models developed for this projec
 - openEHR-EHR-OBSERVATION.lab_test_c_reactive_protein.v1 (NEW)
 - openEHR-EHR-OBSERVATION.lab_test-full_blood_count.v1 (openEHR CKM)
 
+####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/AIR.v1.dsv?token=4149522e7631:1546300799000:27cdcc885a8436693c42856b4d44a1f2&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/AIR.v1.dsv?token=4149522e7631:1546300799000:27cdcc885a8436693c42856b4d44a1f2&language=sv))
 
+----------
+<b>Albumin Creatinine Ratio</b>
+####Description
+- Calculates urinary albumin:creatinine ratio (ACR). The ACR is a surrogate for microalbuminuria and can be used for screening and monitoring individuals with conditions such as diabetes and hypertension which put them at higher risk of developing kidney disease. ACR is typically used for staging and monitoring the progression of kidney disease.
 
-####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/AIR.v1.dsv?token=4149522e7631:1514678400000:4000ee37eb614b52f154fcac0affb8d6&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/AIR.v1.dsv?token=4149522e7631:1514678400000:4000ee37eb614b52f154fcac0affb8d6&language=sv))
+####Archetype dependency
+- openEHR-EHR-OBSERVATION.lab_test-microalbumin.v1 (openEHR CKM)
+- openEHR-EHR-EVALUATION.acr_assessment_kdigo.v1 (NEW)
 
+####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/ACR.v1.dsv?token=4143522e7631:1546300799000:bdb8cfdc3f63a4868933dd208a31114b&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/ACR.v1.dsv?token=4143522e7631:1546300799000:bdb8cfdc3f63a4868933dd208a31114b&language=sv))
 ----------
 <b>Apgar Score</b>
 ####Description
@@ -48,9 +58,25 @@ This page will be used to showcase the clinical models developed for this projec
 ####Archetype dependency
 - openEHR-EHR-OBSERVATION.apgar.v1 (openEHR CKM)
 
-
 ####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/Apgar.v1.dsv?token=41706761722e7631:1514678400000:00feb8aef9ac627d547ff33dfb53eb1e&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/Apgar.v1.dsv?token=41706761722e7631:1514678400000:00feb8aef9ac627d547ff33dfb53eb1e&language=sv))
+----------
+<b>AS-18</b>
+####Description
+- AS-18 is a self-administered tool for screening and assessment of affective disorders. A score above 10 indicates presence of depression and/or hypomania/mania.
 
+####Archetype dependencies
+- openEHR-EHR-OBSERVATION.as_18.v1 (NEW)
+
+####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/AS-18.v1.dsv?token=41532d31382e7631:1546300799000:95cabf5da9db2abd32698652e07c49cf&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/AS-18.v1.dsv?token=41532d31382e7631:1546300799000:95cabf5da9db2abd32698652e07c49cf&language=sv))
+----------
+<b>ASRS-ADHD</b>
+####Description
+- The ASRS - adult ADHD Self-reporting scale (v1.1) has been adopted by the World Health Organization, and is also used in the large National Comorbidity Survey-Replication study (NCS-R). The scale is based on the DSM-IV current symptom traits and used to help differentiate individuals with and without ADHD.
+
+####Archetype dependencies
+- openEHR-EHR-OBSERVATION.asrs_for_adhd.v1 (NEW)
+
+####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/ASRS.v1.dsv?token=415352532e7631:1546300799000:09d486687c501bf1ecf8483064fbd19b&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/ASRS.v1.dsv?token=415352532e7631:1546300799000:09d486687c501bf1ecf8483064fbd19b&language=sv))
 ----------
 <b>ASSIGN Score</b>
 ####Description
@@ -64,6 +90,15 @@ This page will be used to showcase the clinical models developed for this projec
 
 ####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/ASSIGN.v1.dsv?token=41535349474e2e7631:1546300799000:b2e8159eb4e8dc235e52107a5fe2af73&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/ASSIGN.v1.dsv?token=41535349474e2e7631:1546300799000:b2e8159eb4e8dc235e52107a5fe2af73&language=sv))
 ----------
+<b>AUDIT-C</b>
+####Description
+- AUDIT-C is a three-item questionnaire used to screen for alcohol abuse. It is derived from the full Alcohol Use Disorders Identification Test (AUDIT). A score of ≥3 points for females and ≥4 points for males indicates alcohol misuse, whereas a score of 5 points or more is consistent with alcohol abuse and possible liver damage.
+
+####Archetype dependencies
+- openEHR-EHR-OBSERVATION.audit-C.v1 (NEW)
+
+####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/AUDIT-C.v1.dsv?token=41554449542d432e7631:1546300799000:e6dcb32d0cb05c0992a549e0572f062b&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/AUDIT-C.v1.dsv?token=41554449542d432e7631:1546300799000:e6dcb32d0cb05c0992a549e0572f062b&language=sv))
+----------
 <b>Body Mass Index</b> (BMI)
 ####Description
 - Body Mass Index is a calculated ratio describing how an individual's body weight relates to the weight that is regarded as normal, or desirable, for the individual's height.
@@ -74,7 +109,7 @@ This page will be used to showcase the clinical models developed for this projec
 - openEHR-EHR-OBSERVATION.height.v1 (openEHR CKM)
 
 
-####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/BMI.v1.dsv?token=424d492e7631:1514678400000:2f41ad7a3c01199005f1c2b281c4f5a5&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/BMI.v1.dsv?token=424d492e7631:1514678400000:2f41ad7a3c01199005f1c2b281c4f5a5&language=sv))
+####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/BMI.v1.dsv?token=424d492e7631:1546300799000:f9d8373aef9a0e001982a857d67500f8&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/BMI.v1.dsv?token=424d492e7631:1546300799000:f9d8373aef9a0e001982a857d67500f8&language=sv))
 
 ----------
 <b>Body Surface Area (Dubois)</b> (BSA)
@@ -86,7 +121,7 @@ This page will be used to showcase the clinical models developed for this projec
 - openEHR-EHR-OBSERVATION.body_weight.v1 (openEHR CKM)
 - openEHR-EHR-OBSERVATION.height.v1 (openEHR CKM)
 
-####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/BSA_Dubois.v1.dsv?token=4253415f4475626f69732e7631:1514678400000:5f37b9d916bd6ec95cac1d8a6bce53b8&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/BSA_Dubois.v1.dsv?token=4253415f4475626f69732e7631:1514678400000:5f37b9d916bd6ec95cac1d8a6bce53b8&language=sv))
+####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/BSA_Dubois.v1.dsv?token=4253415f4475626f69732e7631:1546300799000:9e36d0093e20a698404d34acb6a954a7&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/BSA_Dubois.v1.dsv?token=4253415f4475626f69732e7631:1546300799000:9e36d0093e20a698404d34acb6a954a7&language=sv))
 
 ----------
 <b>Body Surface Area (Mosteller)</b> (BSA)
@@ -98,27 +133,38 @@ This page will be used to showcase the clinical models developed for this projec
 - openEHR-EHR-OBSERVATION.body_weight.v1 (openEHR CKM)
 - openEHR-EHR-OBSERVATION.height.v1 (openEHR CKM)
 
-####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/BSA_Mosteller.v1.dsv?token=4253415f4d6f7374656c6c65722e7631:1514678400000:6599ad65c9562cc4c8d9618d1232e058&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/BSA_Mosteller.v1.dsv?token=4253415f4d6f7374656c6c65722e7631:1514678400000:6599ad65c9562cc4c8d9618d1232e058&language=sv))
+####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/BSA_Mosteller.v1.dsv?token=4253415f4d6f7374656c6c65722e7631:1546300799000:b2011016fcc122ef331c7c10d7aefedb&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/BSA_Mosteller.v1.dsv?token=4253415f4d6f7374656c6c65722e7631:1546300799000:b2011016fcc122ef331c7c10d7aefedb&language=sv))
 ----------
-<b>Calcium Corrected</b>
+<b>CAGE</b>
 ####Description
-- Calculates the corrected calcium level in individuals with hypoalbuminaemia.
+- CAGE is one of the most widely used screening instruments for detection of alcohol misuse and potential dependency. It consists of four questions related to alcohol use. A score of 2p or more indicates alcohol misuse, and should result in further investigation.
 
 ####Archetype dependency
-- openEHR-EHR-OBSERVATION.lab_test-calcium_phosphate.v1 (NEW)
-- openEHR-EHR-OBSERVATION.lab_test-liver_function.v1 (openEHR CKM)
+- openEHR-EHR-OBSERVATION.cage.v1 (NEW)
 
-####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/CCa.v1.dsv?token=4343612e7631:1514768400000:84ecdd1b5346bf603bcbd87034c65872&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/CCa.v1.dsv?token=4343612e7631:1514768400000:84ecdd1b5346bf603bcbd87034c65872&language=sv))
+####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/CAGE.v1.dsv?token=434147452e7631:1483477145668:bbc681ec4bef4f2c7c50521d4f4d5f03&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/CAGE.v1.dsv?token=434147452e7631:1483477145668:bbc681ec4bef4f2c7c50521d4f4d5f03&language=sv))
 ----------
-<b>Calcium Corrected</b>
+<b>CDAI</b>
 ####Description
-- Calculates the corrected calcium level in individuals with hypoalbuminaemia.
+- Clinical disease activity index (CDAI) is a composite score for assessing disease activity in individuals with rheumatoid arthritis (RA). It is the numerical sum of four parameters: the number of tender (0 - 28) and swollen (0 - 28) joints the patient has, and the visual analogue scale scores for patient (0 - 10) and physician (0 - 10) global assessments of the level of disease activity [0.0 = low disease activity/patient doing very well; 10.0 = high disease activity/patient doing very poor].
 
 ####Archetype dependency
-- openEHR-EHR-OBSERVATION.lab_test-calcium_phosphate.v1 (NEW)
-- openEHR-EHR-OBSERVATION.lab_test-liver_function.v1 (openEHR CKM)
+- openEHR-EHR-OBSERVATION.clinical_disease_activity_index.v1 (NEW)
+- openEHR-EHR-OBSERVATION.provider_global_assessment_arthritis_activity.v1 (NEW)
+- openEHR-EHR-OBSERVATION.patient_global_assessment_arthritis_activity.v1 (NEW)
+- openEHR-EHR-OBSERVATION.disease_activity_index_joint_score.v1 (NEW)
 
-####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/CCa.v1.dsv?token=4343612e7631:1514768400000:84ecdd1b5346bf603bcbd87034c65872&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/CCa.v1.dsv?token=4343612e7631:1514768400000:84ecdd1b5346bf603bcbd87034c65872&language=sv))
+####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/CDAI.v1.dsv?token=434441492e7631:1546300799000:4bfc296cf78e6bbaa2d3be1823bf06cb&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/CDAI.v1.dsv?token=434441492e7631:1546300799000:4bfc296cf78e6bbaa2d3be1823bf06cb&language=sv))
+----------
+<b>Centor Criteria</b>
+####Description
+- The Centor Criteria is a scoring system used to aid clinical assessment in determining value of testing and treatment in patients presenting with a sore throat. It consists of several factors, each contributing points to the total score generating a recommendation; (absence of) Cough (0-1), Swollen/tender anterior cervical nodes (0-1), Temperature >38° (0-1), Tonsillar exudate or swelling and  Age range (0-1), 45+ (-1), 15-44 (0), 3-14 (1)
+
+####Archetype dependency
+- openEHR-EHR-OBSERVATION.centor_criteria.v1 (NEW)
+- openEHR-EHR-EVALUATION.centor_criteria.v1 (NEW)
+
+####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/Centor_Criteria.v1.dsv?token=43656e746f725f43726974657269612e7631:1483477191992:708fe6bcdce7234987072b584c8908dc&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/Centor_Criteria.v1.dsv?token=43656e746f725f43726974657269612e7631:1483477191992:708fe6bcdce7234987072b584c8908dc&language=sv))
 ----------
 <b>CHA2DS2-VASc Score</b>
 ####Description
@@ -130,14 +176,24 @@ This page will be used to showcase the clinical models developed for this projec
 
 ####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/CHA2DS2-VASc.v1.dsv?token=434841324453322d564153632e7631:1546300799000:ae41a8cdd978eae9c92992f0dc10b9ff&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/CHA2DS2-VASc.v1.dsv?token=434841324453322d564153632e7631:1546300799000:ae41a8cdd978eae9c92992f0dc10b9ff&language=sv))
 ----------
-<b>CIWA</b>
+<b>CIWA-Ar</b>
 ####Description
 - Scale used to assess severity of alcohol withdrawal. The revised Clinical Institute Withdrawal Assessment for alcohol scale (CIWA-Ar) is a 10-item scale based on the following parameters: 	Use to assess severity of alcohol withdrawal. The revised Clinical Institute Withdrawal Assessment for alcohol scale (CIWA-Ar) is a 10-item scale based on the following parameters:Nausea and vomiting (0-7p, Tremor (0-7p), Paroxysmal sweats (0-7p), Anxiety (0-7p), Agitation (0-7p), Tactile disturbances (0-7p), Auditory disturbances (0-7p), Visual disturbances (0-7p), Headache, fullness in head (0-7p), and Orientation and clouding of sensorium (0-4p).
 
 ####Archetype dependencies
 - openEHR-EHR-OBSERVATION.ciwa_ar_questionnaire.v1
 
-####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/CIWA-Ar.v1.dsv?token=434957412d41722e7631:1514764800000:a52b9c185e593f97957ec3a0a99d3f22&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/CIWA-Ar.v1.dsv?token=434957412d41722e7631:1514764800000:a52b9c185e593f97957ec3a0a99d3f22&language=sv))
+####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/CIWA-Ar.v1.dsv?token=434957412d41722e7631:1546300799000:d25e67d64339165612363b6a61559b91&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/CIWA-Ar.v1.dsv?token=434957412d41722e7631:1546300799000:d25e67d64339165612363b6a61559b91&language=sv))
+----------
+<b>Corrected Calcium</b>
+####Description
+- Calculates the corrected calcium level in individuals with hypoalbuminaemia.
+
+####Archetype dependency
+- openEHR-EHR-OBSERVATION.lab_test-calcium_phosphate.v1 (NEW)
+- openEHR-EHR-OBSERVATION.lab_test-liver_function.v1 (openEHR CKM)
+
+####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/Corrected_Calcium.v1.dsv?token=436f727265637465645f43616c6369756d2e7631:1546300799000:6c67ba2385202a2b81ee7b85b2ebb8a5&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/Corrected_Calcium.v1.dsv?token=436f727265637465645f43616c6369756d2e7631:1546300799000:6c67ba2385202a2b81ee7b85b2ebb8a5&language=sv))
 ----------
 <b>CRB-65</b>
 ####Description
@@ -148,7 +204,7 @@ This page will be used to showcase the clinical models developed for this projec
 - openEHR-EHR-EVALUATION.crb_65_assessment.v1 (NEW)
 - openEHR-EHR-OBSERVATION.crb_65_questionnaire.v1 (NEW)
 
-####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/CRB-65.v1.dsv?token=4352422d36352e7631:1514678400000:43d15834deb9d6b1212820c886c0f919&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/CRB-65.v1.dsv?token=4352422d36352e7631:1514678400000:43d15834deb9d6b1212820c886c0f919&language=sv))
+####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/CRB-65.v1.dsv?token=4352422d36352e7631:1546300799000:b3269e368f69903d9272f0edc2c6c7a9&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/CRB-65.v1.dsv?token=4352422d36352e7631:1546300799000:b3269e368f69903d9272f0edc2c6c7a9&language=sv))
 
 ----------
 <b>CURB-65</b>
@@ -160,8 +216,41 @@ This page will be used to showcase the clinical models developed for this projec
 - openEHR-EHR-EVALUATION.curb_65_assessment.v1 (NEW)
 - openEHR-EHR-OBSERVATION.curb_65_questionnaire.v1 (NEW)
 
-####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/CURB-65.v1.dsv?token=435552422d36352e7631:1514678400000:cb26a6686ffc64a28a3fae499f571d3b&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/CURB-65.v1.dsv?token=435552422d36352e7631:1514678400000:cb26a6686ffc64a28a3fae499f571d3b&language=sv))
+####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/CURB-65.v1.dsv?token=435552422d36352e7631:1546300799000:9cca3638674d879c4523e21e77c9e042&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/CURB-65.v1.dsv?token=435552422d36352e7631:1546300799000:9cca3638674d879c4523e21e77c9e042&language=sv))
+----------
+<b>DAS28-CRP</b> 
+####Description
+- Disease activity score 28-CRP (DAS28-CRP) is a calculated score for assessing disease activity in individuals with rheumatoid arthritis (RA). It is calculated from a formula using four parameters: the number of tender Disease activity score 28-CRP (DAS28-CRP) is a calculated score for assessing disease activity in individuals with rheumatoid arthritis (RA). It is calculated from a formula using four parameters: the number of tender (0 - 28) and swollen (0 - 28) joints the patient has, the patient global assessment of disease activity (on a visual analogue scale 0.0 -100.0), and the patient's circulating level of the inflammatory biomarker C-reactive protein (CRP).
 
+####Archetype dependencies
+- openEHR-EHR-OBSERVATION.disease_activity_score_28_crp.v1 (NEW)
+- openEHR-EHR-OBSERVATION.patient_global_assessment_arthritis_activity.v1 (NEW)
+- openEHR-EHR-OBSERVATION.lab_test_c_reactive_protein.v1 (NEW)
+- openEHR-EHR-OBSERVATION.disease_activity_index_joint_score.v1 (NEW)
+
+####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/DAS28-CRP.v1.dsv?token=44415332382d4352502e7631:1546300799000:9f143b5250337fc1ff5a38c4de7d2cf1&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/DAS28-CRP.v1.dsv?token=44415332382d4352502e7631:1546300799000:9f143b5250337fc1ff5a38c4de7d2cf1&language=sv))
+----------
+<b>DAS28-ESR</b> 
+####Description
+- Disease activity score 28-ESR (DAS28-ESR) is a calculated score for assessing disease activity in individuals with rheumatoid arthritis (RA). It is calculated from a formula using four parameters: the number of tender (0 - 28) and swollen (0 - 28) joints the patient has, the patient global assessment of disease activity (on a visual analogue scale 0.0 -100.0), and the patient's erythrocyte sedimentation rate (ESR).
+
+####Archetype dependencies
+- openEHR-EHR-OBSERVATION.disease_activity_score_28_esr.v1 (NEW)
+- openEHR-EHR-OBSERVATION.patient_global_assessment_arthritis_activity.v1 (NEW)
+- openEHR-EHR-OBSERVATION.lab_test-esr.v1 (NEW)
+- openEHR-EHR-OBSERVATION.disease_activity_index_joint_score.v1 (NEW)
+
+####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/DAS28-ESR.v1.dsv?token=44415332382d4553522e7631:1546300799000:c560a70d375ca02abf1ef59ec1d568aa&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/DAS28-ESR.v1.dsv?token=44415332382d4553522e7631:1546300799000:c560a70d375ca02abf1ef59ec1d568aa&language=sv))
+----------
+<b>DASH for recurrent VTE</b> 
+####Description
+- The DASH Prediction Score is an instrument for risk assessment of recurring venous thromboembolism (VTE) in patients with first time unprovoked VTE, and thereby aid in evaluating the need for continous anticoagulant therapy. For specific risk rates, please see the detailed description.
+
+####Archetype dependencies
+- openEHR-EHR-OBSERVATION.basic_demographic.v1 (NEW)
+- openEHR-EHR-OBSERVATION.dash_for_recurrent_vte.v1 (NEW)
+
+####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/DASH_VTE.v1.dsv?token=444153485f5654452e7631:1546300799000:996a78952adc51ebdb054ebeba18be49&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/DASH_VTE.v1.dsv?token=444153485f5654452e7631:1546300799000:996a78952adc51ebdb054ebeba18be49&language=sv))
 ----------
 <b>Downton Fall Risk Index</b> (DFRI)
 ####Description
@@ -170,7 +259,16 @@ This page will be used to showcase the clinical models developed for this projec
 ####Archetype dependencies
 - openEHR-EHR-OBSERVATION.downton_fall_risk_index.v1 (NEW)
 
-####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/DFRI.v1.dsv?token=444652492e7631:1514678400000:f09b2176f61f5f4152e4b08ce3a4f7f4&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/DFRI.v1.dsv?token=444652492e7631:1514678400000:f09b2176f61f5f4152e4b08ce3a4f7f4&language=sv))
+####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/DFRI.v1.dsv?token=444652492e7631:1546300799000:1d7108e5135325ae75ac78a658210499&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/DFRI.v1.dsv?token=444652492e7631:1546300799000:1d7108e5135325ae75ac78a658210499&language=sv))
+----------
+<b>Epworth Sleepiness Scale</b>
+####Description
+- The Epworth sleepiness scale is a self-administered questionnaire developed to measure daytime sleepiness, and can be used to identify a possible sleep disorder. A score ≤9p rates as normal. 10p or more indicates possible presence of sleep apnea or narcolepsy, which is rated by severity of condition; 10-15p mild, and ≥16p severe.
+
+####Archetype dependencies
+- openEHR-EHR-OBSERVATION.epworth_sleepiness_scale.v1 (NEW)
+
+####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/ESS.v1.dsv?token=4553532e7631:1546300799000:c9a859d9cbb453b5d54dfcdca9b4a0b4&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/ESS.v1.dsv?token=4553532e7631:1546300799000:c9a859d9cbb453b5d54dfcdca9b4a0b4&language=sv))
 ----------
 <b>Estimated Average Glucose</b>
 ####Description
@@ -179,7 +277,7 @@ This page will be used to showcase the clinical models developed for this projec
 ####Archetype dependencies
 - openEHR-EHR-OBSERVATION.estimated_average_glucose.v1 (NEW)
 
-####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/eAG.v1.dsv?token=6541472e7631:1514768400000:9b62eebaad434c81652230a69d9936d5&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/eAG.v1.dsv?token=6541472e7631:1514768400000:9b62eebaad434c81652230a69d9936d5&language=sv))
+####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/eAG.v1.dsv?token=6541472e7631:1546300799000:c3472ac935fa472ad7ec284e724c5cac&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/eAG.v1.dsv?token=6541472e7631:1546300799000:c3472ac935fa472ad7ec284e724c5cac&language=sv))
 ----------
 <b>GAD-7</b> (Generalized Anxiety Disorder)
 ####Description
@@ -188,7 +286,7 @@ This page will be used to showcase the clinical models developed for this projec
 ####Archetype dependencies
 - openEHR-EHR-OBSERVATION.generalized_anxiety_disorder_7.v1 (NEW)
 
-####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/GAD-7.v1.dsv?token=4741442d372e7631:1514768400000:32f4e42393215b52e57003b945c64a84&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/GAD-7.v1.dsv?token=4741442d372e7631:1514768400000:32f4e42393215b52e57003b945c64a84&language=sv))
+####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/GAD-7.v1.dsv?token=4741442d372e7631:1546300799000:7cd11f1bf4e076a974f41396a03345b8&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/GAD-7.v1.dsv?token=4741442d372e7631:1546300799000:7cd11f1bf4e076a974f41396a03345b8&language=sv))
 
 ----------
 <b>Glasgow Coma Scale</b> (GCS)
@@ -198,7 +296,7 @@ This page will be used to showcase the clinical models developed for this projec
 ####Archetype dependency
 - openEHR-EHR-OBSERVATION.glasgow_coma_scale.v1 (openEHR CKM)
 
-####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/GCS.v1.dsv?token=4743532e7631:1514678400000:8c150223ef6e2b2af35e3abf28d2f0a9&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/GCS.v1.dsv?token=4743532e7631:1514678400000:8c150223ef6e2b2af35e3abf28d2f0a9&language=sv))
+####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/GCS.v1.dsv?token=4743532e7631:1546300799000:a13f234ff0cce0b9b3bd2b619fd380f3&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/GCS.v1.dsv?token=4743532e7631:1546300799000:a13f234ff0cce0b9b3bd2b619fd380f3&language=sv))
 
 ----------
 <b>Glomerular Filtration Rate (CKD-EPI)</b>
@@ -211,7 +309,7 @@ This page will be used to showcase the clinical models developed for this projec
 - openEHR-EHR-OBSERVATION.lab_test-urea_and_electrolytes.v1 (openEHR CKM)
 - openEHR-EHR-EVALUATION.stages_chronic_kidney_disease.v1 (NEW)
 
-####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/GFR_CKD-EPI.v1.dsv?token=4746525f434b442d4550492e7631:1514678400000:1e105fbf3d46bed78f2a0852959a0374&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/GFR_CKD-EPI.v1.dsv?token=4746525f434b442d4550492e7631:1514678400000:1e105fbf3d46bed78f2a0852959a0374&language=sv))
+####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/GFR_CKD-EPI.v1.dsv?token=4746525f434b442d4550492e7631:1546300799000:72fbba6d7307d85d33e95f973bc404fe&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/GFR_CKD-EPI.v1.dsv?token=4746525f434b442d4550492e7631:1546300799000:72fbba6d7307d85d33e95f973bc404fe&language=sv))
 
 ----------
 <b>Glomerular Filtration Rate (Cockcroft-Gault)</b>
@@ -226,7 +324,7 @@ This page will be used to showcase the clinical models developed for this projec
 - openEHR-EHR-OBSERVATION.lab_test-urea_and_electrolytes.v1 (openEHR CKM)
 - openEHR-EHR-EVALUATION.stages_chronic_kidney_disease.v1 (NEW)
 
-####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/GFR_Cockcroft-Gault.v1.dsv?token=4746525f436f636b63726f66742d4761756c742e7631:1514678400000:af05fe19524f8e50828025a058ae4ce4&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/GFR_Cockcroft-Gault.v1.dsv?token=4746525f436f636b63726f66742d4761756c742e7631:1514678400000:af05fe19524f8e50828025a058ae4ce4&language=sv))
+####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/GFR_Cockcroft-Gault.v1.dsv?token=4746525f436f636b63726f66742d4761756c742e7631:1546300799000:5d298492c807cf1a54fb1622954b7e2a&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/GFR_Cockcroft-Gault.v1.dsv?token=4746525f436f636b63726f66742d4761756c742e7631:1546300799000:5d298492c807cf1a54fb1622954b7e2a&language=sv))
 ----------
 <b>HAD</b> (The Hospital Anxiety and Depression Scale)
 ####Description
@@ -235,7 +333,7 @@ This page will be used to showcase the clinical models developed for this projec
 ####Archetype dependencies
 - openEHR-EHR-OBSERVATION.hospital_anxiety_and_depression_scale.v1 (NEW)
 
-####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/HAD.v1.dsv?token=4841442e7631:1514768400000:a5d00b33081256bccc1b2d9271fbbaca&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/HAD.v1.dsv?token=4841442e7631:1514768400000:a5d00b33081256bccc1b2d9271fbbaca&language=sv))
+####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/HAD.v1.dsv?token=4841442e7631:1546300799000:c26d257cdf77254eef10e369c54e2a2c&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/HAD.v1.dsv?token=4841442e7631:1546300799000:c26d257cdf77254eef10e369c54e2a2c&language=sv))
 ----------
 <b>Ideal Body Weight</b> (IBW)
 ####Description
@@ -246,7 +344,26 @@ This page will be used to showcase the clinical models developed for this projec
 - openEHR-EHR-OBSERVATION.height.v1 (openEHR CKM)
 - openEHR-EHR-OBSERVATION.ideal_body_weight.v1 (NEW)
 
-####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/IBW.v1.dsv?token=4942572e7631:1514768400000:0a53f07d9fb1af7bf35b1441692995ca&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/IBW.v1.dsv?token=4942572e7631:1514768400000:0a53f07d9fb1af7bf35b1441692995ca&language=sv))
+####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/IBW.v1.dsv?token=4942572e7631:1546300799000:9546ca74e9e710d599008c55763d8ef9&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/IBW.v1.dsv?token=4942572e7631:1546300799000:9546ca74e9e710d599008c55763d8ef9&language=sv))
+----------
+<b>Injury Severity Score</b> (ISS)
+####Description
+- Anatomical based scoring system for numerical description of the severity of injury in persons who have sustained trauma to mutiple body regions. ISS = A*A + B*B + C*C, where A, B and C are the AIS (abbreviated injury scale) scores assigned to the most severe injuries in the three most severely injured body regions (head/neck, face, chest, abdomen, extremities and skin). Possible AIS scores range from 0 = no injury to 5 = critical injury, while possible ISS ranges from 0 - 75. An unsurvivable injury (AIS score of 6) in any body region results in the individual automatically assigned an ISS of 75 - an injury incompatible with life. ISS shows linear correlation with hospitalisation, morbidity and mortality following trauma.
+
+####Archetype dependencies
+- openEHR-EHR-OBSERVATION.injury_severity_score.v1 (NEW)
+
+####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/ISS.v1.dsv?token=4953532e7631:1546300799000:2c055844543615831795d634d86099ed&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/ISS.v1.dsv?token=4953532e7631:1546300799000:2c055844543615831795d634d86099ed&language=sv))
+----------
+<b>International Prostate Symptom Score</b> (IPSS)
+####Description
+- The International Prostate Symptom Score (IPSS) is used to assist in the rapid diagnosis of BPH (Benign Prostatic Hyperplasia), as well as monitor the symptoms over time. A score of ≤7p indicates mild, 8-19 moderate and 20-35 severe symptoms.
+
+####Archetype dependencies
+- openEHR-EHR-OBSERVATION.ipss_questionnaire.v1 (NEW)
+- openEHR-EHR-EVALUATION.ipss_assessment.v1 (NEW)
+
+####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/IPSS.v1.dsv?token=495053532e7631:1546300799000:00ddcdb6c789fb5233d99517d696cef8&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/IPSS.v1.dsv?token=495053532e7631:1546300799000:00ddcdb6c789fb5233d99517d696cef8&language=sv))
 ----------
 <b>LDL Calculated</b>
 ####Description
@@ -255,7 +372,7 @@ This page will be used to showcase the clinical models developed for this projec
 ####Archetype dependencies
 - openEHR-EHR-OBSERVATION.lab_test-lipids.v1 (openEHR CKM)
 
-####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/LDL.v1.dsv?token=4c444c2e7631:1514768400000:e8fc3e902f20a27a674331f72c4acc35&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/LDL.v1.dsv?token=4c444c2e7631:1514768400000:e8fc3e902f20a27a674331f72c4acc35&language=sv))
+####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/LDL.v1.dsv?token=4c444c2e7631:1546300799000:514f76df40e6fc2c0bfc3c4b6360f1dc&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/LDL.v1.dsv?token=4c444c2e7631:1546300799000:514f76df40e6fc2c0bfc3c4b6360f1dc&language=sv))
 ----------
 <b>MADRS</b> (Montgomery Åsberg Depression Rating Scale)
 ####Description
@@ -265,7 +382,7 @@ This page will be used to showcase the clinical models developed for this projec
 - openEHR-EHR-OBSERVATION.madrs.v1 (NEW)
 - openEHR-EHR-EVALUATION.madrs_s_depression_assessment.v1 (NEW)
 
-####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/MADRS.v1.dsv?token=4d414452532e7631:1514678400000:31ad3055dd850050e62efb1ef41c1a31&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/MADRS.v1.dsv?token=4d414452532e7631:1514678400000:31ad3055dd850050e62efb1ef41c1a31&language=sv))
+####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/MADRS.v1.dsv?token=4d414452532e7631:1546300799000:441848f468a6b960bb0b321c873054af&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/MADRS.v1.dsv?token=4d414452532e7631:1546300799000:441848f468a6b960bb0b321c873054af&language=sv))
 
 ----------
 <b>MADRS-S</b> (Montgomery Åsberg Depression Rating Scale) (Self rated version)
@@ -277,7 +394,19 @@ This page will be used to showcase the clinical models developed for this projec
 - openEHR-EHR-OBSERVATION.madrs_s.v1 (NEW)
 - openEHR-EHR-EVALUATION.madrs_s_depression_assessment.v1 (NEW)
 
-####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/MADRS-S.v1.dsv?token=4d414452532d532e7631:1514678400000:5f6f0ad94c88469abdf90993cdc40a36&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/MADRS-S.v1.dsv?token=4d414452532d532e7631:1514678400000:5f6f0ad94c88469abdf90993cdc40a36&language=sv))
+####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/MADRS-S.v1.dsv?token=4d414452532d532e7631:1546300799000:4f6294a58ce23a5c158ed966ff38acfc&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/MADRS-S.v1.dsv?token=4d414452532d532e7631:1546300799000:4f6294a58ce23a5c158ed966ff38acfc&language=sv))
+----------
+<b>Mini Nutrional Assessment</b> (MNA) 
+####Description
+- The Mini Nutritional Assessment (MNA) is a risk assessment tool for malnutrition. The tool is validated to help detect geriatric patients age 65 and above who are malnourished or at risk of developing malnutrition.
+
+####Archetype dependencies
+- openEHR-EHR-OBSERVATION.mini_nutritional_assessment.v1 (NEW)
+- openEHR-EHR-OBSERVATION.body_weight.v1 (OpenEHR CKM)
+- openEHR-EHR-OBSERVATION.height.v1 (OpenEHR CKM)
+- openEHR-EHR-OBSERVATION.body_mass_index.v1 (OpenEHR CKM)
+
+####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/MNA.v1.dsv?token=4d4e412e7631:1546300799000:282684a5ba5df3f862bf759b18858364&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/MNA.v1.dsv?token=4d4e412e7631:1546300799000:282684a5ba5df3f862bf759b18858364&language=sv))
 
 ----------
 <b>Modified Early Warning Score</b> (MEWS)
