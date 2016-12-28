@@ -144,18 +144,6 @@ This page will be used to showcase the clinical models developed for this projec
 
 ####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/CAGE.v1.dsv?token=434147452e7631:1483477145668:bbc681ec4bef4f2c7c50521d4f4d5f03&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/CAGE.v1.dsv?token=434147452e7631:1483477145668:bbc681ec4bef4f2c7c50521d4f4d5f03&language=sv))
 ----------
-<b>CDAI</b>
-####Description
-- Clinical disease activity index (CDAI) is a composite score for assessing disease activity in individuals with rheumatoid arthritis (RA). It is the numerical sum of four parameters: the number of tender (0 - 28) and swollen (0 - 28) joints the patient has, and the visual analogue scale scores for patient (0 - 10) and physician (0 - 10) global assessments of the level of disease activity [0.0 = low disease activity/patient doing very well; 10.0 = high disease activity/patient doing very poor].
-
-####Archetype dependency
-- openEHR-EHR-OBSERVATION.clinical_disease_activity_index.v1 (NEW)
-- openEHR-EHR-OBSERVATION.provider_global_assessment_arthritis_activity.v1 (NEW)
-- openEHR-EHR-OBSERVATION.patient_global_assessment_arthritis_activity.v1 (NEW)
-- openEHR-EHR-OBSERVATION.disease_activity_index_joint_score.v1 (NEW)
-
-####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/CDAI.v1.dsv?token=434441492e7631:1546300799000:4bfc296cf78e6bbaa2d3be1823bf06cb&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/CDAI.v1.dsv?token=434441492e7631:1546300799000:4bfc296cf78e6bbaa2d3be1823bf06cb&language=sv))
-----------
 <b>Centor Criteria</b>
 ####Description
 - The Centor Criteria is a scoring system used to aid clinical assessment in determining value of testing and treatment in patients presenting with a sore throat. It consists of several factors, each contributing points to the total score generating a recommendation; (absence of) Cough (0-1), Swollen/tender anterior cervical nodes (0-1), Temperature >38° (0-1), Tonsillar exudate or swelling and  Age range (0-1), 45+ (-1), 15-44 (0), 3-14 (1)
@@ -184,6 +172,18 @@ This page will be used to showcase the clinical models developed for this projec
 - openEHR-EHR-OBSERVATION.ciwa_ar_questionnaire.v1
 
 ####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/CIWA-Ar.v1.dsv?token=434957412d41722e7631:1546300799000:d25e67d64339165612363b6a61559b91&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/CIWA-Ar.v1.dsv?token=434957412d41722e7631:1546300799000:d25e67d64339165612363b6a61559b91&language=sv))
+----------
+<b>Clinical Disease Activity Index</b> (CDAI)
+####Description
+- Clinical disease activity index (CDAI) is a composite score for assessing disease activity in individuals with rheumatoid arthritis (RA). It is the numerical sum of four parameters: the number of tender (0 - 28) and swollen (0 - 28) joints the patient has, and the visual analogue scale scores for patient (0 - 10) and physician (0 - 10) global assessments of the level of disease activity [0.0 = low disease activity/patient doing very well; 10.0 = high disease activity/patient doing very poor].
+
+####Archetype dependency
+- openEHR-EHR-OBSERVATION.clinical_disease_activity_index.v1 (NEW)
+- openEHR-EHR-OBSERVATION.provider_global_assessment_arthritis_activity.v1 (NEW)
+- openEHR-EHR-OBSERVATION.patient_global_assessment_arthritis_activity.v1 (NEW)
+- openEHR-EHR-OBSERVATION.disease_activity_index_joint_score.v1 (NEW)
+
+####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/CDAI.v1.dsv?token=434441492e7631:1546300799000:4bfc296cf78e6bbaa2d3be1823bf06cb&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/CDAI.v1.dsv?token=434441492e7631:1546300799000:4bfc296cf78e6bbaa2d3be1823bf06cb&language=sv))
 ----------
 <b>Corrected Calcium</b>
 ####Description
