@@ -396,7 +396,7 @@ This page will be used to showcase the clinical models developed for this projec
 
 ####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/MADRS-S.v1.dsv?token=4d414452532d532e7631:1546300799000:4f6294a58ce23a5c158ed966ff38acfc&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/MADRS-S.v1.dsv?token=4d414452532d532e7631:1546300799000:4f6294a58ce23a5c158ed966ff38acfc&language=sv))
 ----------
-<b>Mini Nutrional Assessment</b> (MNA) 
+<b>Mini Nutritional Assessment</b> (MNA) 
 ####Description
 - The Mini Nutritional Assessment (MNA) is a risk assessment tool for malnutrition. The tool is validated to help detect geriatric patients age 65 and above who are malnourished or at risk of developing malnutrition.
 
