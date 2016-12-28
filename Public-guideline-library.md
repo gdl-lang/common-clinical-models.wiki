@@ -270,7 +270,7 @@ This page will be used to showcase the clinical models developed for this projec
 
 ####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/ESS.v1.dsv?token=4553532e7631:1546300799000:c9a859d9cbb453b5d54dfcdca9b4a0b4&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/ESS.v1.dsv?token=4553532e7631:1546300799000:c9a859d9cbb453b5d54dfcdca9b4a0b4&language=sv))
 ----------
-<b>Estimated Average Glucose</b>
+<b>Estimated Average Glucose</b> (eAG)
 ####Description
 - Conversion of HbA1c to Estimated Average Glucose (eAG).
 
