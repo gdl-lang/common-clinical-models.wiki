@@ -600,7 +600,7 @@ This page will be used to showcase the clinical models developed for this projec
 ####Archetype dependency
 - openEHR-EHR-OBSERVATION.whodas_2_0.v1 (NEW)
 
-####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/WHODAS_2.0_12_item_score.v1.dsv?token=57484f4441535f322e305f31325f6974656d5f73636f72652e7631:1546300799000:c7fad84324431f902e2407eeeb68d4d7&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/WHODAS_2.0_12_item_score.v1.dsv?token=57484f4441535f322e305f31325f6974656d5f73636f72652e7631:1546300799000:c7fad84324431f902e2407eeeb68d4d7&language=sv))
+####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/WHODAS_2.0_12.v1.dsv?token=57484f4441535f322e305f31322e7631:1546300799000:9fa6f28b999688d98f26bd5e73cfb934&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/WHODAS_2.0_12.v1.dsv?token=57484f4441535f322e305f31322e7631:1546300799000:9fa6f28b999688d98f26bd5e73cfb934&language=sv))
 ----------
 <b>WHO Disability Assessment Schedule - 36 item</b> (WHODAS)
 ####Description
@@ -609,7 +609,7 @@ This page will be used to showcase the clinical models developed for this projec
 ####Archetype dependency
 - openEHR-EHR-OBSERVATION.whodas_2_0.v1 (NEW)
 
-####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/WHODAS_2.0_36_item_scores.v1.dsv?token=57484f4441535f322e305f33365f6974656d5f73636f7265732e7631:1546300799000:2cd8e5eae9ca8822e3cb88bbb8e2dff2&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/WHODAS_2.0_36_item_scores.v1.dsv?token=57484f4441535f322e305f33365f6974656d5f73636f7265732e7631:1546300799000:2cd8e5eae9ca8822e3cb88bbb8e2dff2&language=sv))
+####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/WHODAS_2.0_36.v1.dsv?token=57484f4441535f322e305f33362e7631:1546300799000:ab75242f67fa3ee4140c3cddb90c9e91&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/WHODAS_2.0_36.v1.dsv?token=57484f4441535f322e305f33362e7631:1546300799000:ab75242f67fa3ee4140c3cddb90c9e91&language=sv))
 ----------
 <b>Young Mania Rating Scale</b> (YMRS)
 ####Description
