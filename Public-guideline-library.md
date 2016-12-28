@@ -218,7 +218,17 @@ This page will be used to showcase the clinical models developed for this projec
 
 ####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/CURB-65.v1.dsv?token=435552422d36352e7631:1546300799000:9cca3638674d879c4523e21e77c9e042&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/CURB-65.v1.dsv?token=435552422d36352e7631:1546300799000:9cca3638674d879c4523e21e77c9e042&language=sv))
 ----------
-<b>DAS28-CRP</b> 
+<b>DASH for recurrent VTE</b> 
+####Description
+- The DASH Prediction Score is an instrument for risk assessment of recurring venous thromboembolism (VTE) in patients with first time unprovoked VTE, and thereby aid in evaluating the need for continous anticoagulant therapy. For specific risk rates, please see the detailed description.
+
+####Archetype dependencies
+- openEHR-EHR-OBSERVATION.basic_demographic.v1 (NEW)
+- openEHR-EHR-OBSERVATION.dash_for_recurrent_vte.v1 (NEW)
+
+####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/DASH_VTE.v1.dsv?token=444153485f5654452e7631:1546300799000:996a78952adc51ebdb054ebeba18be49&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/DASH_VTE.v1.dsv?token=444153485f5654452e7631:1546300799000:996a78952adc51ebdb054ebeba18be49&language=sv))
+----------
+<b>Disease Activity Score 28-CRP</b> (DAS28-CRP)
 ####Description
 - Disease activity score 28-CRP (DAS28-CRP) is a calculated score for assessing disease activity in individuals with rheumatoid arthritis (RA). It is calculated from a formula using four parameters: the number of tender Disease activity score 28-CRP (DAS28-CRP) is a calculated score for assessing disease activity in individuals with rheumatoid arthritis (RA). It is calculated from a formula using four parameters: the number of tender (0 - 28) and swollen (0 - 28) joints the patient has, the patient global assessment of disease activity (on a visual analogue scale 0.0 -100.0), and the patient's circulating level of the inflammatory biomarker C-reactive protein (CRP).
 
@@ -230,7 +240,7 @@ This page will be used to showcase the clinical models developed for this projec
 
 ####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/DAS28-CRP.v1.dsv?token=44415332382d4352502e7631:1546300799000:9f143b5250337fc1ff5a38c4de7d2cf1&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/DAS28-CRP.v1.dsv?token=44415332382d4352502e7631:1546300799000:9f143b5250337fc1ff5a38c4de7d2cf1&language=sv))
 ----------
-<b>DAS28-ESR</b> 
+<b>Disease Activity Score 28-ESR</b> (DAS28-ESR
 ####Description
 - Disease activity score 28-ESR (DAS28-ESR) is a calculated score for assessing disease activity in individuals with rheumatoid arthritis (RA). It is calculated from a formula using four parameters: the number of tender (0 - 28) and swollen (0 - 28) joints the patient has, the patient global assessment of disease activity (on a visual analogue scale 0.0 -100.0), and the patient's erythrocyte sedimentation rate (ESR).
 
@@ -241,16 +251,6 @@ This page will be used to showcase the clinical models developed for this projec
 - openEHR-EHR-OBSERVATION.disease_activity_index_joint_score.v1 (NEW)
 
 ####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/DAS28-ESR.v1.dsv?token=44415332382d4553522e7631:1546300799000:c560a70d375ca02abf1ef59ec1d568aa&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/DAS28-ESR.v1.dsv?token=44415332382d4553522e7631:1546300799000:c560a70d375ca02abf1ef59ec1d568aa&language=sv))
-----------
-<b>DASH for recurrent VTE</b> 
-####Description
-- The DASH Prediction Score is an instrument for risk assessment of recurring venous thromboembolism (VTE) in patients with first time unprovoked VTE, and thereby aid in evaluating the need for continous anticoagulant therapy. For specific risk rates, please see the detailed description.
-
-####Archetype dependencies
-- openEHR-EHR-OBSERVATION.basic_demographic.v1 (NEW)
-- openEHR-EHR-OBSERVATION.dash_for_recurrent_vte.v1 (NEW)
-
-####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/DASH_VTE.v1.dsv?token=444153485f5654452e7631:1546300799000:996a78952adc51ebdb054ebeba18be49&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/DASH_VTE.v1.dsv?token=444153485f5654452e7631:1546300799000:996a78952adc51ebdb054ebeba18be49&language=sv))
 ----------
 <b>Downton Fall Risk Index</b> (DFRI)
 ####Description
