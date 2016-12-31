@@ -326,7 +326,16 @@ This page will be used to showcase the clinical models developed for this projec
 
 ####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/GFR_Cockcroft-Gault.v1.dsv?token=4746525f436f636b63726f66742d4761756c742e7631:1546300799000:5d298492c807cf1a54fb1622954b7e2a&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/GFR_Cockcroft-Gault.v1.dsv?token=4746525f436f636b63726f66742d4761756c742e7631:1546300799000:5d298492c807cf1a54fb1622954b7e2a&language=sv))
 ----------
-<b>HAD</b> (The Hospital Anxiety and Depression Scale)
+<b>The Hamilton Anxiety Scale</b> (HAM-A)
+####Description
+- The Hamilton Anxiety Scale is used to rate severity of anxiety in order to assess new patients as well as track severity of condition over time. It consists of 14 items, and the result is rated per severity of condition, where ≤17p indicates mild, 18-24p mild to moderate, 25-30p moderate to severe and >30 severe anxiety.
+
+####Archetype dependencies
+- openEHR-EHR-OBSERVATION.hamilton_anxiety_scale.v1 (NEW)
+
+####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/HAM-A.v1.dsv?token=48414d2d412e7631:1546300799000:26d86f6e1c260465c9d600b171358327&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/HAM-A.v1.dsv?token=48414d2d412e7631:1546300799000:26d86f6e1c260465c9d600b171358327&language=sv))
+----------
+<b>The Hospital Anxiety and Depression Scale</b> (HAD)
 ####Description
 - The Hospital Anxiety and Depression Scale is used to measure levels of anxiety and/or depression in the setting of non-psychiatric hospital clinics. The scale is intended for screening and is not to be considered a diagnostic tool in itself. 
 
