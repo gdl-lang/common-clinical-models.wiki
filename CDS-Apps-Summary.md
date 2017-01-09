@@ -5,6 +5,7 @@ Total apps: xx
 
 ## Primary care
 [ABCD2 Score](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library#description)
+
 [AIR Score](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library#description-2)
 
 ## Cardiology
