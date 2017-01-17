@@ -16,7 +16,6 @@ This page will be used to showcase the clinical models developed for this projec
 - openEHR-EHR-EVALUATION.basic_demographic.v1 (NEW)
 - openEHR-EHR-OBSERVATION.blood_pressure.v1 (openEHR CKM)
 
-
 ####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/ABCD2.v1.dsv?token=41424344322e7631:1546300799000:29d369f63178b61a114751bf08656db9&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/ABCD2.v1.dsv?token=41424344322e7631:1546300799000:29d369f63178b61a114751bf08656db9&language=sv))
 ----------
 <b>ABC Score for massive transfusion</b>
