@@ -12,8 +12,8 @@ This page will be used to showcase the clinical models developed for this projec
 - The ABCD2 Score is a risk prediction tool developed to aid clinical assessment in determining the risk of subsequent stroke in patients presenting with TIA. It is based on five parameters including age, blood pressure, clinical features of the TIA, symptom duration and diabetes mellitus.
 
 ####Archetype dependency
-- openEHR-EHR-EVALUATION.abcd2_score.v1 (NEW)
-- openEHR-EHR-EVALUATION.basic_demographic.v1 (NEW)
+- openEHR-EHR-OBSERVATION.abcd2_score.v1 (NEW)
+- openEHR-EHR-OBSERVATION.basic_demographic.v1 (NEW)
 - openEHR-EHR-OBSERVATION.blood_pressure.v1 (openEHR CKM)
 
 ####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/ABCD2.v1.dsv?token=41424344322e7631:1546300799000:29d369f63178b61a114751bf08656db9&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/ABCD2.v1.dsv?token=41424344322e7631:1546300799000:29d369f63178b61a114751bf08656db9&language=sv))
@@ -46,9 +46,9 @@ ABC score was the simplest and the quickest, but least accurate (13.1%), in an e
 
 ####Archetype dependency
 - openEHR-EHR-OBSERVATION.air_score.v1 (NEW)
-- openEHR-EHR-EVALUATION.air_score_assessment.v1 (NEW)
 - openEHR-EHR-OBSERVATION.lab_test_c_reactive_protein.v1 (NEW)
 - openEHR-EHR-OBSERVATION.lab_test-full_blood_count.v1 (openEHR CKM)
+- openEHR-EHR-EVALUATION.air_score_assessment.v1 (NEW)
 
 ####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/AIR.v1.dsv?token=4149522e7631:1546300799000:27cdcc885a8436693c42856b4d44a1f2&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/AIR.v1.dsv?token=4149522e7631:1546300799000:27cdcc885a8436693c42856b4d44a1f2&language=sv))
 
@@ -104,9 +104,9 @@ ABC score was the simplest and the quickest, but least accurate (13.1%), in an e
 - The ASSIGN score was developed in 2006 at the University of Dundee, Scotland based on the SIGN (Scottish Intercollegiate Guidelines Network) method of ascertaining cardiovascular risk estimation. The term ASSIGN is derived from "ASSessing cardiovascular risk using SIGN" guidelines.
 
 ####Archetype dependencies
-- openEHR-EHR-OBSERVATION.blood_pressure.v1 (openEHR CKM)
-- openEHR-EHR-OBSERVATION.basic_demographic.v1 (NEW)
 - openEHR-EHR-OBSERVATION.assign_score.v1 (NEW)
+- openEHR-EHR-OBSERVATION.basic_demographic.v1 (NEW)
+- openEHR-EHR-OBSERVATION.blood_pressure.v1 (openEHR CKM)
 - openEHR-EHR-OBSERVATION.lab_test_lipids.v1 (openEHR CKM)
 
 ####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/ASSIGN.v1.dsv?token=41535349474e2e7631:1546300799000:b2e8159eb4e8dc235e52107a5fe2af73&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/ASSIGN.v1.dsv?token=41535349474e2e7631:1546300799000:b2e8159eb4e8dc235e52107a5fe2af73&language=sv))
@@ -213,9 +213,9 @@ ABC score was the simplest and the quickest, but least accurate (13.1%), in an e
 
 ####Archetype dependency
 - openEHR-EHR-OBSERVATION.clinical_disease_activity_index.v1 (NEW)
-- openEHR-EHR-OBSERVATION.provider_global_assessment_arthritis_activity.v1 (NEW)
-- openEHR-EHR-OBSERVATION.patient_global_assessment_arthritis_activity.v1 (NEW)
 - openEHR-EHR-OBSERVATION.disease_activity_index_joint_score.v1 (NEW)
+- openEHR-EHR-OBSERVATION.patient_global_assessment_arthritis_activity.v1 (NEW)
+- openEHR-EHR-OBSERVATION.provider_global_assessment_arthritis_activity.v1 (NEW)
 
 ####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/CDAI.v1.dsv?token=434441492e7631:1546300799000:4bfc296cf78e6bbaa2d3be1823bf06cb&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/CDAI.v1.dsv?token=434441492e7631:1546300799000:4bfc296cf78e6bbaa2d3be1823bf06cb&language=sv))
 ----------
@@ -235,8 +235,8 @@ ABC score was the simplest and the quickest, but least accurate (13.1%), in an e
 
 ####Archetype dependencies
 - openEHR-EHR-OBSERVATION.crb_65.v1 (NEW)
-- openEHR-EHR-EVALUATION.crb_65_assessment.v1 (NEW)
 - openEHR-EHR-OBSERVATION.crb_65_questionnaire.v1 (NEW)
+- openEHR-EHR-EVALUATION.crb_65_assessment.v1 (NEW)
 
 ####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/CRB-65.v1.dsv?token=4352422d36352e7631:1546300799000:b3269e368f69903d9272f0edc2c6c7a9&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/CRB-65.v1.dsv?token=4352422d36352e7631:1546300799000:b3269e368f69903d9272f0edc2c6c7a9&language=sv))
 
@@ -247,8 +247,8 @@ ABC score was the simplest and the quickest, but least accurate (13.1%), in an e
 
 ####Archetype dependencies
 - openEHR-EHR-OBSERVATION.curb_65.v1 (NEW)
-- openEHR-EHR-EVALUATION.curb_65_assessment.v1 (NEW)
 - openEHR-EHR-OBSERVATION.curb_65_questionnaire.v1 (NEW)
+- openEHR-EHR-EVALUATION.curb_65_assessment.v1 (NEW)
 
 ####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/CURB-65.v1.dsv?token=435552422d36352e7631:1546300799000:9cca3638674d879c4523e21e77c9e042&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/CURB-65.v1.dsv?token=435552422d36352e7631:1546300799000:9cca3638674d879c4523e21e77c9e042&language=sv))
 ----------
@@ -267,10 +267,10 @@ ABC score was the simplest and the quickest, but least accurate (13.1%), in an e
 - Disease activity score 28-CRP (DAS28-CRP) is a calculated score for assessing disease activity in individuals with rheumatoid arthritis (RA). It is calculated from a formula using four parameters: the number of tender Disease activity score 28-CRP (DAS28-CRP) is a calculated score for assessing disease activity in individuals with rheumatoid arthritis (RA). It is calculated from a formula using four parameters: the number of tender (0 - 28) and swollen (0 - 28) joints the patient has, the patient global assessment of disease activity (on a visual analogue scale 0.0 -100.0), and the patient's circulating level of the inflammatory biomarker C-reactive protein (CRP).
 
 ####Archetype dependencies
-- openEHR-EHR-OBSERVATION.disease_activity_score_28_crp.v1 (NEW)
-- openEHR-EHR-OBSERVATION.patient_global_assessment_arthritis_activity.v1 (NEW)
-- openEHR-EHR-OBSERVATION.lab_test_c_reactive_protein.v1 (NEW)
 - openEHR-EHR-OBSERVATION.disease_activity_index_joint_score.v1 (NEW)
+- openEHR-EHR-OBSERVATION.disease_activity_score_28_crp.v1 (NEW)
+- openEHR-EHR-OBSERVATION.lab_test_c_reactive_protein.v1 (NEW)
+- openEHR-EHR-OBSERVATION.patient_global_assessment_arthritis_activity.v1 (NEW)
 
 ####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/DAS28-CRP.v1.dsv?token=44415332382d4352502e7631:1546300799000:9f143b5250337fc1ff5a38c4de7d2cf1&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/DAS28-CRP.v1.dsv?token=44415332382d4352502e7631:1546300799000:9f143b5250337fc1ff5a38c4de7d2cf1&language=sv))
 ----------
@@ -279,10 +279,10 @@ ABC score was the simplest and the quickest, but least accurate (13.1%), in an e
 - Disease activity score 28-ESR (DAS28-ESR) is a calculated score for assessing disease activity in individuals with rheumatoid arthritis (RA). It is calculated from a formula using four parameters: the number of tender (0 - 28) and swollen (0 - 28) joints the patient has, the patient global assessment of disease activity (on a visual analogue scale 0.0 -100.0), and the patient's erythrocyte sedimentation rate (ESR).
 
 ####Archetype dependencies
-- openEHR-EHR-OBSERVATION.disease_activity_score_28_esr.v1 (NEW)
-- openEHR-EHR-OBSERVATION.patient_global_assessment_arthritis_activity.v1 (NEW)
-- openEHR-EHR-OBSERVATION.lab_test-esr.v1 (NEW)
 - openEHR-EHR-OBSERVATION.disease_activity_index_joint_score.v1 (NEW)
+- openEHR-EHR-OBSERVATION.disease_activity_score_28_esr.v1 (NEW)
+- openEHR-EHR-OBSERVATION.lab_test-esr.v1 (NEW)
+- openEHR-EHR-OBSERVATION.patient_global_assessment_arthritis_activity.v1 (NEW)
 
 ####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/DAS28-ESR.v1.dsv?token=44415332382d4553522e7631:1546300799000:c560a70d375ca02abf1ef59ec1d568aa&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/DAS28-ESR.v1.dsv?token=44415332382d4553522e7631:1546300799000:c560a70d375ca02abf1ef59ec1d568aa&language=sv))
 ----------
@@ -464,10 +464,10 @@ ABC score was the simplest and the quickest, but least accurate (13.1%), in an e
 - The Mini Nutritional Assessment (MNA) is a risk assessment tool for malnutrition. The tool is validated to help detect geriatric patients age 65 and above who are malnourished or at risk of developing malnutrition.
 
 ####Archetype dependencies
-- openEHR-EHR-OBSERVATION.mini_nutritional_assessment.v1 (NEW)
+- openEHR-EHR-OBSERVATION.body_mass_index.v1 (OpenEHR CKM)
 - openEHR-EHR-OBSERVATION.body_weight.v1 (OpenEHR CKM)
 - openEHR-EHR-OBSERVATION.height.v1 (OpenEHR CKM)
-- openEHR-EHR-OBSERVATION.body_mass_index.v1 (OpenEHR CKM)
+- openEHR-EHR-OBSERVATION.mini_nutritional_assessment.v1 (NEW)
 
 ####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/MNA.v1.dsv?token=4d4e412e7631:1546300799000:282684a5ba5df3f862bf759b18858364&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/MNA.v1.dsv?token=4d4e412e7631:1546300799000:282684a5ba5df3f862bf759b18858364&language=sv))
 
@@ -480,10 +480,10 @@ ABC score was the simplest and the quickest, but least accurate (13.1%), in an e
 - openEHR-EHR-OBSERVATION.avpu.v1 (Norwegian CKM)
 - openEHR-EHR-OBSERVATION.blood_pressure.v1 (openEHR CKM)
 - openEHR-EHR-OBSERVATION.body_temperature.v1 (openEHR CKM)
-- openEHR-EHR-OBSERVATION.urine_output.v1 (NEW)
 - openEHR-EHR-OBSERVATION.mews.v1 (NEW)
 - openEHR-EHR-OBSERVATION.pulse.v1 (openEHR CKM)
 - openEHR-EHR-OBSERVATION.respiration.v1 (openEHR CKM)
+- openEHR-EHR-OBSERVATION.urine_output.v1 (NEW)
 
 ####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/MEWS.v1.dsv?token=4d4557532e7631:1546300799000:95f3a5d781a0b2423b8a64558678ea17&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/MEWS.v1.dsv?token=4d4557532e7631:1546300799000:95f3a5d781a0b2423b8a64558678ea17&language=sv))
 ///
@@ -522,13 +522,13 @@ ABC score was the simplest and the quickest, but least accurate (13.1%), in an e
 - NEWS (National Early Warning Score) is a clinical score developed to standardize an objective method used to indicate a patient's degree of clinical deterioration. The current version is issued by the UK Royal College of Physicians.
 
 ####Archetype dependencies
+- openEHR-EHR-OBSERVATION.avpu.v1 (Norwegian CKM)
+- openEHR-EHR-OBSERVATION.blood pressure.v1 (OpenEHR CKM)
+- openEHR-EHR-OBSERVATION.body_temperature.v1 (openEHR CKM)
+- openEHR-EHR-OBSERVATION.lab_test-blood_gases.v1 (OpenEHR CKM)
 - openEHR-EHR-EVALUTAION.news_assessment.v1 (NEW)
 - openEHR-EHR-OBSERVATION.news_uk_rcp.v1 (OpenEHR CKM)
-- openEHR-EHR-OBSERVATION.blood pressure.v1 (OpenEHR CKM)
 - openEHR-EHR-OBSERVATION.oxygen_therapy.v1 (NEW)
-- openEHR-EHR-OBSERVATION.lab_test-blood_gases.v1 (OpenEHR CKM)
-- openEHR-EHR-OBSERVATION.avpu.v1 (Norwegian CKM)
-- openEHR-EHR-OBSERVATION.body_temperature.v1 (openEHR CKM)
 - openEHR-EHR-OBSERVATION.pulse.v1 (openEHR CKM)
 - openEHR-EHR-OBSERVATION.respiration.v1 (openEHR CKM)
 
@@ -569,8 +569,8 @@ ABC score was the simplest and the quickest, but least accurate (13.1%), in an e
 - The Parkland formula for burns is used to estimate fluid requirements during the first 24 hours in burn patients. The formula: TBSA (%) x Wt (kg) x 4mL.
 
 ####Archetype dependencies
-- openEHR-EHR-OBSERVATION.parkland_formula_for_burns.v1 (NEW)
 - openEHR-EHR-OBSERVATION.body_weight.v1 (OpenEHR CKM)
+- openEHR-EHR-OBSERVATION.parkland_formula_for_burns.v1 (NEW)
 
 ####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/Parkland_Formula.v1.dsv?token=5061726b6c616e645f466f726d756c612e7631:1546300799000:1005ea78071e50f94b7887d096b1d122&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/Parkland_Formula.v1.dsv?token=5061726b6c616e645f466f726d756c612e7631:1546300799000:1005ea78071e50f94b7887d096b1d122&language=sv))
 ----------
@@ -632,11 +632,11 @@ ABC score was the simplest and the quickest, but least accurate (13.1%), in an e
 - Simplified disease activity index (SDAI) is a composite score for assessing disease activity in individuals with rheumatoid arthritis (RA). It is the numerical sum of five parameters: the number of tender (0 - 28) and swollen (0 - 28) joints the patient has, the visual analogue scale scores for patient (0 - 10) and physician (0 - 10) global assessments of the level of disease activity [0.0 = low disease activity/patient doing very well; 10.0 = high disease activity/patient doing very poor], and the patient's circulating level of the inflammatory biomarker C-reactive protein (CRP).
 
 ####Archetype dependency
-- openEHR-EHR-OBSERVATION.simplified_disease_activity_index.v1 (NEW)
-- openEHR-EHR-OBSERVATION.provider_global_assessment_arthritis_activity.v1 (NEW)
-- openEHR-EHR-OBSERVATION.patient_global_assessment_arthritis_activity.v1 (NEW)
 - openEHR-EHR-OBSERVATION.disease_activity_index_joint_score.v1 (NEW)
 - openEHR-EHR-OBSERVATION.lab_test_c_reactive_protein.v1 (NEW)
+- openEHR-EHR-OBSERVATION.patient_global_assessment_arthritis_activity.v1 (NEW)
+- openEHR-EHR-OBSERVATION.provider_global_assessment_arthritis_activity.v1 (NEW)
+- openEHR-EHR-OBSERVATION.simplified_disease_activity_index.v1 (NEW)
 
 ####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/SDAI.v1.dsv?token=534441492e7631:1546300799000:463586cd52f7b0c324620fd3219ff927&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/SDAI.v1.dsv?token=534441492e7631:1546300799000:463586cd52f7b0c324620fd3219ff927&language=sv))
 ----------
@@ -668,12 +668,12 @@ ABC score was the simplest and the quickest, but least accurate (13.1%), in an e
 - The TIMI Score for STEMI (The Thrombolysis in Myocardial Infarction risk score for STEMI) derives from the InTIME II trial of 15,000 STEMI patients in a study which included the use of thrombolytics. 
 
 ####Archetype dependencies
-- openEHR-EHR-EVALUATION.killip_categorisation.v1 (NEW)
 - openEHR-EHR-OBSERVATION.basic_demographic.v1 (NEW)
 - openEHR-EHR-OBSERVATION.blood_pressure.v1 (openEHR CKM)
 - openEHR-EHR-OBSERVATION.body_weight.v1 (CKM)
 - openEHR-EHR-OBSERVATION.pulse.v1 (Norwegian CKM)
 - openEHR-EHR-OBSERVATION.timi_risk_for_stemi.v1 (NEW)
+- openEHR-EHR-EVALUATION.killip_categorisation.v1 (NEW)
 
 ####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/TIMI_STEMI.v1.dsv?token=54494d495f5354454d492e7631:1546300799000:b09ce69af0d1c9a4f12a6c1cfcb4beb2&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/TIMI_STEMI.v1.dsv?token=54494d495f5354454d492e7631:1546300799000:b09ce69af0d1c9a4f12a6c1cfcb4beb2&language=sv))
 
@@ -711,8 +711,8 @@ ABC score was the simplest and the quickest, but least accurate (13.1%), in an e
 - Yale-Brown obsessive compulsive scale (Y-BOCS) is a 10-item self-reported questionnaire used to assess the severity of symptoms, as well as monitor treatment improvement in patients with obsessive compulsive disorder (OCD). 5 items measure obsessions and 5 items measure compulsions, all in terms of the time occupied, how much they interfere with functioning, the patient’s degree of distress, and his or her attempts to resist symptoms and the ability to control them successfully. Each item is rated 0 = no symptoms to 4 = extreme symptoms, yielding a minimum possible score  = 0 and a maximum possible score = 40.
 
 ####Archetype dependency
-- openEHR-EHR-EVALUATION.yale_brown_obsessive_compulsive_scale.v1 (NEW)
 - openEHR-EHR-OBSERVATION.yale_brown_obsessive_compulsive_scale.v1 (NEW)
+- openEHR-EHR-EVALUATION.yale_brown_obsessive_compulsive_scale.v1 (NEW)
 
 ####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/Y-BOCS.v1.dsv?token=592d424f43532e7631:1546300799000:89563e8f1f9d7cfd1c68cbce22918531&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/Y-BOCS.v1.dsv?token=592d424f43532e7631:1546300799000:89563e8f1f9d7cfd1c68cbce22918531&language=sv))
 ----------
