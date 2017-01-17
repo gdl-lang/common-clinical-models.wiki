@@ -19,6 +19,19 @@ This page will be used to showcase the clinical models developed for this projec
 
 ####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/ABCD2.v1.dsv?token=41424344322e7631:1546300799000:29d369f63178b61a114751bf08656db9&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/ABCD2.v1.dsv?token=41424344322e7631:1546300799000:29d369f63178b61a114751bf08656db9&language=sv))
 ----------
+<b>ABC Score for massive transfusion</b>
+####Description
+- Assessment of Blood Consumption (ABC) Score is used for early and rapid estimation of the need for massive transfusion in acutely injured patients, using four simple clinical and bedside criteria: penetrating mechanism of injury, arrival systolic blood pressure of 90 mmHg or less, arrival heart rate of 120 bpm or greater, and positive FAST (focused assessment with sonography in trauma). The presence of any variable contributes one point to the total score giving a minimum score of 0 and a maximum possible score of 4. A score of 2 or greater is likely to require massive transfusion.
+ABC score was the simplest and the quickest, but least accurate (13.1%), in an efficiency assessment of massive transfusion scoring systems, when compared with trauma associated severe haemorrhage (TASH) and emergency transfusion score (ETS).
+
+####Archetype dependency
+- openEHR-EHR-OBSERVATION.abc_score_massive_transfusion.v1 (NEW)
+- openEHR-EHR-OBSERVATION.blood_pressure.v1 (openEHR CKM)
+- openEHR-EHR-OBSERVATION.imaging_exam-FAST.v1 (NEW)
+- openEHR-EHR-OBSERVATION.pulse.v1 (openEHR CKM)
+
+####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/ABC_massive_transfusion.v1.dsv?token=4142435f6d6173736976655f7472616e73667573696f6e2e7631:1546300799000:f116ac3223887878f943dbf44215e021&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/ABC_massive_transfusion.v1.dsv?token=4142435f6d6173736976655f7472616e73667573696f6e2e7631:1546300799000:f116ac3223887878f943dbf44215e021&language=sv))
+----------
 <b>ACR/EULAR Rheumatoid Arthritis</b>
 ####Description
 - Criteria developed by the ACR (American College of Rheumatology)/EULAR (European League Against Rheumatism) working groups in 2010 used to identify early signs that would make a high likelihood of “definite RA” (Rheumatoid Arthritis) of otherwise undiagnosed patients with undifferentiated synovitis.
@@ -50,6 +63,15 @@ This page will be used to showcase the clinical models developed for this projec
 - openEHR-EHR-EVALUATION.acr_assessment_kdigo.v1 (NEW)
 
 ####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/ACR.v1.dsv?token=4143522e7631:1546300799000:bdb8cfdc3f63a4868933dd208a31114b&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/ACR.v1.dsv?token=4143522e7631:1546300799000:bdb8cfdc3f63a4868933dd208a31114b&language=sv))
+----------
+<b>Alvarado Score</b>
+####Description
+- The Alvarado score was developed to assist in diagnosing appendicitis. A score ≤3p indicates low probability of appendicitis, whereas a CT scan is recommended for scores 4-6p. ≥7 warrants surgical consultation.
+
+####Archetype dependency
+- openEHR-EHR-OBSERVATION.alvarado_score.v1 (NEW)
+
+####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/Alvarado.v1.dsv?token=416c76617261646f2e7631:1546300799000:a38bf2377f5a62ad421edfd193f8a924&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/Alvarado.v1.dsv?token=416c76617261646f2e7631:1546300799000:a38bf2377f5a62ad421edfd193f8a924&language=sv))
 ----------
 <b>Apgar Score</b>
 ####Description
@@ -89,6 +111,19 @@ This page will be used to showcase the clinical models developed for this projec
 - openEHR-EHR-OBSERVATION.lab_test_lipids.v1 (openEHR CKM)
 
 ####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/ASSIGN.v1.dsv?token=41535349474e2e7631:1546300799000:b2e8159eb4e8dc235e52107a5fe2af73&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/ASSIGN.v1.dsv?token=41535349474e2e7631:1546300799000:b2e8159eb4e8dc235e52107a5fe2af73&language=sv))
+----------
+<b>ATRIA Stroke Risk Score</b>
+####Description
+- ATRIA (anticoagulation and risk factors in atrial fibrillation) stroke risk score is used to determine the risk of stroke in patients with atrial fibrillation. It is the sum of points assigned for the presence (or absence) of certain risk factors: previous stroke, age, sex, comorbidities (diabetes, congestive heart failure, hypertension), proteinuria, and eGFR < 45ml/min (or end stage renal disease) in the patient. The ATRIA stroke risk score takes a value between 0 - 15, and it is from this score that ATRIA stroke risk is predicted. A score between 0 - 5 predicts a risk of ischaemic stroke/TE less than 1%; a score of 6 predicts 1 - <2% risk; and a score >6 predicts ≥2% risk.
+
+####Archetype dependencies
+- openEHR-EHR-OBSERVATION.ATRIA_stroke_risk_score.v1 (NEW)
+- openEHR-EHR-OBSERVATION.basic_demographic.v1 (NEW)
+- openEHR-EHR-OBSERVATION.estimated_glomerular_filtration_rate.v1 (openEHR CKM)
+- openEHR-EHR-OBSERVATION.history_prior_medical_diagnosis.v1 (NEW)
+- openEHR-EHR-OBSERVATION.lab_test_microalbumin.v1 (openEHR CKM)
+
+####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/ATRIA.v1.dsv?token=41545249412e7631:1546300799000:3dcf54b91961160aebb39860f3c22805&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/ATRIA.v1.dsv?token=41545249412e7631:1546300799000:3dcf54b91961160aebb39860f3c22805&language=sv))
 ----------
 <b>AUDIT-C</b>
 ####Description
@@ -260,6 +295,26 @@ This page will be used to showcase the clinical models developed for this projec
 - openEHR-EHR-OBSERVATION.downton_fall_risk_index.v1 (NEW)
 
 ####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/DFRI.v1.dsv?token=444652492e7631:1546300799000:1d7108e5135325ae75ac78a658210499&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/DFRI.v1.dsv?token=444652492e7631:1546300799000:1d7108e5135325ae75ac78a658210499&language=sv))
+----------
+<b>Drug Use Disorders Identification Test</b> (DUDIT)
+####Description
+- Drug use disorders identification test (DUDIT) is a screening test for identifying individuals with drug-related problems, those in the risk zone, and those who clearly do not have drug-related problems. The test consists of 11 items or psychometric indicators which help assess drug-use patterns and various drug-related problems. The first 9 items are scored 0, 1, 2, 3 or 4, while the 10th and 11th items (assessing "harmful use" and "concern from others" respectively) are scored 0, 2 or 4. Minimum total score = 0 (no drug-related problems) and maximum score = 44 (extremely dependent on multiple drugs).
+
+####Archetype dependencies
+- openEHR-EHR-OBSERVATION.drug_use_disorders_id_test.v1 (NEW)
+
+####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/DUDIT.v1.dsv?token=44554449542e7631:1546300799000:6e460f0d438f0ffb14cf2f96609090cf&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/DUDIT.v1.dsv?token=44554449542e7631:1546300799000:6e460f0d438f0ffb14cf2f96609090cf&language=sv))
+----------
+<b>Emergency Transfusion Score</b> (ETS)
+####Description
+- Emergency Transfusion Score (ETS) helps towards the prediction of Massive Transfusion (MT) risk in emergency admission patients - those requring PRBC (Packed red blood cells) and helps to avoid unnecessary cross-matching and transport of those with a low associated risk.
+
+####Archetype dependencies
+- openEHR-EHR-OBSERVATION.basic_demographic.v1 (NEW)
+- openEHR-EHR-OBSERVATION.blood_pressure.v1 (openEHR CKM)
+- openEHR-EHR-OBSERVATION.ets.v1 (NEW)
+
+####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/ETS.v1.dsv?token=4554532e7631:1546300799000:2e4d9699c5e3065ca65c8281b776341d&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/ETS.v1.dsv?token=4554532e7631:1546300799000:2e4d9699c5e3065ca65c8281b776341d&language=sv))
 ----------
 <b>Epworth Sleepiness Scale</b> (ESS)
 ####Description
@@ -608,6 +663,20 @@ This page will be used to showcase the clinical models developed for this projec
 
 
 ####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/TRI.v1.dsv?token=5452492e7631:1546300799000:80214541910854b64cabcd81cf3f197b&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/TRI.v1.dsv?token=5452492e7631:1546300799000:80214541910854b64cabcd81cf3f197b&language=sv))
+----------
+<b>TIMI for STEMI</b>
+####Description
+- The TIMI Score for STEMI (The Thrombolysis in Myocardial Infarction risk score for STEMI) derives from the InTIME II trial of 15,000 STEMI patients in a study which included the use of thrombolytics. 
+
+####Archetype dependencies
+- openEHR-EHR-EVALUATION.killip_categorisation.v1 (NEW)
+- openEHR-EHR-OBSERVATION.basic_demographic.v1 (NEW)
+- openEHR-EHR-OBSERVATION.blood_pressure.v1 (openEHR CKM)
+- openEHR-EHR-OBSERVATION.body_weight.v1 (CKM)
+- openEHR-EHR-OBSERVATION.pulse.v1 (Norwegian CKM)
+- openEHR-EHR-OBSERVATION.timi_risk_for_stemi.v1 (NEW)
+
+####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/TIMI_STEMI.v1.dsv?token=54494d495f5354454d492e7631:1546300799000:b09ce69af0d1c9a4f12a6c1cfcb4beb2&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/TIMI_STEMI.v1.dsv?token=54494d495f5354454d492e7631:1546300799000:b09ce69af0d1c9a4f12a6c1cfcb4beb2&language=sv))
 
 ----------
 <b>Wells’ Criteria for DVT</b>
@@ -640,10 +709,11 @@ This page will be used to showcase the clinical models developed for this projec
 ----------
 <b>Yale-Brown Obsessive Compulsive Scale</b> (Y-BOCS)
 ####Description
-- The Young Mania Rating Scale (YMRS) is used to measure severity of manic episodes. It consists of eleven items which the clinician rates based on the assessment of the patients current condition during the course of the interview.
+- Yale-Brown obsessive compulsive scale (Y-BOCS) is a 10-item self-reported questionnaire used to assess the severity of symptoms, as well as monitor treatment improvement in patients with obsessive compulsive disorder (OCD). 5 items measure obsessions and 5 items measure compulsions, all in terms of the time occupied, how much they interfere with functioning, the patient’s degree of distress, and his or her attempts to resist symptoms and the ability to control them successfully. Each item is rated 0 = no symptoms to 4 = extreme symptoms, yielding a minimum possible score  = 0 and a maximum possible score = 40.
 
 ####Archetype dependency
-- openEHR-EHR-OBSERVATION.ymrs.v1 (NEW)
+- openEHR-EHR-EVALUATION.yale_brown_obsessive_compulsive_scale.v1 (NEW)
+- openEHR-EHR-OBSERVATION.yale_brown_obsessive_compulsive_scale.v1 (NEW)
 
 ####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/Y-BOCS.v1.dsv?token=592d424f43532e7631:1546300799000:89563e8f1f9d7cfd1c68cbce22918531&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/Y-BOCS.v1.dsv?token=592d424f43532e7631:1546300799000:89563e8f1f9d7cfd1c68cbce22918531&language=sv))
 ----------
