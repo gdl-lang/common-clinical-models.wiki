@@ -638,6 +638,15 @@ This page will be used to showcase the clinical models developed for this projec
 
 ####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/WHODAS_2.0_36.v1.dsv?token=57484f4441535f322e305f33362e7631:1546300799000:ab75242f67fa3ee4140c3cddb90c9e91&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/WHODAS_2.0_36.v1.dsv?token=57484f4441535f322e305f33362e7631:1546300799000:ab75242f67fa3ee4140c3cddb90c9e91&language=sv))
 ----------
+<b>Yale-Brown Obsessive Compulsive Scale</b> (Y-BOCS)
+####Description
+- The Young Mania Rating Scale (YMRS) is used to measure severity of manic episodes. It consists of eleven items which the clinician rates based on the assessment of the patients current condition during the course of the interview.
+
+####Archetype dependency
+- openEHR-EHR-OBSERVATION.ymrs.v1 (NEW)
+
+####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/Y-BOCS.v1.dsv?token=592d424f43532e7631:1546300799000:89563e8f1f9d7cfd1c68cbce22918531&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/Y-BOCS.v1.dsv?token=592d424f43532e7631:1546300799000:89563e8f1f9d7cfd1c68cbce22918531&language=sv))
+----------
 <b>Young Mania Rating Scale</b> (YMRS)
 ####Description
 - The Young Mania Rating Scale (YMRS) is used to measure severity of manic episodes. It consists of eleven items which the clinician rates based on the assessment of the patients current condition during the course of the interview.
