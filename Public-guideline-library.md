@@ -461,7 +461,7 @@ This page will be used to showcase the clinical models developed for this projec
 ####Archetype dependencies
 - openEHR-EHR-OBSERVATION.modified_norton_scale.v1 (NEW)
 
-####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/MNS.v1.dsv?token=4d4e532e7631:1514678400000:6dbd82de6280e5642de702443c0c4471&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/MNS.v1.dsv?token=4d4e532e7631:1514678400000:6dbd82de6280e5642de702443c0c4471&language=sv))
+####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/MNS.v1.dsv?token=4d4e532e7631:1546300799000:80fbe9d0f75e231e8f6c99f59a752879&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/MNS.v1.dsv?token=4d4e532e7631:1546300799000:80fbe9d0f75e231e8f6c99f59a752879&language=sv))
 ----------
 <b>National Early Warning Score</b> (NEWS)
 ####Description
