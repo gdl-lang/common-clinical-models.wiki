@@ -60,9 +60,9 @@ Total apps: 60
 [Glomerular Filtration Rate (Cockcroft-Gault)](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library#description)
 
 ## Neurology
-[Modified Fatigue Impact Scale (MFIS)](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library)
+[Modified Fatigue Impact Scale (MFIS)](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library#neurology)
 
-[Modified Fatigue Impact Scale - shortened (MFIS-s)](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library)
+[Modified Fatigue Impact Scale - shortened (MFIS-s)](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library#neurology)
 
 ## Primary care
 [ASSIGN Score](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library)
