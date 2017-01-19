@@ -17,46 +17,46 @@ Total apps: xx
 ## Nephrology
 
 ## Neurology
-[MFIS - Modified Fatigue Impact Scale](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library)
+[Modified Fatigue Impact Scale (MFIS)](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library)
 
-[MFIS-s - Modified Fatigue Impact Scale-shortened](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library)
+[Modified Fatigue Impact Scale - shortened (MFIS-s)](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library)
 
 ## Psychiatry
-[AUDIT-C - Alcohol Use Disorders Identification Test Consumption](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library)
+[Alcohol Use Disorders Identification Test Consumption (AUDIT-C)](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library)
 
-[AS-18 - Affective Self Rating Scale](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library)
+[Affective Self Rating Scale (AS-18)](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library)
 
-[ASRS-ADHD - Adult Self Rating Scale for ADHD](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library)
+[Adult Self Rating Scale for ADHD (ASRS-ADHD)](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library)
 
 [CAGE](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library)
 
-[CIWA-Ar - Clinical Institute Withdrawal Assessment for alcohol scale - revised](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library)
+[Clinical Institute Withdrawal Assessment for alcohol scale - revised (CIWA-Ar)](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library)
 
-[DUDIT - Drug Use Disorders Identification Test](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library)
+[Drug Use Disorders Identification Test (DUDIT)](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library)
 
-[GAD-7 - Generalized Anxiety Disorder Score](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library)
+[Generalized Anxiety Disorder Score (GAD-7)](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library)
 
-[HAM-A Hamilton Anxiety Scale](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library)
+[Hamilton Anxiety Scale (HAM-A)](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library)
 
-[HAD - Hospital Anxiety and Depression Scale](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library)
+[HHospital Anxiety and Depression Scale (HAD)](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library)
 
-[MADRS - Montgomery Åsberg Depression Rating Scale](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library)
+[Montgomery Åsberg Depression Rating Scale (MADRS)](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library)
 
-[MADRS-S - Montgomery Åsberg Depression Rating Scale Self-rated](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library)
+[Montgomery Åsberg Depression Rating Scale Self-rated (MADRS-S)](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library)
 
 [Obsessive-Compulsive Inventory - revised (OCI-r)](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library)
 
-[PDSS-SR - Panic Disorder Severity Scale Self-Rated](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library)
+[Panic Disorder Severity Scale Self-Rated (PDSS-SR](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library)
 
-[PHQ9 - Patient Health Questionnaire-9](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library)
+[Patient Health Questionnaire-9 (PHQ-9)](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library)
 
-[QIDS - Quick Inventory of Depressive Symptomology](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library)
+[Quick Inventory of Depressive Symptomology (QIDS)](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library)
 
-[SPIN - Social Phobia Inventory](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library)
+[Social Phobia Inventory (SPIN)](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library)
 
-[Y-BOCS - Yale-Brown Obsessive Compulsive Scale](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library)
+[Yale-Brown Obsessive Compulsive Scale (Y-BOCS)](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library)
 
-[YMRS - The Young Mania Rating Scale](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library)
+[The Young Mania Rating Scale (YMRS)](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library)
 
 ## Rheumatology
 
