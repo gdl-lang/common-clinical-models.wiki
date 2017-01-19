@@ -5,7 +5,7 @@ Total apps: 60
 
 ## Cardiology
 
-[ATRIA Stroke Risk Score](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library)
+[ATRIA Stroke Risk Score](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library#header-11)
 
 [CHA2DS2-VASc Score](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library)
 
