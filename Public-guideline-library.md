@@ -310,8 +310,70 @@ ABC score was the simplest and the quickest, but least accurate (13.1%), in an e
 ####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/MFIS_shortened.v1.dsv?token=4d4649535f73686f7274656e65642e7631:1546300799000:6a3b71889ae63abbe38aaacb38a556a5&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/MFIS_shortened.v1.dsv?token=4d4649535f73686f7274656e65642e7631:1546300799000:6a3b71889ae63abbe38aaacb38a556a5&language=sv))
 ----------
 ## Primary care
+<b>Body Mass Index</b> (BMI)
+####Description
+- Body Mass Index is a calculated ratio describing how an individual's body weight relates to the weight that is regarded as normal, or desirable, for the individual's height.
+
+####Archetype dependencies
+- openEHR-EHR-OBSERVATION.body_mass_index.v1 (openEHR CKM)
+- openEHR-EHR-OBSERVATION.body_weight.v1 (openEHR CKM)
+- openEHR-EHR-OBSERVATION.height.v1 (openEHR CKM)
 
 
+####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/BMI.v1.dsv?token=424d492e7631:1546300799000:f9d8373aef9a0e001982a857d67500f8&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/BMI.v1.dsv?token=424d492e7631:1546300799000:f9d8373aef9a0e001982a857d67500f8&language=sv))
+----------
+<b>Body Surface Area (Dubois)</b> (BSA)
+####Description
+- The measured or calculated surface area of a human body, commonly referred to as BSA. Dubois' formula.
+
+####Archetype dependencies
+- openEHR-EHR-OBSERVATION.body_surface_area.v1 (openEHR CKM)
+- openEHR-EHR-OBSERVATION.body_weight.v1 (openEHR CKM)
+- openEHR-EHR-OBSERVATION.height.v1 (openEHR CKM)
+
+####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/BSA_Dubois.v1.dsv?token=4253415f4475626f69732e7631:1546300799000:9e36d0093e20a698404d34acb6a954a7&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/BSA_Dubois.v1.dsv?token=4253415f4475626f69732e7631:1546300799000:9e36d0093e20a698404d34acb6a954a7&language=sv))
+----------
+<b>Body Surface Area (Mosteller)</b> (BSA)
+####Description
+- The measured or calculated surface area of a human body, commonly referred to as BSA. Mosteller's formula.
+
+####Archetype dependencies
+- openEHR-EHR-OBSERVATION.body_surface_area.v1 (openEHR CKM)
+- openEHR-EHR-OBSERVATION.body_weight.v1 (openEHR CKM)
+- openEHR-EHR-OBSERVATION.height.v1 (openEHR CKM)
+
+####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/BSA_Mosteller.v1.dsv?token=4253415f4d6f7374656c6c65722e7631:1546300799000:b2011016fcc122ef331c7c10d7aefedb&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/BSA_Mosteller.v1.dsv?token=4253415f4d6f7374656c6c65722e7631:1546300799000:b2011016fcc122ef331c7c10d7aefedb&language=sv))
+----------
+<b>Ideal Body Weight</b> (IBW)
+####Description
+- Ideal Body Weight (IBW) can be calculated in many ways and for varying purposes. This guideline relates to the Devine formula for calculating IBW as would be needed in order to assess medication doses appropriately and in cases when actual body weight must not be used. It is calculated from the height and weight with separate formulas for men and women.
+
+####Archetype dependencies
+- openEHR-EHR-OBSERVATION.basic_demographic.v1 (NEW)
+- openEHR-EHR-OBSERVATION.height.v1 (openEHR CKM)
+- openEHR-EHR-OBSERVATION.ideal_body_weight.v1 (NEW)
+
+####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/IBW.v1.dsv?token=4942572e7631:1546300799000:9546ca74e9e710d599008c55763d8ef9&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/IBW.v1.dsv?token=4942572e7631:1546300799000:9546ca74e9e710d599008c55763d8ef9&language=sv))
+----------
+<b>International Prostate Symptom Score</b> (IPSS)
+####Description
+- The International Prostate Symptom Score (IPSS) is used to assist in the rapid diagnosis of BPH (Benign Prostatic Hyperplasia), as well as monitor the symptoms over time. A score of ≤7p indicates mild, 8-19 moderate and 20-35 severe symptoms.
+
+####Archetype dependencies
+- openEHR-EHR-OBSERVATION.ipss_questionnaire.v1 (NEW)
+- openEHR-EHR-EVALUATION.ipss_assessment.v1 (NEW)
+
+####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/IPSS.v1.dsv?token=495053532e7631:1546300799000:00ddcdb6c789fb5233d99517d696cef8&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/IPSS.v1.dsv?token=495053532e7631:1546300799000:00ddcdb6c789fb5233d99517d696cef8&language=sv))
+----------
+<b>LDL Calculated</b>
+####Description
+- This application calculates LDL cholesterol, which is part of a full lipid profile. Calculated LDL cholesterol concentration is used for risk stratification of coronary heart disease (CHD) events. Furthermore, it is used to set goals for therapy (reduction of LDL cholesterol levels), to determine need for therapeutic lifestyle changes (TLC), and to determine whether cholesterol lowering drug therapy should be considered.
+
+####Archetype dependencies
+- openEHR-EHR-OBSERVATION.lab_test-lipids.v1 (openEHR CKM)
+
+####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/LDL.v1.dsv?token=4c444c2e7631:1546300799000:514f76df40e6fc2c0bfc3c4b6360f1dc&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/LDL.v1.dsv?token=4c444c2e7631:1546300799000:514f76df40e6fc2c0bfc3c4b6360f1dc&language=sv))
+----------
 ## Psychiatry
 
 
