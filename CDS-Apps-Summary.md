@@ -15,6 +15,9 @@ Total apps: xx
 ## Emergency Medicine
 
 ## Neurology
+[MFIS - Modified Fatigue Impact Scale](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library)
+
+[MFIS-s - Modified Fatigue Impact Scale-shortened](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library)
 
 ## Psychiatry
 [AUDIT-C - Alcohol Use Disorders Identification Test Consumption](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library)
