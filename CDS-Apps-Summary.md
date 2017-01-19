@@ -11,9 +11,9 @@ Total apps: 60
 
 [New York Heart Association Functional Classification (NYHA)](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library)
 
-[TIMI Score for STEMI](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library)
-
 [TIMI Risk Index (TRI)](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library)
+
+[TIMI Score for STEMI](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library)
 
 ## Critical Care
 
