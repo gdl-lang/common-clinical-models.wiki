@@ -346,6 +346,16 @@ This page will be used to showcase the clinical models developed for this projec
 
 ####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/BSA_Mosteller.v1.dsv?token=4253415f4d6f7374656c6c65722e7631:1546300799000:b2011016fcc122ef331c7c10d7aefedb&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/BSA_Mosteller.v1.dsv?token=4253415f4d6f7374656c6c65722e7631:1546300799000:b2011016fcc122ef331c7c10d7aefedb&language=sv))
 ----------
+<b>Centor Criteria</b>
+####Description
+- The Centor Criteria is a scoring system used to aid clinical assessment in determining value of testing and treatment in patients presenting with a sore throat. It consists of several factors, each contributing points to the total score generating a recommendation; (absence of) Cough (0-1), Swollen/tender anterior cervical nodes (0-1), Temperature >38° (0-1), Tonsillar exudate or swelling and  Age range (0-1), 45+ (-1), 15-44 (0), 3-14 (1)
+
+####Archetype dependency
+- openEHR-EHR-OBSERVATION.centor_criteria.v1 (NEW)
+- openEHR-EHR-EVALUATION.centor_criteria.v1 (NEW)
+
+####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/Centor_Criteria.v1.dsv?token=43656e746f725f43726974657269612e7631:1483477191992:708fe6bcdce7234987072b584c8908dc&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/Centor_Criteria.v1.dsv?token=43656e746f725f43726974657269612e7631:1483477191992:708fe6bcdce7234987072b584c8908dc&language=sv))
+----------
 <b>Ideal Body Weight</b> (IBW)
 ####Description
 - Ideal Body Weight (IBW) can be calculated in many ways and for varying purposes. This guideline relates to the Devine formula for calculating IBW as would be needed in order to assess medication doses appropriately and in cases when actual body weight must not be used. It is calculated from the height and weight with separate formulas for men and women.
