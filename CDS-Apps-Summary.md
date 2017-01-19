@@ -23,7 +23,7 @@ Total apps: xx
 
 [ABC Score for massive transfusion](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library)
 
-[AIR Score](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library)
+[Appendicitis Inflammatory Response Score (AIR Score)](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library)
 
 [Alvarado Score](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library)
 
