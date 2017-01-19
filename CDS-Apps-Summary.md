@@ -10,6 +10,9 @@ Total apps: xx
 
 ## Cardiology
 
+## Critical Care
+
+## Psychiatry
 
 # In-development CDS apps
 Total in development: yy
