@@ -6,15 +6,38 @@ Total apps: xx
 ## Primary care
 [ABCD2 Score](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library#description)
 
-[AIR Score](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library)
 
 ## Cardiology
 
 [New York Heart Association Functional Classification (NYHA)](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library)
 
+[TIMI Score for STEMI](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library)
+
+[TIMI Risk Index (TRI)](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library)
+
 ## Critical Care
 
 ## Emergency Medicine
+
+[ABC Score for massive transfusion](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library)
+
+[AIR Score](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library)
+
+[Alvarado Score](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library)
+
+[CRB-65](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library)
+
+[CURB-65](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library)
+
+[Emergency Transfusion Score (ETS)](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library)
+
+[Glasgow Coma Scale (GCS)](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library)
+
+[Glasgow-Blatchford Bleeding Score](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library)
+
+[quick Sepsis Related Organ Failure Assessment (qSOFA)](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library)
+
+[Wells Criteria for deep vein thrombosis (DVT)](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library)
 
 ## Nephrology
 
