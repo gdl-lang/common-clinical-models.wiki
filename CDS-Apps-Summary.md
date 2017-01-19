@@ -17,7 +17,24 @@ Total apps: xx
 ## Neurology
 
 ## Psychiatry
-[HAM-A](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library)
+[AUDIT-C - Alcohol Use Disorders Identification Test Consumption](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library)
+[AS-18 - Affective Self Rating Scale](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library)
+[ASRS-ADHD - Adult Self Rating Scale for ADHD](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library)
+[CAGE](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library)
+[CIWA-Ar - Clinical Institute Withdrawal Assessment for alcohol scale - revised](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library)
+[DUDIT - Drug Use Disorders Identification Test](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library)
+[GAD-7 - Generalized Anxiety Disorder Score](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library)
+[Hamilton Anxiety Scale - HAM-A](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library)
+[Hospital Anxiety and Depression Scale - HAD](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library)
+[MADRS - Montgomery Åsberg Depression Rating Scale](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library)
+[MADRS-S - Montgomery Åsberg Depression Rating Scale Self-rated](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library)
+[OCI-R - Obsessive-Compulsive Inventory - revised](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library)
+[PDSS-SR - Panic Disorder Severity Scale Self-Rated](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library)
+[PHQ9 - Patient Health Questionnaire-9](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library)
+[QIDS - Quick Inventory of Depressive Symptomology](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library)
+[SPIN - Social Phobia Inventory](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library)
+[Y-BOCS - Yale-Brown Obsessive Compulsive Scale](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library)
+[YMRS - The Young Mania Rating Scale](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library)
 
 ## Rheumatology
 
