@@ -10,6 +10,8 @@ Total apps: xx
 
 ## Cardiology
 
+[New York Heart Association Functional Classification (NYHA)](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library)
+
 ## Critical Care
 
 ## Emergency Medicine
