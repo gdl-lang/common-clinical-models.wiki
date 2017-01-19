@@ -69,11 +69,93 @@ This page will be used to showcase the clinical models developed for this projec
 ####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/TIMI_STEMI.v1.dsv?token=54494d495f5354454d492e7631:1546300799000:b09ce69af0d1c9a4f12a6c1cfcb4beb2&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/TIMI_STEMI.v1.dsv?token=54494d495f5354454d492e7631:1546300799000:b09ce69af0d1c9a4f12a6c1cfcb4beb2&language=sv))
 ----------
 ## Critical Care
+<b>Modified Early Warning Score</b> (MEWS)
+####Description
+- MEWS acts as a 'track and trigger' system (reaction system) that is used to provide an objective indication of the degree of disease in a patient, so that actions can be put in at the right time.
 
+####Archetype dependencies
+- openEHR-EHR-OBSERVATION.avpu.v1 (Norwegian CKM)
+- openEHR-EHR-OBSERVATION.blood_pressure.v1 (openEHR CKM)
+- openEHR-EHR-OBSERVATION.body_temperature.v1 (openEHR CKM)
+- openEHR-EHR-OBSERVATION.mews.v1 (NEW)
+- openEHR-EHR-OBSERVATION.pulse.v1 (openEHR CKM)
+- openEHR-EHR-OBSERVATION.respiration.v1 (openEHR CKM)
+- openEHR-EHR-OBSERVATION.urine_output.v1 (NEW)
 
+####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/MEWS.v1.dsv?token=4d4557532e7631:1546300799000:95f3a5d781a0b2423b8a64558678ea17&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/MEWS.v1.dsv?token=4d4557532e7631:1546300799000:95f3a5d781a0b2423b8a64558678ea17&language=sv))
+///
+<b>Alternative version</b>
+####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/MEWS_alt.v1.dsv?token=4d4557535f616c742e7631:1546300799000:8469438b213e200f31b6befe6a8c4615&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/MEWS_alt.v1.dsv?token=4d4557535f616c742e7631:1546300799000:8469438b213e200f31b6befe6a8c4615&language=sv))
+----------
+<b>National Early Warning Score</b> (NEWS)
+####Description
+- NEWS (National Early Warning Score) is a clinical score developed to standardize an objective method used to indicate a patient's degree of clinical deterioration. The current version is issued by the UK Royal College of Physicians.
+
+####Archetype dependencies
+- openEHR-EHR-OBSERVATION.avpu.v1 (Norwegian CKM)
+- openEHR-EHR-OBSERVATION.blood pressure.v1 (OpenEHR CKM)
+- openEHR-EHR-OBSERVATION.body_temperature.v1 (openEHR CKM)
+- openEHR-EHR-OBSERVATION.lab_test-blood_gases.v1 (OpenEHR CKM)
+- openEHR-EHR-EVALUTAION.news_assessment.v1 (NEW)
+- openEHR-EHR-OBSERVATION.news_uk_rcp.v1 (OpenEHR CKM)
+- openEHR-EHR-OBSERVATION.oxygen_therapy.v1 (NEW)
+- openEHR-EHR-OBSERVATION.pulse.v1 (openEHR CKM)
+- openEHR-EHR-OBSERVATION.respiration.v1 (openEHR CKM)
+
+####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/NEWS.v1.dsv?token=4e4557532e7631:1546300799000:f952c2bcf75022bc22ebb9cecdd2ed7f&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/NEWS.v1.dsv?token=4e4557532e7631:1546300799000:f952c2bcf75022bc22ebb9cecdd2ed7f&language=sv))
+----------
+<b>Parkland Formula</b> 
+####Description
+- The Parkland formula for burns is used to estimate fluid requirements during the first 24 hours in burn patients. The formula: TBSA (%) x Wt (kg) x 4mL.
+
+####Archetype dependencies
+- openEHR-EHR-OBSERVATION.body_weight.v1 (OpenEHR CKM)
+- openEHR-EHR-OBSERVATION.parkland_formula_for_burns.v1 (NEW)
+
+####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/Parkland_Formula.v1.dsv?token=5061726b6c616e645f466f726d756c612e7631:1546300799000:1005ea78071e50f94b7887d096b1d122&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/Parkland_Formula.v1.dsv?token=5061726b6c616e645f466f726d756c612e7631:1546300799000:1005ea78071e50f94b7887d096b1d122&language=sv))
+----------
 ## Elderly Care
+<b>Downton Fall Risk Index</b> (DFRI)
+####Description
+- Downton Fall Risk Index is an established instrument that has been used for a long time and in different types of care. It is important to not only focus on the total score. Points in different areas provide important information about risk areas where appropriate actions should be taken. The risk factors are added together for a total of 0-11, where three or more points indicate a high risk of falling.
+
+####Archetype dependencies
+- openEHR-EHR-OBSERVATION.downton_fall_risk_index.v1 (NEW)
+
+####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/DFRI.v1.dsv?token=444652492e7631:1546300799000:1d7108e5135325ae75ac78a658210499&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/DFRI.v1.dsv?token=444652492e7631:1546300799000:1d7108e5135325ae75ac78a658210499&language=sv))
+----------
+<b>Mini Nutritional Assessment</b> (MNA) 
+####Description
+- The Mini Nutritional Assessment (MNA) is a risk assessment tool for malnutrition. The tool is validated to help detect geriatric patients age 65 and above who are malnourished or at risk of developing malnutrition.
+
+####Archetype dependencies
+- openEHR-EHR-OBSERVATION.body_mass_index.v1 (OpenEHR CKM)
+- openEHR-EHR-OBSERVATION.body_weight.v1 (OpenEHR CKM)
+- openEHR-EHR-OBSERVATION.height.v1 (OpenEHR CKM)
+- openEHR-EHR-OBSERVATION.mini_nutritional_assessment.v1 (NEW)
+
+####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/MNA.v1.dsv?token=4d4e412e7631:1546300799000:282684a5ba5df3f862bf759b18858364&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/MNA.v1.dsv?token=4d4e412e7631:1546300799000:282684a5ba5df3f862bf759b18858364&language=sv))
+----------
+<b>Modified Norton Scale</b> (MNS)
+####Description
+- The Norton scale was devised in 1960 as an additive scale to facilitate the prediction and prevention of pressure sore development.
+
+####Archetype dependencies
+- openEHR-EHR-OBSERVATION.modified_norton_scale.v1 (NEW)
+
+####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/MNS.v1.dsv?token=4d4e532e7631:1546300799000:80fbe9d0f75e231e8f6c99f59a752879&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/MNS.v1.dsv?token=4d4e532e7631:1546300799000:80fbe9d0f75e231e8f6c99f59a752879&language=sv))
+----------
+<b>Risk Assessment Pressure Sore</b> (RAPS)
+####Description
+- The RAPS scale is a risk assessment scale for predicting pressure sore development. The RAPS scale may be useful in clinical practice for patients undergoing treatment in medical wards and wards for infectious diseases.
+
+####Archetype dependencies
+- openEHR-EHR-OBSERVATION.raps_scale.v1 (NEW)
+- openEHR-EHR-EVALUATION.raps_scale_assessment.v1 (NEW)
 
 
+####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/RAPS.v1.dsv?token=524150532e7631:1546300799000:197c310251907fe2df3e539994d19606&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/RAPS.v1.dsv?token=524150532e7631:1546300799000:197c310251907fe2df3e539994d19606&language=sv))
+----------
 ## Emergency Medicine
 
 
