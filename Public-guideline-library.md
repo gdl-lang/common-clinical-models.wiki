@@ -157,19 +157,6 @@ This page will be used to showcase the clinical models developed for this projec
 ####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/RAPS.v1.dsv?token=524150532e7631:1546300799000:197c310251907fe2df3e539994d19606&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/RAPS.v1.dsv?token=524150532e7631:1546300799000:197c310251907fe2df3e539994d19606&language=sv))
 ----------
 ## Emergency Medicine
-<b>ABC Score for massive transfusion</b>
-####Description
-- Assessment of Blood Consumption (ABC) Score is used for early and rapid estimation of the need for massive transfusion in acutely injured patients, using four simple clinical and bedside criteria: penetrating mechanism of injury, arrival systolic blood pressure of 90 mmHg or less, arrival heart rate of 120 bpm or greater, and positive FAST (focused assessment with sonography in trauma). The presence of any variable contributes one point to the total score giving a minimum score of 0 and a maximum possible score of 4. A score of 2 or greater is likely to require massive transfusion.
-ABC score was the simplest and the quickest, but least accurate (13.1%), in an efficiency assessment of massive transfusion scoring systems, when compared with trauma associated severe haemorrhage (TASH) and emergency transfusion score (ETS).
-
-####Archetype dependency
-- openEHR-EHR-OBSERVATION.abc_score_massive_transfusion.v1 (NEW)
-- openEHR-EHR-OBSERVATION.blood_pressure.v1 (openEHR CKM)
-- openEHR-EHR-OBSERVATION.imaging_exam-FAST.v1 (NEW)
-- openEHR-EHR-OBSERVATION.pulse.v1 (openEHR CKM)
-
-####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/ABC_massive_transfusion.v1.dsv?token=4142435f6d6173736976655f7472616e73667573696f6e2e7631:1546300799000:f116ac3223887878f943dbf44215e021&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/ABC_massive_transfusion.v1.dsv?token=4142435f6d6173736976655f7472616e73667573696f6e2e7631:1546300799000:f116ac3223887878f943dbf44215e021&language=sv))
-----------
 <b>Alvarado Score</b>
 ####Description
 - The Alvarado score was developed to assist in diagnosing appendicitis. A score ≤3p indicates low probability of appendicitis, whereas a CT scan is recommended for scores 4-6p. ≥7 warrants surgical consultation.
@@ -543,11 +530,85 @@ ABC score was the simplest and the quickest, but least accurate (13.1%), in an e
 
 ####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/YMRS.v1.dsv?token=594d52532e7631:1546300799000:2acb717803c4d07e7e28fc472e882d18&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/YMRS.v1.dsv?token=594d52532e7631:1546300799000:2acb717803c4d07e7e28fc472e882d18&language=sv))
 ----------
-
-
-
 ## Rheumatology
+<b>ACR/EULAR Rheumatoid Arthritis</b>
+####Description
+- Criteria developed by the ACR (American College of Rheumatology)/EULAR (European League Against Rheumatism) working groups in 2010 used to identify early signs that would make a high likelihood of “definite RA” (Rheumatoid Arthritis) of otherwise undiagnosed patients with undifferentiated synovitis.
 
+####Archetype dependency
+- openEHR-EHR-OBSERVATION.acr_eular_ra_classification.v1 (NEW)
 
+####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/ACR-EULAR.v1.dsv?token=4143522d45554c41522e7631:1546300799000:bc317e8e201f225676a018d70a525273&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/ACR-EULAR.v1.dsv?token=4143522d45554c41522e7631:1546300799000:bc317e8e201f225676a018d70a525273&language=sv))
+----------
+<b>Clinical Disease Activity Index</b> (CDAI)
+####Description
+- Clinical disease activity index (CDAI) is a composite score for assessing disease activity in individuals with rheumatoid arthritis (RA). It is the numerical sum of four parameters: the number of tender (0 - 28) and swollen (0 - 28) joints the patient has, and the visual analogue scale scores for patient (0 - 10) and physician (0 - 10) global assessments of the level of disease activity [0.0 = low disease activity/patient doing very well; 10.0 = high disease activity/patient doing very poor].
+
+####Archetype dependency
+- openEHR-EHR-OBSERVATION.clinical_disease_activity_index.v1 (NEW)
+- openEHR-EHR-OBSERVATION.disease_activity_index_joint_score.v1 (NEW)
+- openEHR-EHR-OBSERVATION.patient_global_assessment_arthritis_activity.v1 (NEW)
+- openEHR-EHR-OBSERVATION.provider_global_assessment_arthritis_activity.v1 (NEW)
+
+####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/CDAI.v1.dsv?token=434441492e7631:1546300799000:4bfc296cf78e6bbaa2d3be1823bf06cb&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/CDAI.v1.dsv?token=434441492e7631:1546300799000:4bfc296cf78e6bbaa2d3be1823bf06cb&language=sv))
+----------
+<b>Disease Activity Score 28-CRP</b> (DAS28-CRP)
+####Description
+- Disease activity score 28-CRP (DAS28-CRP) is a calculated score for assessing disease activity in individuals with rheumatoid arthritis (RA). It is calculated from a formula using four parameters: the number of tender Disease activity score 28-CRP (DAS28-CRP) is a calculated score for assessing disease activity in individuals with rheumatoid arthritis (RA). It is calculated from a formula using four parameters: the number of tender (0 - 28) and swollen (0 - 28) joints the patient has, the patient global assessment of disease activity (on a visual analogue scale 0.0 -100.0), and the patient's circulating level of the inflammatory biomarker C-reactive protein (CRP).
+
+####Archetype dependencies
+- openEHR-EHR-OBSERVATION.disease_activity_index_joint_score.v1 (NEW)
+- openEHR-EHR-OBSERVATION.disease_activity_score_28_crp.v1 (NEW)
+- openEHR-EHR-OBSERVATION.lab_test_c_reactive_protein.v1 (NEW)
+- openEHR-EHR-OBSERVATION.patient_global_assessment_arthritis_activity.v1 (NEW)
+
+####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/DAS28-CRP.v1.dsv?token=44415332382d4352502e7631:1546300799000:9f143b5250337fc1ff5a38c4de7d2cf1&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/DAS28-CRP.v1.dsv?token=44415332382d4352502e7631:1546300799000:9f143b5250337fc1ff5a38c4de7d2cf1&language=sv))
+----------
+<b>Disease Activity Score 28-ESR</b> (DAS28-ESR)
+####Description
+- Disease activity score 28-ESR (DAS28-ESR) is a calculated score for assessing disease activity in individuals with rheumatoid arthritis (RA). It is calculated from a formula using four parameters: the number of tender (0 - 28) and swollen (0 - 28) joints the patient has, the patient global assessment of disease activity (on a visual analogue scale 0.0 -100.0), and the patient's erythrocyte sedimentation rate (ESR).
+
+####Archetype dependencies
+- openEHR-EHR-OBSERVATION.disease_activity_index_joint_score.v1 (NEW)
+- openEHR-EHR-OBSERVATION.disease_activity_score_28_esr.v1 (NEW)
+- openEHR-EHR-OBSERVATION.lab_test-esr.v1 (NEW)
+- openEHR-EHR-OBSERVATION.patient_global_assessment_arthritis_activity.v1 (NEW)
+
+####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/DAS28-ESR.v1.dsv?token=44415332382d4553522e7631:1546300799000:c560a70d375ca02abf1ef59ec1d568aa&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/DAS28-ESR.v1.dsv?token=44415332382d4553522e7631:1546300799000:c560a70d375ca02abf1ef59ec1d568aa&language=sv))
+----------
+<b>Simplified Disease Activity Index</b> (SDAI)
+####Description
+- Simplified disease activity index (SDAI) is a composite score for assessing disease activity in individuals with rheumatoid arthritis (RA). It is the numerical sum of five parameters: the number of tender (0 - 28) and swollen (0 - 28) joints the patient has, the visual analogue scale scores for patient (0 - 10) and physician (0 - 10) global assessments of the level of disease activity [0.0 = low disease activity/patient doing very well; 10.0 = high disease activity/patient doing very poor], and the patient's circulating level of the inflammatory biomarker C-reactive protein (CRP).
+
+####Archetype dependency
+- openEHR-EHR-OBSERVATION.disease_activity_index_joint_score.v1 (NEW)
+- openEHR-EHR-OBSERVATION.lab_test_c_reactive_protein.v1 (NEW)
+- openEHR-EHR-OBSERVATION.patient_global_assessment_arthritis_activity.v1 (NEW)
+- openEHR-EHR-OBSERVATION.provider_global_assessment_arthritis_activity.v1 (NEW)
+- openEHR-EHR-OBSERVATION.simplified_disease_activity_index.v1 (NEW)
+
+####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/SDAI.v1.dsv?token=534441492e7631:1546300799000:463586cd52f7b0c324620fd3219ff927&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/SDAI.v1.dsv?token=534441492e7631:1546300799000:463586cd52f7b0c324620fd3219ff927&language=sv))
+----------
 ## Trauma Care
+<b>ABC Score for massive transfusion</b>
+####Description
+- Assessment of Blood Consumption (ABC) Score is used for early and rapid estimation of the need for massive transfusion in acutely injured patients, using four simple clinical and bedside criteria: penetrating mechanism of injury, arrival systolic blood pressure of 90 mmHg or less, arrival heart rate of 120 bpm or greater, and positive FAST (focused assessment with sonography in trauma). The presence of any variable contributes one point to the total score giving a minimum score of 0 and a maximum possible score of 4. A score of 2 or greater is likely to require massive transfusion.
+ABC score was the simplest and the quickest, but least accurate (13.1%), in an efficiency assessment of massive transfusion scoring systems, when compared with trauma associated severe haemorrhage (TASH) and emergency transfusion score (ETS).
 
+####Archetype dependency
+- openEHR-EHR-OBSERVATION.abc_score_massive_transfusion.v1 (NEW)
+- openEHR-EHR-OBSERVATION.blood_pressure.v1 (openEHR CKM)
+- openEHR-EHR-OBSERVATION.imaging_exam-FAST.v1 (NEW)
+- openEHR-EHR-OBSERVATION.pulse.v1 (openEHR CKM)
+
+####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/ABC_massive_transfusion.v1.dsv?token=4142435f6d6173736976655f7472616e73667573696f6e2e7631:1546300799000:f116ac3223887878f943dbf44215e021&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/ABC_massive_transfusion.v1.dsv?token=4142435f6d6173736976655f7472616e73667573696f6e2e7631:1546300799000:f116ac3223887878f943dbf44215e021&language=sv))
+----------
+<b>Injury Severity Score</b> (ISS)
+####Description
+- Anatomical based scoring system for numerical description of the severity of injury in persons who have sustained trauma to mutiple body regions. ISS = A*A + B*B + C*C, where A, B and C are the AIS (abbreviated injury scale) scores assigned to the most severe injuries in the three most severely injured body regions (head/neck, face, chest, abdomen, extremities and skin). Possible AIS scores range from 0 = no injury to 5 = critical injury, while possible ISS ranges from 0 - 75. An unsurvivable injury (AIS score of 6) in any body region results in the individual automatically assigned an ISS of 75 - an injury incompatible with life. ISS shows linear correlation with hospitalisation, morbidity and mortality following trauma.
+
+####Archetype dependencies
+- openEHR-EHR-OBSERVATION.injury_severity_score.v1 (NEW)
+
+####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/ISS.v1.dsv?token=4953532e7631:1546300799000:2c055844543615831795d634d86099ed&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/ISS.v1.dsv?token=4953532e7631:1546300799000:2c055844543615831795d634d86099ed&language=sv))
+----------
