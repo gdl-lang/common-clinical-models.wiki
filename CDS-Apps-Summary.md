@@ -1,7 +1,7 @@
 This is the summary page of CDS apps that are published for trial use and apps that are still under active development.
 
 # Published CDS Apps
-Total apps: xx
+Total apps: 60
 
 ## Cardiology
 
