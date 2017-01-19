@@ -9,7 +9,19 @@ This page will be used to showcase the clinical models developed for this projec
 ----------
 ## Cardiology
 
+<b>ATRIA Stroke Risk Score</b>
+####Description
+- ATRIA (anticoagulation and risk factors in atrial fibrillation) stroke risk score is used to determine the risk of stroke in patients with atrial fibrillation. It is the sum of points assigned for the presence (or absence) of certain risk factors: previous stroke, age, sex, comorbidities (diabetes, congestive heart failure, hypertension), proteinuria, and eGFR < 45ml/min (or end stage renal disease) in the patient. The ATRIA stroke risk score takes a value between 0 - 15, and it is from this score that ATRIA stroke risk is predicted. A score between 0 - 5 predicts a risk of ischaemic stroke/TE less than 1%; a score of 6 predicts 1 - <2% risk; and a score >6 predicts ≥2% risk.
 
+####Archetype dependencies
+- openEHR-EHR-OBSERVATION.ATRIA_stroke_risk_score.v1 (NEW)
+- openEHR-EHR-OBSERVATION.basic_demographic.v1 (NEW)
+- openEHR-EHR-OBSERVATION.estimated_glomerular_filtration_rate.v1 (openEHR CKM)
+- openEHR-EHR-OBSERVATION.history_prior_medical_diagnosis.v1 (NEW)
+- openEHR-EHR-OBSERVATION.lab_test_microalbumin.v1 (openEHR CKM)
+
+####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/ATRIA.v1.dsv?token=41545249412e7631:1546300799000:3dcf54b91961160aebb39860f3c22805&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/ATRIA.v1.dsv?token=41545249412e7631:1546300799000:3dcf54b91961160aebb39860f3c22805&language=sv))
+----------
 ## Critical Care
 
 
