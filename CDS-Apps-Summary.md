@@ -14,6 +14,8 @@ Total apps: xx
 
 ## Emergency Medicine
 
+## Neurology
+
 ## Psychiatry
 
 ## Rheumatology
