@@ -17,7 +17,7 @@ Total apps: xx
 ## Neurology
 
 ## Psychiatry
-[HAM-A](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library#description-40)
+[HAM-A](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library#description-35)
 
 ## Rheumatology
 
