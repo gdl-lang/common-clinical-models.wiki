@@ -23,6 +23,7 @@ Total apps: xx
 [AUDIT-C - Alcohol Use Disorders Identification Test Consumption](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library)
 
 [AS-18 - Affective Self Rating Scale](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library)
+
 [ASRS-ADHD - Adult Self Rating Scale for ADHD](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library)
 
 [CAGE](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library)
