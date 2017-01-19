@@ -6,7 +6,7 @@ Total apps: xx
 ## Primary care
 [ABCD2 Score](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library#description)
 
-[AIR Score](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library#description)
+[AIR Score](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library)
 
 ## Cardiology
 
@@ -17,7 +17,7 @@ Total apps: xx
 ## Neurology
 
 ## Psychiatry
-[HAM-A](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library#description)
+[HAM-A](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library)
 
 ## Rheumatology
 
