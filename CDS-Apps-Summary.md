@@ -14,6 +14,8 @@ Total apps: xx
 
 ## Emergency Medicine
 
+## Nephrology
+
 ## Neurology
 [MFIS - Modified Fatigue Impact Scale](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library)
 
