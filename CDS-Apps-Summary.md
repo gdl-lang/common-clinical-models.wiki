@@ -30,9 +30,9 @@ Total apps: xx
 
 [GAD-7 - Generalized Anxiety Disorder Score](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library)
 
-[Hamilton Anxiety Scale - HAM-A](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library)
+[HAM-A Hamilton Anxiety Scale](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library)
 
-[Hospital Anxiety and Depression Scale - HAD](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library)
+[HAD - Hospital Anxiety and Depression Scale](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library)
 
 [MADRS - Montgomery Åsberg Depression Rating Scale](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library)
 
