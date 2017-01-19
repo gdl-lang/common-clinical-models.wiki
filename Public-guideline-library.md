@@ -78,6 +78,16 @@ This page will be used to showcase the clinical models developed for this projec
 
 
 ## Nephrology
+<b>Charlson Comorbidity Index (CCI)</b>
+####Description
+- Charlson Comorbidity Index (CCI) Scoring System for use in estimating the prognosis for dialysis patients with comorbid conditions.
+
+####Archetype dependencies
+- openEHR-EHR-OBSERVATION.basic_demographic.v1 (NEW)
+- openEHR-EHR-OBSERVATION.cci_scoring_system.v1 (NEW)
+
+####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/GFR_CKD-EPI.v1.dsv?token=4746525f434b442d4550492e7631:1546300799000:72fbba6d7307d85d33e95f973bc404fe&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/GFR_CKD-EPI.v1.dsv?token=4746525f434b442d4550492e7631:1546300799000:72fbba6d7307d85d33e95f973bc404fe&language=sv))
+----------
 <b>Glomerular Filtration Rate (CKD-EPI)</b>
 ####Description
 - Calculation of glomerular filtration rate (GFR) to asssess renal function using the CKD-EPI equation.
@@ -89,7 +99,6 @@ This page will be used to showcase the clinical models developed for this projec
 - openEHR-EHR-EVALUATION.stages_chronic_kidney_disease.v1 (NEW)
 
 ####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/GFR_CKD-EPI.v1.dsv?token=4746525f434b442d4550492e7631:1546300799000:72fbba6d7307d85d33e95f973bc404fe&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/GFR_CKD-EPI.v1.dsv?token=4746525f434b442d4550492e7631:1546300799000:72fbba6d7307d85d33e95f973bc404fe&language=sv))
-
 ----------
 <b>Glomerular Filtration Rate (Cockcroft-Gault)</b> 
 ####Description
