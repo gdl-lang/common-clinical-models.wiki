@@ -5,6 +5,10 @@ Total apps: xx
 
 ## Cardiology
 
+[ATRIA Stroke Risk Score](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library#description-18)
+
+[CHA2DS2-VASc Score](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library)
+
 [New York Heart Association Functional Classification (NYHA)](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library)
 
 [TIMI Score for STEMI](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library)
