@@ -48,7 +48,7 @@ Total apps: xx
 
 [Obsessive-Compulsive Inventory - revised (OCI-r)](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library)
 
-[Panic Disorder Severity Scale Self-Rated (PDSS-SR](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library)
+[Panic Disorder Severity Scale Self-Rated (PDSS-SR)](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library)
 
 [Patient Health Questionnaire-9 (PHQ-9)](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library)
 
