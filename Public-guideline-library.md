@@ -375,6 +375,175 @@ ABC score was the simplest and the quickest, but least accurate (13.1%), in an e
 ####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/LDL.v1.dsv?token=4c444c2e7631:1546300799000:514f76df40e6fc2c0bfc3c4b6360f1dc&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/LDL.v1.dsv?token=4c444c2e7631:1546300799000:514f76df40e6fc2c0bfc3c4b6360f1dc&language=sv))
 ----------
 ## Psychiatry
+<b>AUDIT-C</b>
+####Description
+- AUDIT-C is a three-item questionnaire used to screen for alcohol abuse. It is derived from the full Alcohol Use Disorders Identification Test (AUDIT). A score of ≥3 points for females and ≥4 points for males indicates alcohol misuse, whereas a score of 5 points or more is consistent with alcohol abuse and possible liver damage.
+
+####Archetype dependencies
+- openEHR-EHR-OBSERVATION.audit-C.v1 (NEW)
+
+####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/AUDIT-C.v1.dsv?token=41554449542d432e7631:1546300799000:e6dcb32d0cb05c0992a549e0572f062b&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/AUDIT-C.v1.dsv?token=41554449542d432e7631:1546300799000:e6dcb32d0cb05c0992a549e0572f062b&language=sv))
+----------
+<b>Adult Self Rating Scale for ADHD</b> (ASRS-ADHD)
+####Description
+- The ASRS - adult ADHD Self-reporting scale (v1.1) has been adopted by the World Health Organization, and is also used in the large National Comorbidity Survey-Replication study (NCS-R). The scale is based on the DSM-IV current symptom traits and used to help differentiate individuals with and without ADHD.
+
+####Archetype dependencies
+- openEHR-EHR-OBSERVATION.asrs_for_adhd.v1 (NEW)
+
+####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/ASRS.v1.dsv?token=415352532e7631:1546300799000:09d486687c501bf1ecf8483064fbd19b&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/ASRS.v1.dsv?token=415352532e7631:1546300799000:09d486687c501bf1ecf8483064fbd19b&language=sv))
+----------
+<b>Affective Self Rating Scale</b> (AS-18)
+####Description
+- AS-18 is a self-administered tool for screening and assessment of affective disorders. A score above 10 indicates presence of depression and/or hypomania/mania.
+
+####Archetype dependencies
+- openEHR-EHR-OBSERVATION.as_18.v1 (NEW)
+
+####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/AS-18.v1.dsv?token=41532d31382e7631:1546300799000:95cabf5da9db2abd32698652e07c49cf&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/AS-18.v1.dsv?token=41532d31382e7631:1546300799000:95cabf5da9db2abd32698652e07c49cf&language=sv))
+----------
+<b>CAGE</b>
+####Description
+- CAGE is one of the most widely used screening instruments for detection of alcohol misuse and potential dependency. It consists of four questions related to alcohol use. A score of 2p or more indicates alcohol misuse, and should result in further investigation.
+
+####Archetype dependency
+- openEHR-EHR-OBSERVATION.cage.v1 (NEW)
+
+####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/CAGE.v1.dsv?token=434147452e7631:1483477145668:bbc681ec4bef4f2c7c50521d4f4d5f03&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/CAGE.v1.dsv?token=434147452e7631:1483477145668:bbc681ec4bef4f2c7c50521d4f4d5f03&language=sv))
+----------
+<b>CIWA-Ar</b>
+####Description
+- Scale used to assess severity of alcohol withdrawal. The revised Clinical Institute Withdrawal Assessment for alcohol scale (CIWA-Ar) is a 10-item scale based on the following parameters: 	Use to assess severity of alcohol withdrawal. The revised Clinical Institute Withdrawal Assessment for alcohol scale (CIWA-Ar) is a 10-item scale based on the following parameters:Nausea and vomiting (0-7p, Tremor (0-7p), Paroxysmal sweats (0-7p), Anxiety (0-7p), Agitation (0-7p), Tactile disturbances (0-7p), Auditory disturbances (0-7p), Visual disturbances (0-7p), Headache, fullness in head (0-7p), and Orientation and clouding of sensorium (0-4p).
+
+####Archetype dependencies
+- openEHR-EHR-OBSERVATION.ciwa_ar_questionnaire.v1
+
+####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/CIWA-Ar.v1.dsv?token=434957412d41722e7631:1546300799000:d25e67d64339165612363b6a61559b91&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/CIWA-Ar.v1.dsv?token=434957412d41722e7631:1546300799000:d25e67d64339165612363b6a61559b91&language=sv))
+----------
+<b>Drug Use Disorders Identification Test</b> (DUDIT)
+####Description
+- Drug use disorders identification test (DUDIT) is a screening test for identifying individuals with drug-related problems, those in the risk zone, and those who clearly do not have drug-related problems. The test consists of 11 items or psychometric indicators which help assess drug-use patterns and various drug-related problems. The first 9 items are scored 0, 1, 2, 3 or 4, while the 10th and 11th items (assessing "harmful use" and "concern from others" respectively) are scored 0, 2 or 4. Minimum total score = 0 (no drug-related problems) and maximum score = 44 (extremely dependent on multiple drugs).
+
+####Archetype dependencies
+- openEHR-EHR-OBSERVATION.drug_use_disorders_id_test.v1 (NEW)
+
+####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/DUDIT.v1.dsv?token=44554449542e7631:1546300799000:6e460f0d438f0ffb14cf2f96609090cf&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/DUDIT.v1.dsv?token=44554449542e7631:1546300799000:6e460f0d438f0ffb14cf2f96609090cf&language=sv))
+----------
+<b>GAD-7</b> (Generalized Anxiety Disorder)
+####Description
+- This protocol is used to identify individuals with generalized anxiety disorder (GAD) and assess the severity of anxiety symptoms using a 7-item self-reported questionnaire (GAD-7).
+
+####Archetype dependencies
+- openEHR-EHR-OBSERVATION.generalized_anxiety_disorder_7.v1 (NEW)
+
+####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/GAD-7.v1.dsv?token=4741442d372e7631:1546300799000:7cd11f1bf4e076a974f41396a03345b8&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/GAD-7.v1.dsv?token=4741442d372e7631:1546300799000:7cd11f1bf4e076a974f41396a03345b8&language=sv))
+----------
+<b>Hamilton Anxiety Scale</b> (HAM-A)
+####Description
+- The Hamilton Anxiety Scale is used to rate severity of anxiety in order to assess new patients as well as track severity of condition over time. It consists of 14 items, and the result is rated per severity of condition, where ≤17p indicates mild, 18-24p mild to moderate, 25-30p moderate to severe and >30 severe anxiety.
+
+####Archetype dependencies
+- openEHR-EHR-OBSERVATION.hamilton_anxiety_scale.v1 (NEW)
+
+####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/HAM-A.v1.dsv?token=48414d2d412e7631:1546300799000:26d86f6e1c260465c9d600b171358327&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/HAM-A.v1.dsv?token=48414d2d412e7631:1546300799000:26d86f6e1c260465c9d600b171358327&language=sv))
+----------
+<b>Hospital Anxiety and Depression Scale</b> (HAD)
+####Description
+- The Hospital Anxiety and Depression Scale is used to measure levels of anxiety and/or depression in the setting of non-psychiatric hospital clinics. The scale is intended for screening and is not to be considered a diagnostic tool in itself. 
+
+####Archetype dependencies
+- openEHR-EHR-OBSERVATION.hospital_anxiety_and_depression_scale.v1 (NEW)
+
+####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/HAD.v1.dsv?token=4841442e7631:1546300799000:c26d257cdf77254eef10e369c54e2a2c&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/HAD.v1.dsv?token=4841442e7631:1546300799000:c26d257cdf77254eef10e369c54e2a2c&language=sv))
+----------
+<b>MADRS</b> (Montgomery Åsberg Depression Rating Scale)
+####Description
+- The purpose of the test is to give a detailed assessment of a patients current state of mind, that can be used as a tool to evaluate depression and suicidal tendencies. The rating should be based on a clinical interview moving from broadly phrased questions about symptoms to more detailed ones which allow a precise rating of severity. The interviewer must decide whether the rating lies on the defined scale steps (0, 2, 4, 6) or between them (1, 3, 5) and then report the appropriate number. The items should be rated with regards to how the patient has done over the past week.
+
+####Archetype dependencies
+- openEHR-EHR-OBSERVATION.madrs.v1 (NEW)
+- openEHR-EHR-EVALUATION.madrs_s_depression_assessment.v1 (NEW)
+
+####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/MADRS.v1.dsv?token=4d414452532e7631:1546300799000:441848f468a6b960bb0b321c873054af&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/MADRS.v1.dsv?token=4d414452532e7631:1546300799000:441848f468a6b960bb0b321c873054af&language=sv))
+
+----------
+<b>MADRS-S</b> (Montgomery Åsberg Depression Rating Scale) (Self rated version)
+####Description
+- The purpose of this form is to give a detailed picture of your current state of mind. You should try to rate how you felt during the past three days. The form contains a variety of statements about how you can feel in different respects. The statements expressing varying degrees of discomfort, from the absence of discomfort to a maximum expressed discomfort. Choose the answer that you think best describes how you felt during the past three days. Do not think too long, try to work quickly.
+
+####Archetype dependencies
+- openEHR-EHR-OBSERVATION.madrs.v1 (NEW)
+- openEHR-EHR-OBSERVATION.madrs_s.v1 (NEW)
+- openEHR-EHR-EVALUATION.madrs_s_depression_assessment.v1 (NEW)
+
+####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/MADRS-S.v1.dsv?token=4d414452532d532e7631:1546300799000:4f6294a58ce23a5c158ed966ff38acfc&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/MADRS-S.v1.dsv?token=4d414452532d532e7631:1546300799000:4f6294a58ce23a5c158ed966ff38acfc&language=sv))
+----------
+<b>Obsessive-Compulsive Inventory - Revised</b> (OCI-R)
+####Description
+- This application is a self-report scale for assessing symptoms of Obsessive-Compulsive Disorder (OCD). It calculates the revised obsessive-compulsive inventory (OCI-R) score which indicates the level of distress symptoms experienced by an individual during the past month.
+
+
+####Archetype dependencies
+- openEHR-EHR-OBSERVATION.obsessive-compulsive_inventory_revised.v1 (NEW)
+
+####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/OCI-R.v1.dsv?token=4f43492d522e7631:1546300799000:66d67a0e13da08f307e6f5d3973a5c61&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/OCI-R.v1.dsv?token=4f43492d522e7631:1546300799000:66d67a0e13da08f307e6f5d3973a5c61&language=sv))
+----------
+<b>Panic Disorder Severity Scale - Self-Rated</b> (PDSS-SR)
+####Description
+- The PDSS-SR is the self-reported version of the PDSS which helps to gather an assessment from the patient of their anxiety state and severity of panic attacks during the previous week. For score interpretation, please see detailed model description.
+
+####Archetype dependencies
+- openEHR-EHR-OBSERVATION.pdss_sr.v1 (NEW)
+
+####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/PDSS-SR.v1.dsv?token=504453532d53522e7631:1546300799000:3d8a031e1b6c48f4bb5c3d2abbf93960&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/PDSS-SR.v1.dsv?token=504453532d53522e7631:1546300799000:3d8a031e1b6c48f4bb5c3d2abbf93960&language=sv))
+----------
+<b>Patient Health Questionnaire</b> (PHQ-9)
+####Description
+- The PHQ-9 relates to the 9 MDD (Major Depressive Disorder) module of the full PHQ and helps to assess the patient's degree of depression. The tool has an additional question which is not scored, but which helps the clinician get a sense of how impactful these symptoms are on their patient's life.
+
+####Archetype dependencies
+- openEHR-EHR-OBSERVATION.patient_health_questionnaire_9.v1 (NEW)
+
+####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/PHQ-9.v1.dsv?token=5048512d392e7631:1546300799000:f41187c52372e00d0d3a943f224dd052&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/PHQ-9.v1.dsv?token=5048512d392e7631:1546300799000:f41187c52372e00d0d3a943f224dd052&language=sv))
+----------
+<b>Quick Inventory of Depressive Symptomology</b> (QIDS)
+####Description
+- A self-reporting method to quantify depressive symptoms from patients across 16 multiple choice questions which relate to 9 depression symptoms. This assessment can aid patients and providers to measure depressive symptoms over time for monitoring purposes.
+
+####Archetype dependencies
+- openEHR-EHR-OBSERVATION.quick_inventory_of_depressive_symptomology.v1 (NEW)
+
+####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/QIDS.v1.dsv?token=514944532e7631:1546300799000:bbe5f3e6ff0f704bb8e4bdae10732289&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/QIDS.v1.dsv?token=514944532e7631:1546300799000:bbe5f3e6ff0f704bb8e4bdae10732289&language=sv))
+----------
+<b>Social Phobia Inventory</b> (SPIN)
+####Description
+- The Social Phobia Inventory was derived by Duke University's Behavioural Science Department. It is used to measure and screen for the extent of social phobia and anxiety disorder through 17 questions that require self-assessment around the three important aspects of fear, avoidance and psychological discomfort.
+
+####Archetype dependencies
+- openEHR-EHR-OBSERVATION.social_phobia_inventory.v1 (NEW)
+
+####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/SPIN.v1.dsv?token=5350494e2e7631:1546300799000:a25f68a0480d8381bae25363b231d43e&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/SPIN.v1.dsv?token=5350494e2e7631:1546300799000:a25f68a0480d8381bae25363b231d43e&language=sv))
+----------
+<b>Yale-Brown Obsessive Compulsive Scale</b> (Y-BOCS)
+####Description
+- Yale-Brown obsessive compulsive scale (Y-BOCS) is a 10-item self-reported questionnaire used to assess the severity of symptoms, as well as monitor treatment improvement in patients with obsessive compulsive disorder (OCD). 5 items measure obsessions and 5 items measure compulsions, all in terms of the time occupied, how much they interfere with functioning, the patient’s degree of distress, and his or her attempts to resist symptoms and the ability to control them successfully. Each item is rated 0 = no symptoms to 4 = extreme symptoms, yielding a minimum possible score  = 0 and a maximum possible score = 40.
+
+####Archetype dependency
+- openEHR-EHR-OBSERVATION.yale_brown_obsessive_compulsive_scale.v1 (NEW)
+- openEHR-EHR-EVALUATION.yale_brown_obsessive_compulsive_scale.v1 (NEW)
+
+####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/Y-BOCS.v1.dsv?token=592d424f43532e7631:1546300799000:89563e8f1f9d7cfd1c68cbce22918531&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/Y-BOCS.v1.dsv?token=592d424f43532e7631:1546300799000:89563e8f1f9d7cfd1c68cbce22918531&language=sv))
+----------
+<b>Young Mania Rating Scale</b> (YMRS)
+####Description
+- The Young Mania Rating Scale (YMRS) is used to measure severity of manic episodes. It consists of eleven items which the clinician rates based on the assessment of the patients current condition during the course of the interview.
+
+####Archetype dependency
+- openEHR-EHR-OBSERVATION.ymrs.v1 (NEW)
+
+####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/YMRS.v1.dsv?token=594d52532e7631:1546300799000:2acb717803c4d07e7e28fc472e882d18&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/YMRS.v1.dsv?token=594d52532e7631:1546300799000:2acb717803c4d07e7e28fc472e882d18&language=sv))
+----------
+
 
 
 ## Rheumatology
