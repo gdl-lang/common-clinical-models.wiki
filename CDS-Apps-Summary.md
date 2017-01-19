@@ -54,6 +54,8 @@ Total apps: xx
 [Modified Fatigue Impact Scale - shortened (MFIS-s)](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library)
 
 ## Primary care
+[ASSIGN Score](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library)
+
 [Body Mass Index (BMI)](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library#description)
 
 [Body Surface Area Dubois (BSA-Dubois)](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library#description)
