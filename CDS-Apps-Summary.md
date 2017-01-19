@@ -46,7 +46,7 @@ Total apps: 60
 
 [Glasgow Coma Scale (GCS)](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library#emergency-medicine)
 
-[Glasgow-Blatchford Bleeding Score](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library#emergency-medicine#emergency-medicine)
+[Glasgow-Blatchford Bleeding Score](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library#emergency-medicine)
 
 [quick Sepsis Related Organ Failure Assessment (qSOFA)](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library#emergency-medicine)
 
