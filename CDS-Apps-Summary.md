@@ -117,7 +117,7 @@ Total apps: 60
 
 [Yale-Brown Obsessive Compulsive Scale (Y-BOCS)](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library)
 
-[The Young Mania Rating Scale (YMRS)](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library)
+[Young Mania Rating Scale (YMRS)](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library)
 
 ## Rheumatology
 
