@@ -53,11 +53,11 @@ Total apps: 60
 [Wells Criteria for deep vein thrombosis (DVT)](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library)
 
 ## Nephrology
-[Charlson Comorbidity Scoring System (CCI)](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library#description)
+[Charlson Comorbidity Scoring System (CCI)](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library#nephrology)
 
-[Glomerular Filtration Rate (CKD-EPI)](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library#description)
+[Glomerular Filtration Rate (CKD-EPI)](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library#nephrology)
 
-[Glomerular Filtration Rate (Cockcroft-Gault)](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library#description)
+[Glomerular Filtration Rate (Cockcroft-Gault)](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library#nephrology)
 
 ## Neurology
 [Modified Fatigue Impact Scale (MFIS)](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library#neurology)
