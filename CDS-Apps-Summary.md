@@ -16,5 +16,7 @@ Total apps: xx
 
 ## Psychiatry
 
+## Rheumatology
+
 # In-development CDS apps
 Total in development: yy
