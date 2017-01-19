@@ -38,7 +38,7 @@ Total apps: xx
 
 [Hamilton Anxiety Scale (HAM-A)](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library)
 
-[HHospital Anxiety and Depression Scale (HAD)](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library)
+[Hospital Anxiety and Depression Scale (HAD)](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library)
 
 [Montgomery Åsberg Depression Rating Scale (MADRS)](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library)
 
