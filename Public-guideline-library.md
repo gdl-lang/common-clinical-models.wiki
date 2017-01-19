@@ -7,6 +7,35 @@ This page will be used to showcase the clinical models developed for this projec
 
 ### <b>Applications</b>
 ----------
+## Cardiology
+
+
+## Critical Care
+
+
+## Elderly Care
+
+
+## Emergency Medicine
+
+
+## Nephrology
+
+
+## Neurology
+
+
+## Primary care
+
+
+## Psychiatry
+
+
+## Rheumatology
+
+
+## Trauma Care
+
 <b>ABCD2 Score</b>
 ####Description
 - The ABCD2 Score is a risk prediction tool developed to aid clinical assessment in determining the risk of subsequent stroke in patients presenting with TIA. It is based on five parameters including age, blood pressure, clinical features of the TIA, symptom duration and diabetes mellitus.
