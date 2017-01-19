@@ -12,6 +12,8 @@ Total apps: xx
 
 ## Critical Care
 
+## Emergency Medicine
+
 ## Psychiatry
 
 # In-development CDS apps
