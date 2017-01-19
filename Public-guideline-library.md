@@ -220,6 +220,21 @@ This page will be used to showcase the clinical models developed for this projec
 
 ####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/GCS.v1.dsv?token=4743532e7631:1546300799000:a13f234ff0cce0b9b3bd2b619fd380f3&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/GCS.v1.dsv?token=4743532e7631:1546300799000:a13f234ff0cce0b9b3bd2b619fd380f3&language=sv))
 ----------
+<b>Glasgow-Blatchford Bleeding Score</b> 
+####Description
+- A risk-stratification system for patients with acute upper-gastrointestinal bleeding (UGIB), to discriminate between patients at high or low risk of dying or rebleeding. The score is calculated based on clinical and laboratory variables only: patients' admission haemoglobin, blood urea, pulse, and systolic blood pressure, as well as presentation with syncope or melaena, and evidence of hepatic disease or cardiac failure. Component points assigned for presence, absence, or value of each variable are summed to give the Glasgow-Blatchford bleeding score (GBS) with value between 0 - 23. A score above 0 (zero) implies the patient is at high risk of needing clinical intervention (transfusion, endoscopy or surgery), and correlates well with length of hospital stay and number of units of blood transfused. GBS is more sensitive than clinical and complete Rockall scores for identifying high-risk patients with acute UGIB.
+
+####Archetype dependency
+- openEHR-EHR-OBSERVATION.basic_demographic.v1 (NEW)
+- openEHR-EHR-OBSERVATION.blood_pressure.v1 (openEHR CKM)
+- openEHR-EHR-OBSERVATION.glasgow_blatchford_bleeding_score.v1 (NEW)
+- openEHR-EHR-OBSERVATION.history_prior_medical_diagnosis.v1 (NEW)
+- openEHR-EHR-OBSERVATION.lab_test-full_blood_count.v1 (openEHR CKM)
+- openEHR-EHR-OBSERVATION.lab_test-full_urea_and_electrolytes.v1 (openEHR CKM)
+- openEHR-EHR-OBSERVATION.pulse.v1 (openEHR CKM)
+
+####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/Glasgow-Blatchford.v1.dsv?token=476c6173676f772d426c61746368666f72642e7631:1546300799000:98747d0da168fac52c59d913eee1aed2&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/Glasgow-Blatchford.v1.dsv?token=476c6173676f772d426c61746368666f72642e7631:1546300799000:98747d0da168fac52c59d913eee1aed2&language=sv))
+----------
 <b>quick Sepsis Organ Failure Assessment</b> (qSOFA)
 ####Description
 - qSOFA is an acronym for quick Sepsis Related Organ Failure Assessment. It is used to identify patients with suspected infection who have a greater risk of poor outcome outside of the intensive care unit. qSOFA consists of three criteria: altered mental state (GCS<15), fast respiratory rate (≥22 breaths per min), and low blood pressure (SBP≤100 mmHg). Each criteria is worth one point.
@@ -539,6 +554,18 @@ This page will be used to showcase the clinical models developed for this projec
 - openEHR-EHR-OBSERVATION.acr_eular_ra_classification.v1 (NEW)
 
 ####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/ACR-EULAR.v1.dsv?token=4143522d45554c41522e7631:1546300799000:bc317e8e201f225676a018d70a525273&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/ACR-EULAR.v1.dsv?token=4143522d45554c41522e7631:1546300799000:bc317e8e201f225676a018d70a525273&language=sv))
+----------
+<b>Acute Gout Diagnosis Rule</b>
+####Description
+- An easy to use diagnostic rule for determining whether a patient's symptoms are due to acute gouty arthritis, and if there is need for further laboratory testing. The assessment is a clinical one that is made without joint fluid analysis. Points are assigned for each of 7 variables: sex, previous report of arthritis, onset within 1 day, joint redness, involvement of 1st metatarsophalangeal joint, cardiovascular disease and serum uric acid level. A total score <=4 is unlikely to be gout (gout prevalence 2.2%), score >4 and <8 is indeterminate (gout prevalence 31.2%), and a score >=8 is likely to be gout (gout prevalence 80.4%). Synovial fluid analysis of the affected joint for monosodium urate (MSU) crystals is recommended in the indeterminate group.
+
+####Archetype dependency
+- openEHR-EHR-OBSERVATION.acute_gout_diagnosis_rule.v1 (NEW)
+- openEHR-EHR-OBSERVATION.basic_demographic.v1 (NEW)
+- openEHR-EHR-OBSERVATION.history_prior_medical_diagnoses.v1 (NEW)
+- openEHR-EHR-OBSERVATION.lab_test-uric_acid.v1 (NEW)
+
+####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/Acute_Gout.v1.dsv?token=41637574655f476f75742e7631:1546300799000:6f7b9955dbdba734d506df7092cefcc9&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/Acute_Gout.v1.dsv?token=41637574655f476f75742e7631:1546300799000:6f7b9955dbdba734d506df7092cefcc9&language=sv))
 ----------
 <b>Clinical Disease Activity Index</b> (CDAI)
 ####Description
