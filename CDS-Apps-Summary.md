@@ -60,5 +60,17 @@ Total apps: xx
 
 ## Rheumatology
 
+[ACR EULAR Rheumatoid Arthritis](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library)
+
+[Acute Gout Diagnosis Rule](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library)
+
+[CDAI - Clinical Disease Activity Index](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library)
+
+[DAS28-CRP - Disease Activity Score 28-CRP](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library)
+
+[DAS28-ESR - Disease Activity Score 28-ESR](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library)
+
+[SDAI - Simplified Disease Activity Index](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library)
+
 # In-development CDS apps
 Total in development: yy
