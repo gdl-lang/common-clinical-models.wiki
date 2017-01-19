@@ -44,7 +44,7 @@ Total apps: xx
 
 [MADRS-S - Montgomery Åsberg Depression Rating Scale Self-rated](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library)
 
-[OCI-R - Obsessive-Compulsive Inventory - revised](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library)
+[Obsessive-Compulsive Inventory - revised (OCI-r)](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library)
 
 [PDSS-SR - Panic Disorder Severity Scale Self-Rated](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library)
 
