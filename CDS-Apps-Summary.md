@@ -34,23 +34,23 @@ Total apps: 60
 
 ## Emergency Medicine
 
-[Alvarado Score](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library)
+[Alvarado Score](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library#emergency-medicine)
 
-[Appendicitis Inflammatory Response Score (AIR Score)](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library)
+[Appendicitis Inflammatory Response Score (AIR Score)](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library#emergency-medicine)
 
-[CRB-65](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library)
+[CRB-65](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library#emergency-medicine)
 
-[CURB-65](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library)
+[CURB-65](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library#emergency-medicine)
 
-[Emergency Transfusion Score (ETS)](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library)
+[Emergency Transfusion Score (ETS)](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library#emergency-medicine)
 
-[Glasgow Coma Scale (GCS)](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library)
+[Glasgow Coma Scale (GCS)](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library#emergency-medicine)
 
-[Glasgow-Blatchford Bleeding Score](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library)
+[Glasgow-Blatchford Bleeding Score](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library#emergency-medicine#emergency-medicine)
 
-[quick Sepsis Related Organ Failure Assessment (qSOFA)](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library)
+[quick Sepsis Related Organ Failure Assessment (qSOFA)](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library#emergency-medicine)
 
-[Wells Criteria for deep vein thrombosis (DVT)](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library)
+[Wells Criteria for deep vein thrombosis (DVT)](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library#emergency-medicine)
 
 ## Nephrology
 [Charlson Comorbidity Scoring System (CCI)](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library#nephrology)
