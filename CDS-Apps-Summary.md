@@ -3,10 +3,6 @@ This is the summary page of CDS apps that are published for trial use and apps t
 # Published CDS Apps
 Total apps: xx
 
-## Primary care
-[ABCD2 Score](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library#description)
-
-
 ## Cardiology
 
 [New York Heart Association Functional Classification (NYHA)](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library)
@@ -16,6 +12,12 @@ Total apps: xx
 [TIMI Risk Index (TRI)](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library)
 
 ## Critical Care
+
+[Modified Early Warning Score (MEWS)](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library)
+
+[National Early Warning Score (NEWS)](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library)
+
+[Parkland Formula for Burns](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library)
 
 ## Emergency Medicine
 
@@ -40,11 +42,32 @@ Total apps: xx
 [Wells Criteria for deep vein thrombosis (DVT)](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library)
 
 ## Nephrology
+[Charlson Comorbidity Scoring System (CCI)](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library#description)
+
+[Glomerular Filtration Rate (CKD-EPI)](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library#description)
+
+[Glomerular Filtration Rate (Cockcroft-Gault)](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library#description)
 
 ## Neurology
 [Modified Fatigue Impact Scale (MFIS)](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library)
 
 [Modified Fatigue Impact Scale - shortened (MFIS-s)](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library)
+
+## Primary care
+[Body Mass Index (BMI)](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library#description)
+
+[Body Surface Area Dubois (BSA-Dubois)](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library#description)
+
+[Body Surface Area Mosteller (BSA-Mosteller)](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library#description)
+
+[Centor Criteria](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library#description)
+
+[Ideal Body Weight (IBW)](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library#description)
+
+[International Prostate Symptom Score (IPSS)](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library#description)
+
+[LDL Calculated](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library#description)
+
 
 ## Psychiatry
 [Alcohol Use Disorders Identification Test Consumption (AUDIT-C)](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library)
@@ -96,6 +119,10 @@ Total apps: xx
 [Disease Activity Score 28-ESR (DAS28-ESR)](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library)
 
 [Simplified Disease Activity Index (SDAI)](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library)
+
+## Trauma Care
+
+[Injury Severity Score (ISS)](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library)
 
 # In-development CDS apps
 Total in development: yy
