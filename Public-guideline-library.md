@@ -32,7 +32,7 @@ This page will be used to showcase the clinical models developed for this projec
 
 ####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/CHA2DS2-VASc.v1.dsv?token=434841324453322d564153632e7631:1546300799000:ae41a8cdd978eae9c92992f0dc10b9ff&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/CHA2DS2-VASc.v1.dsv?token=434841324453322d564153632e7631:1546300799000:ae41a8cdd978eae9c92992f0dc10b9ff&language=sv))
 ----------
-<b>NYHA - New York Heart Association Functional Classification</b>
+<b>New York Heart Association Functional Classification</b> (NYHA)
 ####Description
 - The NYHA: New York Heart Association Functional Classification allocates patients with heart failure into one of 4 categories across patient symptoms and objective assessment via a questionnaire format related to their limitations, if any, during physical activity.
 
@@ -249,14 +249,13 @@ This page will be used to showcase the clinical models developed for this projec
 ####Description
 - The Wells’ DVT criteria can be used in the outpatient and emergency department setting. With a low risk (Wells’ Score <2) and a negative d-dimer the clinician can exclude the need for ultrasound to rule out DVT. 
 
-
 ####Archetype dependency
 - openEHR-EHR-OBSERVATION.wells_criteria_dvt.v1 (NEW)
 
 ####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/Wells_DVT.v1.dsv?token=57656c6c735f4456542e7631:1546300799000:52c403343e4dfdd2502b7106b4976dbd&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/Wells_DVT.v1.dsv?token=57656c6c735f4456542e7631:1546300799000:52c403343e4dfdd2502b7106b4976dbd&language=sv))
 ----------
 ## Nephrology
-<b>Charlson Comorbidity Index (CCI)</b>
+<b>Charlson Comorbidity Index</b> (CCI)
 ####Description
 - Charlson Comorbidity Index (CCI) Scoring System for use in estimating the prognosis for dialysis patients with comorbid conditions.
 
@@ -324,7 +323,7 @@ This page will be used to showcase the clinical models developed for this projec
 
 ####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/BMI.v1.dsv?token=424d492e7631:1546300799000:f9d8373aef9a0e001982a857d67500f8&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/BMI.v1.dsv?token=424d492e7631:1546300799000:f9d8373aef9a0e001982a857d67500f8&language=sv))
 ----------
-<b>Body Surface Area (Dubois)</b> (BSA)
+<b>Body Surface Area (Dubois)</b> (BSA-Dubois)
 ####Description
 - The measured or calculated surface area of a human body, commonly referred to as BSA. Dubois' formula.
 
@@ -335,7 +334,7 @@ This page will be used to showcase the clinical models developed for this projec
 
 ####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/BSA_Dubois.v1.dsv?token=4253415f4475626f69732e7631:1546300799000:9e36d0093e20a698404d34acb6a954a7&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/BSA_Dubois.v1.dsv?token=4253415f4475626f69732e7631:1546300799000:9e36d0093e20a698404d34acb6a954a7&language=sv))
 ----------
-<b>Body Surface Area (Mosteller)</b> (BSA)
+<b>Body Surface Area (Mosteller)</b> (BSA-Mosteller)
 ####Description
 - The measured or calculated surface area of a human body, commonly referred to as BSA. Mosteller's formula.
 
@@ -387,7 +386,7 @@ This page will be used to showcase the clinical models developed for this projec
 ####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/LDL.v1.dsv?token=4c444c2e7631:1546300799000:514f76df40e6fc2c0bfc3c4b6360f1dc&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/LDL.v1.dsv?token=4c444c2e7631:1546300799000:514f76df40e6fc2c0bfc3c4b6360f1dc&language=sv))
 ----------
 ## Psychiatry
-<b>AUDIT-C</b>
+<b>Alcohol Use Disorders Identification Test Consumption</b> (AUDIT-C)
 ####Description
 - AUDIT-C is a three-item questionnaire used to screen for alcohol abuse. It is derived from the full Alcohol Use Disorders Identification Test (AUDIT). A score of ≥3 points for females and ≥4 points for males indicates alcohol misuse, whereas a score of 5 points or more is consistent with alcohol abuse and possible liver damage.
 
@@ -423,7 +422,7 @@ This page will be used to showcase the clinical models developed for this projec
 
 ####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/CAGE.v1.dsv?token=434147452e7631:1483477145668:bbc681ec4bef4f2c7c50521d4f4d5f03&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/CAGE.v1.dsv?token=434147452e7631:1483477145668:bbc681ec4bef4f2c7c50521d4f4d5f03&language=sv))
 ----------
-<b>CIWA-Ar</b>
+<b>Clinical Institute Withdrawal Assessment for Alcohol scale - revised</b> (CIWA-Ar)
 ####Description
 - Scale used to assess severity of alcohol withdrawal. The revised Clinical Institute Withdrawal Assessment for alcohol scale (CIWA-Ar) is a 10-item scale based on the following parameters: 	Use to assess severity of alcohol withdrawal. The revised Clinical Institute Withdrawal Assessment for alcohol scale (CIWA-Ar) is a 10-item scale based on the following parameters:Nausea and vomiting (0-7p, Tremor (0-7p), Paroxysmal sweats (0-7p), Anxiety (0-7p), Agitation (0-7p), Tactile disturbances (0-7p), Auditory disturbances (0-7p), Visual disturbances (0-7p), Headache, fullness in head (0-7p), and Orientation and clouding of sensorium (0-4p).
 
@@ -441,7 +440,7 @@ This page will be used to showcase the clinical models developed for this projec
 
 ####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/DUDIT.v1.dsv?token=44554449542e7631:1546300799000:6e460f0d438f0ffb14cf2f96609090cf&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/DUDIT.v1.dsv?token=44554449542e7631:1546300799000:6e460f0d438f0ffb14cf2f96609090cf&language=sv))
 ----------
-<b>GAD-7</b> (Generalized Anxiety Disorder)
+<b>Generalized Anxiety Disorder Score</b> (GAD-7)
 ####Description
 - This protocol is used to identify individuals with generalized anxiety disorder (GAD) and assess the severity of anxiety symptoms using a 7-item self-reported questionnaire (GAD-7).
 
@@ -468,7 +467,7 @@ This page will be used to showcase the clinical models developed for this projec
 
 ####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/HAD.v1.dsv?token=4841442e7631:1546300799000:c26d257cdf77254eef10e369c54e2a2c&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/HAD.v1.dsv?token=4841442e7631:1546300799000:c26d257cdf77254eef10e369c54e2a2c&language=sv))
 ----------
-<b>MADRS</b> (Montgomery Åsberg Depression Rating Scale)
+<b>Montgomery Åsberg Depression Rating Scale</b> (MADRS)
 ####Description
 - The purpose of the test is to give a detailed assessment of a patients current state of mind, that can be used as a tool to evaluate depression and suicidal tendencies. The rating should be based on a clinical interview moving from broadly phrased questions about symptoms to more detailed ones which allow a precise rating of severity. The interviewer must decide whether the rating lies on the defined scale steps (0, 2, 4, 6) or between them (1, 3, 5) and then report the appropriate number. The items should be rated with regards to how the patient has done over the past week.
 
@@ -479,7 +478,7 @@ This page will be used to showcase the clinical models developed for this projec
 ####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/MADRS.v1.dsv?token=4d414452532e7631:1546300799000:441848f468a6b960bb0b321c873054af&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/MADRS.v1.dsv?token=4d414452532e7631:1546300799000:441848f468a6b960bb0b321c873054af&language=sv))
 
 ----------
-<b>MADRS-S</b> (Montgomery Åsberg Depression Rating Scale) (Self rated version)
+<b>Montgomery Åsberg Depression Rating Scale - Self-rated</b> (MADRS)
 ####Description
 - The purpose of this form is to give a detailed picture of your current state of mind. You should try to rate how you felt during the past three days. The form contains a variety of statements about how you can feel in different respects. The statements expressing varying degrees of discomfort, from the absence of discomfort to a maximum expressed discomfort. Choose the answer that you think best describes how you felt during the past three days. Do not think too long, try to work quickly.
 
@@ -509,7 +508,7 @@ This page will be used to showcase the clinical models developed for this projec
 
 ####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/PDSS-SR.v1.dsv?token=504453532d53522e7631:1546300799000:3d8a031e1b6c48f4bb5c3d2abbf93960&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/PDSS-SR.v1.dsv?token=504453532d53522e7631:1546300799000:3d8a031e1b6c48f4bb5c3d2abbf93960&language=sv))
 ----------
-<b>Patient Health Questionnaire</b> (PHQ-9)
+<b>Patient Health Questionnaire-9</b> (PHQ-9)
 ####Description
 - The PHQ-9 relates to the 9 MDD (Major Depressive Disorder) module of the full PHQ and helps to assess the patient's degree of depression. The tool has an additional question which is not scored, but which helps the clinician get a sense of how impactful these symptoms are on their patient's life.
 
