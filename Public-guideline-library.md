@@ -22,6 +22,52 @@ This page will be used to showcase the clinical models developed for this projec
 
 ####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/ATRIA.v1.dsv?token=41545249412e7631:1546300799000:3dcf54b91961160aebb39860f3c22805&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/ATRIA.v1.dsv?token=41545249412e7631:1546300799000:3dcf54b91961160aebb39860f3c22805&language=sv))
 ----------
+<b>CHA2DS2-VASc Score</b>
+####Description
+- Risk stratification for stroke based on the CHA2DS2-VASc score defined by the European Society of Cardiology (ESC) guidelines for management of atrial fibrillation. The result is interpreted as 0p - low risk, 1p - intermediate risk, 2p or more - high risk. For specific risk rates, please view model description or reference [4].
+
+####Archetype dependencies
+- openEHR-EHR-OBSERVATION.basic_demographic.v1
+- openEHR-EHR-OBSERVATION.chadsvasc_score.v1
+
+####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/CHA2DS2-VASc.v1.dsv?token=434841324453322d564153632e7631:1546300799000:ae41a8cdd978eae9c92992f0dc10b9ff&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/CHA2DS2-VASc.v1.dsv?token=434841324453322d564153632e7631:1546300799000:ae41a8cdd978eae9c92992f0dc10b9ff&language=sv))
+----------
+<b>NYHA - New York Heart Association Functional Classification</b>
+####Description
+- The NYHA: New York Heart Association Functional Classification allocates patients with heart failure into one of 4 categories across patient symptoms and objective assessment via a questionnaire format related to their limitations, if any, during physical activity.
+
+####Archetype dependencies
+- openEHR-EHR-OBSERVATION.nyha_questionnaire.v1 (NEW)
+- openEHR-EHR-EVALUATION.nyha_classification.v1 (NEW)
+
+####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/NYHA.v1.dsv?token=4e5948412e7631:1546300799000:8e910d27ef38dbcf65bd85dfc4988777&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/NYHA.v1.dsv?token=4e5948412e7631:1546300799000:8e910d27ef38dbcf65bd85dfc4988777&language=sv))
+----------
+<b>Thrombolysis in Myocardial Infarction Risk Index</b> (TRI)
+####Description
+- The thrombolysis in myocardial infarction risk index: TIMI Risk Index (TRI) is a simple bedside score that predicts 30-day mortality in ST-elevation myocardial infarction (STEMI) patients. The index provides a mortality estimate in patients with ACS (Acute Coronary Syndrome) using only blood pressure, heart rate, and age.
+
+####Archetype dependencies
+- openEHR-EHR-OBSERVATION.basic_demographic.v1 (NEW)
+- openEHR-EHR-OBSERVATION.blood_pressure.v1 (openEHR CKM)
+- openEHR-EHR-OBSERVATION.pulse.v1 (Norwegian CKM)
+- openEHR-EHR-OBSERVATION.timi_risk_index.v1 (NEW)
+
+####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/TRI.v1.dsv?token=5452492e7631:1546300799000:80214541910854b64cabcd81cf3f197b&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/TRI.v1.dsv?token=5452492e7631:1546300799000:80214541910854b64cabcd81cf3f197b&language=sv))
+----------
+<b>TIMI for STEMI</b>
+####Description
+- The TIMI Score for STEMI (The Thrombolysis in Myocardial Infarction risk score for STEMI) derives from the InTIME II trial of 15,000 STEMI patients in a study which included the use of thrombolytics. 
+
+####Archetype dependencies
+- openEHR-EHR-OBSERVATION.basic_demographic.v1 (NEW)
+- openEHR-EHR-OBSERVATION.blood_pressure.v1 (openEHR CKM)
+- openEHR-EHR-OBSERVATION.body_weight.v1 (CKM)
+- openEHR-EHR-OBSERVATION.pulse.v1 (Norwegian CKM)
+- openEHR-EHR-OBSERVATION.timi_risk_for_stemi.v1 (NEW)
+- openEHR-EHR-EVALUATION.killip_categorisation.v1 (NEW)
+
+####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/TIMI_STEMI.v1.dsv?token=54494d495f5354454d492e7631:1546300799000:b09ce69af0d1c9a4f12a6c1cfcb4beb2&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/TIMI_STEMI.v1.dsv?token=54494d495f5354454d492e7631:1546300799000:b09ce69af0d1c9a4f12a6c1cfcb4beb2&language=sv))
+----------
 ## Critical Care
 
 
@@ -32,11 +78,52 @@ This page will be used to showcase the clinical models developed for this projec
 
 
 ## Nephrology
+<b>Glomerular Filtration Rate (CKD-EPI)</b>
+####Description
+- Calculation of glomerular filtration rate (GFR) to asssess renal function using the CKD-EPI equation.
 
+####Archetype dependencies
+- openEHR-EHR-OBSERVATION.basic_demographic.v1 (NEW)
+- openEHR-EHR-OBSERVATION.estimated_glomerular_filtration_rate.v1 (openEHR CKM)
+- openEHR-EHR-OBSERVATION.lab_test-urea_and_electrolytes.v1 (openEHR CKM)
+- openEHR-EHR-EVALUATION.stages_chronic_kidney_disease.v1 (NEW)
 
+####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/GFR_CKD-EPI.v1.dsv?token=4746525f434b442d4550492e7631:1546300799000:72fbba6d7307d85d33e95f973bc404fe&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/GFR_CKD-EPI.v1.dsv?token=4746525f434b442d4550492e7631:1546300799000:72fbba6d7307d85d33e95f973bc404fe&language=sv))
+
+----------
+<b>Glomerular Filtration Rate (Cockcroft-Gault)</b> 
+####Description
+- Calculation of the estimated glomerular filtration rate based on serum creatine lab test result according to the Cockcroft-Gault formula.
+
+####Archetype dependencies
+- openEHR-EHR-OBSERVATION.basic_demographic.v1 (NEW)
+- openEHR-EHR-OBSERVATION.body_weight.v1 (openEHR CKM)
+- openEHR-EHR-OBSERVATION.estimated_glomerular_filtration_rate.v1 (openEHR CKM)
+- openEHR-EHR-OBSERVATION.height.v1 (openEHR CKM)
+- openEHR-EHR-OBSERVATION.lab_test-urea_and_electrolytes.v1 (openEHR CKM)
+- openEHR-EHR-EVALUATION.stages_chronic_kidney_disease.v1 (NEW)
+
+####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/GFR_Cockcroft-Gault.v1.dsv?token=4746525f436f636b63726f66742d4761756c742e7631:1546300799000:5d298492c807cf1a54fb1622954b7e2a&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/GFR_Cockcroft-Gault.v1.dsv?token=4746525f436f636b63726f66742d4761756c742e7631:1546300799000:5d298492c807cf1a54fb1622954b7e2a&language=sv))
+----------
 ## Neurology
+<b>Modified Fatigue Impact Scale</b> (MFIS) 
+####Description
+- The Modified Fatigue Impact Scale is used to rate and register the impact of fatigue on daily functioning in patients with multiple sclerosis. The instrument is useful for longterm tracking of current condition. It consists of 21 items which provides subscale assessment of the effects of fatigue in terms of physical, cognitive and psychosocial functioning. 
 
+####Archetype dependencies
+- openEHR-EHR-OBSERVATION.modified_fatigue_impact_scale.v1 (NEW)
 
+####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/MFIS.v1.dsv?token=4d4649532e7631:1546300799000:c1491ad71b4a3d5ea98ce7ff7fb39eaf&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/MFIS.v1.dsv?token=4d4649532e7631:1546300799000:c1491ad71b4a3d5ea98ce7ff7fb39eaf&language=sv))
+----------
+<b>Modified Fatigue Impact Scale - shortened version</b> 
+####Description
+- The Modified Fatigue Impact Scale is used to rate and register the impact of fatigue on daily functioning in patients with multiple sclerosis. The instrument is useful for longterm tracking of current condition. This is the shortened version.
+
+####Archetype dependencies
+- openEHR-EHR-OBSERVATION.modified_fatigue_impact_scale.v1 (NEW)
+
+####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/MFIS_shortened.v1.dsv?token=4d4649535f73686f7274656e65642e7631:1546300799000:6a3b71889ae63abbe38aaacb38a556a5&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/MFIS_shortened.v1.dsv?token=4d4649535f73686f7274656e65642e7631:1546300799000:6a3b71889ae63abbe38aaacb38a556a5&language=sv))
+----------
 ## Primary care
 
 
@@ -691,7 +778,7 @@ ABC score was the simplest and the quickest, but least accurate (13.1%), in an e
 ####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/SPIN.v1.dsv?token=5350494e2e7631:1546300799000:a25f68a0480d8381bae25363b231d43e&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/SPIN.v1.dsv?token=5350494e2e7631:1546300799000:a25f68a0480d8381bae25363b231d43e&language=sv))
 
 ----------
-<b>Thrombolysis in Myocardial Infarction Risk Index</b> (TIMI)
+<b>Thrombolysis in Myocardial Infarction Risk Index</b> (TRI)
 ####Description
 - The thrombolysis in myocardial infarction risk index: TIMI Risk Index (TRI) is a simple bedside score that predicts 30-day mortality in ST-elevation myocardial infarction (STEMI) patients. The index provides a mortality estimate in patients with ACS (Acute Coronary Syndrome) using only blood pressure, heart rate, and age.
 
