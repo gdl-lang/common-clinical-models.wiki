@@ -21,8 +21,6 @@ Total apps: xx
 
 ## Emergency Medicine
 
-[ABC Score for massive transfusion](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library)
-
 [Appendicitis Inflammatory Response Score (AIR Score)](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library)
 
 [Alvarado Score](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library)
@@ -123,6 +121,7 @@ Total apps: xx
 [Simplified Disease Activity Index (SDAI)](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library)
 
 ## Trauma Care
+[ABC Score for massive transfusion](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library)
 
 [Injury Severity Score (ISS)](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library)
 
