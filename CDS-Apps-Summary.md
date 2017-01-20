@@ -65,7 +65,7 @@ Total apps: 60
 [Modified Fatigue Impact Scale - shortened (MFIS-s)](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library#modified-fatigue-impact-scale---shortened-version)
 
 ## Primary care
-[ASSIGN Score](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library#body-mass-index-bmi)
+[ASSIGN Score](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library#assign-score)
 
 [Body Mass Index (BMI)](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library#body-mass-index-bmi)
 
