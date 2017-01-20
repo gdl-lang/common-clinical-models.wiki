@@ -7,7 +7,7 @@ This page will be used to showcase the clinical models developed for this projec
 
 ### <b>Applications</b>
 ----------
-## Cardiology
+# Cardiology
 
 ###<b>ATRIA Stroke Risk Score</b>
 ####Description
