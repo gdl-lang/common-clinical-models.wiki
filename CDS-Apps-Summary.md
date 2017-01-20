@@ -26,7 +26,7 @@ Total apps: 60
 ## Elderly Care
 [Downton Fall Risk Index (DFRI)](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library#downton-fall-risk-index-dfri)
 
-[Mini Nutritional Assessment (MNA)](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library#downton-fall-risk-index-dfri)
+[Mini Nutritional Assessment (MNA)](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library#mini-nutritional-assessment-mna)
 
 [Modified Norton Scale (MNS)](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library#modified-norton-scale-mns)
 
