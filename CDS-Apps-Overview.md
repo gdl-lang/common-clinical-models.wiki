@@ -1,11 +1,11 @@
-This is the summary page of CDS apps that are published for trial use and apps that are still under active development.
+Summary page of CDS apps that are published for demonstration purposes and apps that are under active development.
 
 # Published CDS Apps
 Total apps: 60
 
 ## Cardiology
 
-[ATRIA Stroke Risk Score](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library#atria-stroke-risk-score)
+[ATRIA Stroke Risk Score](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library#atria-stroke-risk-score)([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/ATRIA.v1.dsv?token=41545249412e7631:1546300799000:3dcf54b91961160aebb39860f3c22805&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/ATRIA.v1.dsv?token=41545249412e7631:1546300799000:3dcf54b91961160aebb39860f3c22805&language=sv))
 
 [CHA2DS2-VASc Score](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library#cha2ds2-vasc-score)
 
