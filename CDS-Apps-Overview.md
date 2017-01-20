@@ -1,19 +1,21 @@
-Summary page of CDS apps that are published for demonstration purposes and apps that are under active development.
+Summary page of CDS apps that are published for demonstration purposes and apps that are under active development. 
+
+To view a description of the app and its components, click on the app name. To test the app, click on "ENG" to access the English version and "SWE" for the Swedish version.
 
 # Published CDS Apps
 Total apps: 60
 
 ## Cardiology
 
-[ATRIA Stroke Risk Score](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library#atria-stroke-risk-score)([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/ATRIA.v1.dsv?token=41545249412e7631:1546300799000:3dcf54b91961160aebb39860f3c22805&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/ATRIA.v1.dsv?token=41545249412e7631:1546300799000:3dcf54b91961160aebb39860f3c22805&language=sv))
+[ATRIA Stroke Risk Score](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library#atria-stroke-risk-score) - ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/ATRIA.v1.dsv?token=41545249412e7631:1546300799000:3dcf54b91961160aebb39860f3c22805&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/ATRIA.v1.dsv?token=41545249412e7631:1546300799000:3dcf54b91961160aebb39860f3c22805&language=sv))
 
-[CHA2DS2-VASc Score](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library#cha2ds2-vasc-score)
+[CHA2DS2-VASc Score](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library#cha2ds2-vasc-score) - ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/CHA2DS2-VASc.v1.dsv?token=434841324453322d564153632e7631:1546300799000:ae41a8cdd978eae9c92992f0dc10b9ff&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/CHA2DS2-VASc.v1.dsv?token=434841324453322d564153632e7631:1546300799000:ae41a8cdd978eae9c92992f0dc10b9ff&language=sv))
 
-[New York Heart Association Functional Classification (NYHA)](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library#new-york-heart-association-functional-classification-nyha)
+[New York Heart Association Functional Classification (NYHA)](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library#new-york-heart-association-functional-classification-nyha) - ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/NYHA.v1.dsv?token=4e5948412e7631:1546300799000:8e910d27ef38dbcf65bd85dfc4988777&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/NYHA.v1.dsv?token=4e5948412e7631:1546300799000:8e910d27ef38dbcf65bd85dfc4988777&language=sv))
 
-[TIMI Risk Index (TRI)](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library#thrombolysis-in-myocardial-infarction-risk-index-tri)
+[TIMI Risk Index (TRI)](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library#thrombolysis-in-myocardial-infarction-risk-index-tri) - ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/TRI.v1.dsv?token=5452492e7631:1546300799000:80214541910854b64cabcd81cf3f197b&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/TRI.v1.dsv?token=5452492e7631:1546300799000:80214541910854b64cabcd81cf3f197b&language=sv))
 
-[TIMI Score for STEMI](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library#timi-for-stemi)
+[TIMI Score for STEMI](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library#timi-for-stemi) - ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/TIMI_STEMI.v1.dsv?token=54494d495f5354454d492e7631:1546300799000:b09ce69af0d1c9a4f12a6c1cfcb4beb2&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/TIMI_STEMI.v1.dsv?token=54494d495f5354454d492e7631:1546300799000:b09ce69af0d1c9a4f12a6c1cfcb4beb2&language=sv))
 
 ## Critical Care
 
