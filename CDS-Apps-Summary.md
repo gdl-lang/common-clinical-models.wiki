@@ -136,7 +136,7 @@ To view a description of the app and its components, click on the app name. To t
 
 ----------
 
-## Rheumatology
+### Rheumatology
 
 [ACR EULAR Rheumatoid Arthritis](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library#acreular-rheumatoid-arthritis) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/ACR-EULAR.v1.dsv?token=4143522d45554c41522e7631:1546300799000:bc317e8e201f225676a018d70a525273&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/ACR-EULAR.v1.dsv?token=4143522d45554c41522e7631:1546300799000:bc317e8e201f225676a018d70a525273&language=sv))
 
@@ -160,3 +160,5 @@ To view a description of the app and its components, click on the app name. To t
 ----------
 
 **Apps under development: 5**
+
+----------
