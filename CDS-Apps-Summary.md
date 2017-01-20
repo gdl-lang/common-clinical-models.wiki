@@ -23,6 +23,9 @@ To view a description of the app and its components, click on the app name. To t
 
 ----------
 
+### Clinical Chemistry
+
+----------
 ### Critical Care
 
 ----------
@@ -73,9 +76,6 @@ To view a description of the app and its components, click on the app name. To t
 
 ----------
 
-### Laboratory/Clinical Chemistry
-
-----------
 ### Nephrology
 
 ----------
