@@ -83,11 +83,12 @@ Total apps: 60
 
 
 ## Psychiatry
-[Alcohol Use Disorders Identification Test Consumption (AUDIT-C)](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library#alcohol-use-disorders-identification-test-consumption-audit-c)
 
 [Adult Self Rating Scale for ADHD (ASRS-ADHD)](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library#adult-self-rating-scale-for-adhd-asrs-adhd)
 
 [Affective Self Rating Scale (AS-18)](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library#affective-self-rating-scale-as-18)
+
+[Alcohol Use Disorders Identification Test Consumption (AUDIT-C)](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library#alcohol-use-disorders-identification-test-consumption-audit-c)
 
 [CAGE](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library#cage)
 
