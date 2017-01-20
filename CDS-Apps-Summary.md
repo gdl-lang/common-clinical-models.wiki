@@ -8,6 +8,8 @@ To view a description of the app and its components, click on the app name. To t
 
 ### Cardiology
 
+----------
+
 [ATRIA Stroke Risk Score](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library#atria-stroke-risk-score) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/ATRIA.v1.dsv?token=41545249412e7631:1546300799000:3dcf54b91961160aebb39860f3c22805&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/ATRIA.v1.dsv?token=41545249412e7631:1546300799000:3dcf54b91961160aebb39860f3c22805&language=sv))
 
 [CHA2DS2-VASc Score](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library#cha2ds2-vasc-score) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/CHA2DS2-VASc.v1.dsv?token=434841324453322d564153632e7631:1546300799000:ae41a8cdd978eae9c92992f0dc10b9ff&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/CHA2DS2-VASc.v1.dsv?token=434841324453322d564153632e7631:1546300799000:ae41a8cdd978eae9c92992f0dc10b9ff&language=sv))
@@ -22,6 +24,8 @@ To view a description of the app and its components, click on the app name. To t
 
 ### Critical Care
 
+----------
+
 [Modified Early Warning Score (MEWS)](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library#modified-early-warning-score-mews) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/MEWS.v1.dsv?token=4d4557532e7631:1546300799000:95f3a5d781a0b2423b8a64558678ea17&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/MEWS.v1.dsv?token=4d4557532e7631:1546300799000:95f3a5d781a0b2423b8a64558678ea17&language=sv))
 
 [National Early Warning Score (NEWS)](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library#national-early-warning-score-news) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/NEWS.v1.dsv?token=4e4557532e7631:1546300799000:f952c2bcf75022bc22ebb9cecdd2ed7f&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/NEWS.v1.dsv?token=4e4557532e7631:1546300799000:f952c2bcf75022bc22ebb9cecdd2ed7f&language=sv))
@@ -32,6 +36,8 @@ To view a description of the app and its components, click on the app name. To t
 
 
 ### Elderly Care
+
+----------
 [Downton Fall Risk Index (DFRI)](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library#downton-fall-risk-index-dfri) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/DFRI.v1.dsv?token=444652492e7631:1546300799000:1d7108e5135325ae75ac78a658210499&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/DFRI.v1.dsv?token=444652492e7631:1546300799000:1d7108e5135325ae75ac78a658210499&language=sv))
 
 [Mini Nutritional Assessment (MNA)](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library#mini-nutritional-assessment-mna) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/MNA.v1.dsv?token=4d4e412e7631:1546300799000:282684a5ba5df3f862bf759b18858364&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/MNA.v1.dsv?token=4d4e412e7631:1546300799000:282684a5ba5df3f862bf759b18858364&language=sv))
@@ -43,6 +49,8 @@ To view a description of the app and its components, click on the app name. To t
 ----------
 
 ### Emergency Medicine
+
+----------
 
 [Alvarado Score](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library#alvarado-score) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/Alvarado.v1.dsv?token=416c76617261646f2e7631:1546300799000:a38bf2377f5a62ad421edfd193f8a924&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/Alvarado.v1.dsv?token=416c76617261646f2e7631:1546300799000:a38bf2377f5a62ad421edfd193f8a924&language=sv))
 
@@ -65,6 +73,8 @@ To view a description of the app and its components, click on the app name. To t
 ----------
 
 ### Nephrology
+
+----------
 [Charlson Comorbidity Scoring System (CCI)](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library#charlson-comorbidity-index-cci) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/CCI.v1.dsv?token=4343492e7631:1546300799000:c06d112b9082ee9626f2f6ffaadb4fc7&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/CCI.v1.dsv?token=4343492e7631:1546300799000:c06d112b9082ee9626f2f6ffaadb4fc7&language=sv))
 
 [Glomerular Filtration Rate (CKD-EPI)](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library#glomerular-filtration-rate-ckd-epi) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/GFR_CKD-EPI.v1.dsv?token=4746525f434b442d4550492e7631:1546300799000:72fbba6d7307d85d33e95f973bc404fe&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/GFR_CKD-EPI.v1.dsv?token=4746525f434b442d4550492e7631:1546300799000:72fbba6d7307d85d33e95f973bc404fe&language=sv))
@@ -74,6 +84,8 @@ To view a description of the app and its components, click on the app name. To t
 ----------
 
 ### Neurology
+
+----------
 [Modified Fatigue Impact Scale (MFIS)](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library#modified-fatigue-impact-scale-mfis) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/MFIS.v1.dsv?token=4d4649532e7631:1546300799000:c1491ad71b4a3d5ea98ce7ff7fb39eaf&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/MFIS.v1.dsv?token=4d4649532e7631:1546300799000:c1491ad71b4a3d5ea98ce7ff7fb39eaf&language=sv))
 
 [Modified Fatigue Impact Scale - shortened (MFIS-s)](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library#modified-fatigue-impact-scale---shortened-version) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/MFIS_shortened.v1.dsv?token=4d4649535f73686f7274656e65642e7631:1546300799000:6a3b71889ae63abbe38aaacb38a556a5&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/MFIS_shortened.v1.dsv?token=4d4649535f73686f7274656e65642e7631:1546300799000:6a3b71889ae63abbe38aaacb38a556a5&language=sv))
@@ -81,6 +93,8 @@ To view a description of the app and its components, click on the app name. To t
 ----------
 
 ### Primary care
+
+----------
 [ASSIGN Score](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library#assign-score) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/ASSIGN.v1.dsv?token=41535349474e2e7631:1546300799000:b2e8159eb4e8dc235e52107a5fe2af73&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/ASSIGN.v1.dsv?token=41535349474e2e7631:1546300799000:b2e8159eb4e8dc235e52107a5fe2af73&language=sv))
 
 [Body Mass Index (BMI)](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library#body-mass-index-bmi) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/BMI.v1.dsv?token=424d492e7631:1546300799000:f9d8373aef9a0e001982a857d67500f8&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/BMI.v1.dsv?token=424d492e7631:1546300799000:f9d8373aef9a0e001982a857d67500f8&language=sv))
@@ -101,6 +115,7 @@ To view a description of the app and its components, click on the app name. To t
 
 ### Psychiatry
 
+----------
 [Adult Self Rating Scale for ADHD (ASRS-ADHD)](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library#adult-self-rating-scale-for-adhd-asrs-adhd) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/ASRS.v1.dsv?token=415352532e7631:1546300799000:09d486687c501bf1ecf8483064fbd19b&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/ASRS.v1.dsv?token=415352532e7631:1546300799000:09d486687c501bf1ecf8483064fbd19b&language=sv))
 
 [Affective Self Rating Scale (AS-18)](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library#affective-self-rating-scale-as-18) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/AS-18.v1.dsv?token=41532d31382e7631:1546300799000:95cabf5da9db2abd32698652e07c49cf&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/AS-18.v1.dsv?token=41532d31382e7631:1546300799000:95cabf5da9db2abd32698652e07c49cf&language=sv))
@@ -141,6 +156,7 @@ To view a description of the app and its components, click on the app name. To t
 
 ### Rheumatology
 
+----------
 [ACR EULAR Rheumatoid Arthritis](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library#acreular-rheumatoid-arthritis) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/ACR-EULAR.v1.dsv?token=4143522d45554c41522e7631:1546300799000:bc317e8e201f225676a018d70a525273&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/ACR-EULAR.v1.dsv?token=4143522d45554c41522e7631:1546300799000:bc317e8e201f225676a018d70a525273&language=sv))
 
 [Acute Gout Diagnosis Rule](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library#acute-gout-diagnosis-rule) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/Acute_Gout.v1.dsv?token=41637574655f476f75742e7631:1546300799000:6f7b9955dbdba734d506df7092cefcc9&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/Acute_Gout.v1.dsv?token=41637574655f476f75742e7631:1546300799000:6f7b9955dbdba734d506df7092cefcc9&language=sv))
@@ -156,6 +172,8 @@ To view a description of the app and its components, click on the app name. To t
 ----------
 
 ### Trauma Care
+
+----------
 [ABC Score for massive transfusion](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library#abc-score-for-massive-transfusion) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/ABC_massive_transfusion.v1.dsv?token=4142435f6d6173736976655f7472616e73667573696f6e2e7631:1546300799000:f116ac3223887878f943dbf44215e021&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/ABC_massive_transfusion.v1.dsv?token=4142435f6d6173736976655f7472616e73667573696f6e2e7631:1546300799000:f116ac3223887878f943dbf44215e021&language=sv))
 
 [Injury Severity Score (ISS)](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library#injury-severity-score-iss) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/ISS.v1.dsv?token=4953532e7631:1546300799000:2c055844543615831795d634d86099ed&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/ISS.v1.dsv?token=4953532e7631:1546300799000:2c055844543615831795d634d86099ed&language=sv))
