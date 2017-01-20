@@ -96,11 +96,11 @@ This page will be used to showcase the clinical models developed for this projec
 - openEHR-EHR-OBSERVATION.blood pressure.v1 (OpenEHR CKM)
 - openEHR-EHR-OBSERVATION.body_temperature.v1 (openEHR CKM)
 - openEHR-EHR-OBSERVATION.lab_test-blood_gases.v1 (OpenEHR CKM)
-- openEHR-EHR-EVALUTAION.news_assessment.v1 (NEW)
 - openEHR-EHR-OBSERVATION.news_uk_rcp.v1 (OpenEHR CKM)
 - openEHR-EHR-OBSERVATION.oxygen_therapy.v1 (NEW)
 - openEHR-EHR-OBSERVATION.pulse.v1 (openEHR CKM)
 - openEHR-EHR-OBSERVATION.respiration.v1 (openEHR CKM)
+- openEHR-EHR-EVALUATION.news_assessment.v1 (NEW)
 
 ####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/NEWS.v1.dsv?token=4e4557532e7631:1546300799000:f952c2bcf75022bc22ebb9cecdd2ed7f&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/NEWS.v1.dsv?token=4e4557532e7631:1546300799000:f952c2bcf75022bc22ebb9cecdd2ed7f&language=sv))
 ----------
