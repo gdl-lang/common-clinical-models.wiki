@@ -73,7 +73,7 @@ Total apps: 60
 
 [Body Surface Area Mosteller (BSA-Mosteller)](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library#primary-care)
 
-[Centor Criteria](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library#primary-care)
+[Centor Criteria](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library#centor-criteria)
 
 [Ideal Body Weight (IBW)](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library#primary-care)
 
