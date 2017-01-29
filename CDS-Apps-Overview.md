@@ -90,6 +90,8 @@ To view a description of the app and its components, click on the app name. To t
 ### Neurology
 
 ----------
+[ABCD2 Score](https://github.com/rongchen/common-clinical-models/wiki/Public-Guideline-Library#abcd2-score) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/ABCD2.v1.dsv?token=41424344322e7631:1546300799000:29d369f63178b61a114751bf08656db9&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/ABCD2.v1.dsv?token=41424344322e7631:1546300799000:29d369f63178b61a114751bf08656db9&language=sv))
+
 [Modified Fatigue Impact Scale (MFIS)](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library#modified-fatigue-impact-scale-mfis) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/MFIS.v1.dsv?token=4d4649532e7631:1546300799000:c1491ad71b4a3d5ea98ce7ff7fb39eaf&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/MFIS.v1.dsv?token=4d4649532e7631:1546300799000:c1491ad71b4a3d5ea98ce7ff7fb39eaf&language=sv))
 
 [Modified Fatigue Impact Scale - shortened (MFIS-s)](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library#modified-fatigue-impact-scale---shortened-version) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/MFIS_shortened.v1.dsv?token=4d4649535f73686f7274656e65642e7631:1546300799000:6a3b71889ae63abbe38aaacb38a556a5&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/MFIS_shortened.v1.dsv?token=4d4649535f73686f7274656e65642e7631:1546300799000:6a3b71889ae63abbe38aaacb38a556a5&language=sv))
