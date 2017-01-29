@@ -295,6 +295,17 @@ This page will be used to showcase the clinical models developed for this projec
 ####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/GFR_Cockcroft-Gault.v1.dsv?token=4746525f436f636b63726f66742d4761756c742e7631:1546300799000:5d298492c807cf1a54fb1622954b7e2a&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/GFR_Cockcroft-Gault.v1.dsv?token=4746525f436f636b63726f66742d4761756c742e7631:1546300799000:5d298492c807cf1a54fb1622954b7e2a&language=sv))
 ----------
 # Neurology
+###<b>ABCD2 Score</b> 
+####Description
+- The ABCD2 Score is a risk prediction tool developed to aid clinical assessment in determining the risk of subsequent stroke in patients presenting with TIA. It is based on five parameters including age, blood pressure, clinical features of the TIA, symptom duration and diabetes mellitus. A score of 4-5p indicates moderate risk whereas 6-7p indicates high risk.
+
+####Archetype dependencies
+- openEHR-EHR-OBSERVATION.abcd2_score.v1 (NEW)
+- openEHR-EHR-OBSERVATION.basic_demographic.v1 (NEW)
+- openEHR-EHR-OBSERVATION.blood_pressure.v1 (openEHR CKM)
+
+####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/ABCD2.v1.dsv?token=41424344322e7631:1546300799000:29d369f63178b61a114751bf08656db9&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/ABCD2.v1.dsv?token=41424344322e7631:1546300799000:29d369f63178b61a114751bf08656db9&language=sv))
+----------
 ###<b>Modified Fatigue Impact Scale</b> (MFIS) 
 ####Description
 - The Modified Fatigue Impact Scale is used to rate and register the impact of fatigue on daily functioning in patients with multiple sclerosis. The instrument is useful for longterm tracking of current condition. It consists of 21 items which provides subscale assessment of the effects of fatigue in terms of physical, cognitive and psychosocial functioning. 
