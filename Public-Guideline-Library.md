@@ -32,6 +32,16 @@ This page will be used to showcase the clinical models developed for this projec
 
 ####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/CHA2DS2-VASc.v1.dsv?token=434841324453322d564153632e7631:1546300799000:ae41a8cdd978eae9c92992f0dc10b9ff&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/CHA2DS2-VASc.v1.dsv?token=434841324453322d564153632e7631:1546300799000:ae41a8cdd978eae9c92992f0dc10b9ff&language=sv))
 ----------
+###<b>DASH Prediction Score for Recurrent VTE</b>
+####Description
+- The DASH Prediction Score is an instrument for risk assessment of recurring venous thromboembolism (VTE) in patients with first time unprovoked VTE, and thereby aid in evaluating the need for continous anticoagulant therapy. For specific risk rates, please see the detailed model description.
+
+####Archetype dependencies
+- openEHR-EHR-OBSERVATION.basic_demographic.v1 (NEW)
+- openEHR-EHR-OBSERVATION.dash_for_recurrent_vte.v1 (NEW)
+
+####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/DASH_VTE.v1.dsv?token=444153485f5654452e7631:1546300799000:996a78952adc51ebdb054ebeba18be49&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/DASH_VTE.v1.dsv?token=444153485f5654452e7631:1546300799000:996a78952adc51ebdb054ebeba18be49&language=sv))
+----------
 ###<b>New York Heart Association Functional Classification</b> (NYHA)
 ####Description
 - The NYHA: New York Heart Association Functional Classification allocates patients with heart failure into one of 4 categories across patient symptoms and objective assessment via a questionnaire format related to their limitations, if any, during physical activity.
@@ -69,6 +79,25 @@ This page will be used to showcase the clinical models developed for this projec
 ####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/TIMI_STEMI.v1.dsv?token=54494d495f5354454d492e7631:1546300799000:b09ce69af0d1c9a4f12a6c1cfcb4beb2&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/TIMI_STEMI.v1.dsv?token=54494d495f5354454d492e7631:1546300799000:b09ce69af0d1c9a4f12a6c1cfcb4beb2&language=sv))
 ----------
 # Clinical Chemistry
+###<b>Corrected Calcium</b> 
+####Description
+- Corrected calcium is the total calcium concentration in an individual when adjusted for the presence of hypoalbuminaemia in that individual. Because serum calcium (part of total calcium concentration) is principally bound to the plasma protein albumin, when levels of albumin are low it results in a falsely low total calcium concentration. The Payne formula performs the necessary adjustments to determine the actual total calcium concentration in individuals with hypoalbuminaemia: corrected calcium = serum calcium  + 0.8 * [(40 - serum albumin) / 10]. Serum calcium is measured in mg/dl, serum albumin is measured in g/L and 40 in the equation refers to 40 g/L which is the assumed population normal for albumin.
+
+####Archetype dependencies
+- openEHR-EHR-OBSERVATION.lab_test-calcium_phosphate.v1 (openEHR CKM)
+- openEHR-EHR-OBSERVATION.lab_test-liver_function.v1 (openEHR CKM)
+
+####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/Corrected_Calcium.v1.dsv?token=436f727265637465645f43616c6369756d2e7631:1546300799000:6c67ba2385202a2b81ee7b85b2ebb8a5&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/Corrected_Calcium.v1.dsv?token=436f727265637465645f43616c6369756d2e7631:1546300799000:6c67ba2385202a2b81ee7b85b2ebb8a5&language=sv))
+
+----------
+###<b>Estimated Average Glucose</b> (eAG)
+####Description
+- Conversion of HbA1c to Estimated Average Glucose (eAG) in accordance with: (eAG = 1,5944 x A1c - 2,5944)
+
+####Archetype dependencies
+- openEHR-EHR-OBSERVATION.estimated_average_glucose.v1 (NEW)
+
+####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/eAG.v1.dsv?token=6541472e7631:1546300799000:c3472ac935fa472ad7ec284e724c5cac&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/eAG.v1.dsv?token=6541472e7631:1546300799000:c3472ac935fa472ad7ec284e724c5cac&language=sv))
 
 ----------
 # Critical Care
@@ -117,6 +146,21 @@ This page will be used to showcase the clinical models developed for this projec
 
 ####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/Parkland_Formula.v1.dsv?token=5061726b6c616e645f466f726d756c612e7631:1546300799000:1005ea78071e50f94b7887d096b1d122&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/Parkland_Formula.v1.dsv?token=5061726b6c616e645f466f726d756c612e7631:1546300799000:1005ea78071e50f94b7887d096b1d122&language=sv))
 ----------
+###<b>Sequential Organ Failure Assessment</b> (SOFA)
+####Description
+- SOFA: Sequential Organ Failure Assessment - A scoring system developed by the European Society of Intensive Care Medicine that provides an indicator of mortality and morbidity prognosis among ICU patients.
+
+####Archetype dependencies
+- openEHR-EHR-OBSERVATION.blood_pressure.v1 (openEHR CKM)
+- openEHR-EHR-OBSERVATION.calculated_urine_output.v1 (NEW)
+- openEHR-EHR-OBSERVATION.glasgow_coma_scale.v1 (openEHR CKM)
+- openEHR-EHR-OBSERVATION.lab_test-bilirubin.v1 (OpenEHR CKM)
+- openEHR-EHR-OBSERVATION.lab_test-blood_gases.v1 (OpenEHR CKM)
+- openEHR-EHR-OBSERVATION.lab_test_creatinine.v1 (NEW)
+- openEHR-EHR-OBSERVATION.sequential_organ_failure_assessment.v1 (NEW)
+
+####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/SOFA.v1.dsv?token=534f46412e7631:1546300799000:d384ae80e02e4915e812013ce9d22ebc&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/SOFA.v1.dsv?token=534f46412e7631:1546300799000:d384ae80e02e4915e812013ce9d22ebc&language=sv))
+----------
 # Elderly Care
 ###<b>Downton Fall Risk Index</b> (DFRI)
 ####Description
@@ -155,7 +199,6 @@ This page will be used to showcase the clinical models developed for this projec
 ####Archetype dependencies
 - openEHR-EHR-OBSERVATION.raps_scale.v1 (NEW)
 - openEHR-EHR-EVALUATION.raps_scale_assessment.v1 (NEW)
-
 
 ####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/RAPS.v1.dsv?token=524150532e7631:1546300799000:197c310251907fe2df3e539994d19606&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/RAPS.v1.dsv?token=524150532e7631:1546300799000:197c310251907fe2df3e539994d19606&language=sv))
 ----------
@@ -258,6 +301,16 @@ This page will be used to showcase the clinical models developed for this projec
 ####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/Wells_DVT.v1.dsv?token=57656c6c735f4456542e7631:1546300799000:52c403343e4dfdd2502b7106b4976dbd&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/Wells_DVT.v1.dsv?token=57656c6c735f4456542e7631:1546300799000:52c403343e4dfdd2502b7106b4976dbd&language=sv))
 ----------
 # Nephrology
+###<b>Albumin-Creatinine Ratio</b> (ACR)
+####Description
+- Calculates urinary albumin:creatinine ratio (ACR). The ACR is a surrogate for microalbuminuria and can be used for screening and monitoring individuals with conditions such as diabetes and hypertension which put them at higher risk of developing kidney disease. ACR is typically used for staging and monitoring the progression of kidney disease.
+
+####Archetype dependencies
+- openEHR-EHR-OBSERVATION.acr_assessment_kdigo.v1 (NEW)
+- openEHR-EHR-OBSERVATION.lab_test-microalbumin.v1 (openEHR CKM)
+
+####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/ACR.v1.dsv?token=4143522e7631:1546300799000:bdb8cfdc3f63a4868933dd208a31114b&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/ACR.v1.dsv?token=4143522e7631:1546300799000:bdb8cfdc3f63a4868933dd208a31114b&language=sv))
+----------
 ###<b>Charlson Comorbidity Index</b> (CCI)
 ####Description
 - Charlson Comorbidity Index (CCI) Scoring System for use in estimating the prognosis for dialysis patients with comorbid conditions.
@@ -305,6 +358,17 @@ This page will be used to showcase the clinical models developed for this projec
 - openEHR-EHR-OBSERVATION.blood_pressure.v1 (openEHR CKM)
 
 ####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/ABCD2.v1.dsv?token=41424344322e7631:1546300799000:29d369f63178b61a114751bf08656db9&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/ABCD2.v1.dsv?token=41424344322e7631:1546300799000:29d369f63178b61a114751bf08656db9&language=sv))
+----------
+###<b>Intracerebral Haemorrhage Risk Tool</b> (ICH) 
+####Description
+- The Intracerebral haemorrhage risk tool (ICH) enables clinicians to assess the adequate amount of care needed for patients admitted for ICH based on age and CT findings and give estimates of mortality.
+
+####Archetype dependencies
+- openEHR-EHR-OBSERVATION.basic_demographic.v1 (NEW)
+- openEHR-EHR-OBSERVATION.glasgow_coma_scale.v1 (openEHR CKM)
+- openEHR-EHR-OBSERVATION.intracerebral_haemorrhage_score.v1 (NEW)
+
+####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/ICH.v1.dsv?token=4943482e7631:1546300799000:91fb1bd872f0032b0bf20cb98d601306&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/ICH.v1.dsv?token=4943482e7631:1546300799000:91fb1bd872f0032b0bf20cb98d601306&language=sv))
 ----------
 ###<b>Modified Fatigue Impact Scale</b> (MFIS) 
 ####Description
