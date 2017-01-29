@@ -5,7 +5,8 @@ This page will be used to showcase the clinical models developed for this projec
 **Feel free to give them a try!**
 <br></br>
 
-### <b>Applications</b>
+### <b>Application categories</b>
+## Cardiology (https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library#cardiology)
 ----------
 # Cardiology
 
