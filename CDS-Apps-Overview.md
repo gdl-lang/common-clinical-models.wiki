@@ -46,6 +46,8 @@ To view a description of the app and its components, click on the app name. To t
 
 [Parkland Formula for Burns](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library#parkland-formula) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/Parkland_Formula.v1.dsv?token=5061726b6c616e645f466f726d756c612e7631:1546300799000:1005ea78071e50f94b7887d096b1d122&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/Parkland_Formula.v1.dsv?token=5061726b6c616e645f466f726d756c612e7631:1546300799000:1005ea78071e50f94b7887d096b1d122&language=sv))
 
+[Sequential Organ Failure Assessment (SOFA)](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library#sequential-organ-failure-assessment-sofa) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/SOFA.v1.dsv?token=534f46412e7631:1546300799000:d384ae80e02e4915e812013ce9d22ebc&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/SOFA.v1.dsv?token=534f46412e7631:1546300799000:d384ae80e02e4915e812013ce9d22ebc&language=sv))
+
 ----------
 
 
