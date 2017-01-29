@@ -79,6 +79,8 @@ To view a description of the app and its components, click on the app name. To t
 ### Nephrology
 
 ----------
+[Albumin-Creatinine Ratio (ACR)](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library#albumin-creatinine-ratio-acr) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/ACR.v1.dsv?token=4143522e7631:1546300799000:bdb8cfdc3f63a4868933dd208a31114b&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/ACR.v1.dsv?token=4143522e7631:1546300799000:bdb8cfdc3f63a4868933dd208a31114b&language=sv))
+
 [Charlson Comorbidity Scoring System (CCI)](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library#charlson-comorbidity-index-cci) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/CCI.v1.dsv?token=4343492e7631:1546300799000:c06d112b9082ee9626f2f6ffaadb4fc7&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/CCI.v1.dsv?token=4343492e7631:1546300799000:c06d112b9082ee9626f2f6ffaadb4fc7&language=sv))
 
 [Glomerular Filtration Rate (CKD-EPI)](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library#glomerular-filtration-rate-ckd-epi) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/GFR_CKD-EPI.v1.dsv?token=4746525f434b442d4550492e7631:1546300799000:72fbba6d7307d85d33e95f973bc404fe&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/GFR_CKD-EPI.v1.dsv?token=4746525f434b442d4550492e7631:1546300799000:72fbba6d7307d85d33e95f973bc404fe&language=sv))
