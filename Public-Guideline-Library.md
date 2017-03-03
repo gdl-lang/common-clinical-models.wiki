@@ -98,7 +98,7 @@ This page will be used to showcase the clinical models developed for this projec
 
 ####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/HAS-BLED.v1.dsv?token=4841532d424c45442e7631:1546300799000:811ed40431829f1ab857157f279143a3&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/HAS-BLED.v1.dsv?token=4841532d424c45442e7631:1546300799000:811ed40431829f1ab857157f279143a3&language=sv))
 ----------
-###<b>Hemorr2hages Score</b>
+###<b>HEMORR2HAGES Score</b>
 ####Description
 - The HEMORR2HAGES score is used to assess and divide patients in terms of risk of bleeding after anticoagulation for atrial fibrillation.
 
