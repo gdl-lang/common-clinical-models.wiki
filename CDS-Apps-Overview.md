@@ -156,6 +156,8 @@ To view a description of the app and its components, click on the app name. To t
 
 [LDL Calculated](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library#ldl-calculated) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/LDL.v1.dsv?token=4c444c2e7631:1546300799000:514f76df40e6fc2c0bfc3c4b6360f1dc&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/LDL.v1.dsv?token=4c444c2e7631:1546300799000:514f76df40e6fc2c0bfc3c4b6360f1dc&language=sv))
 
+[Opioid Risk Tool (ORT)](https://github.com/rongchen/common-clinical-models/wiki/Public-Guideline-Library#opioid-risk-tool-ort) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/ORT.v1.dsv?token=4f52542e7631:1546300799000:b6df2f8497823c7f0f3e658fbe736646&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/ORT.v1.dsv?token=4f52542e7631:1546300799000:b6df2f8497823c7f0f3e658fbe736646&language=sv))
+
 ----------
 
 ### Psychiatry
