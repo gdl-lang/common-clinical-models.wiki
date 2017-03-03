@@ -357,6 +357,18 @@ This page will be used to showcase the clinical models developed for this projec
 
 ####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/qSOFA.v1.dsv?token=71534f46412e7631:1546300799000:01ab4f9ed555a4fe0ee7555fc017d713&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/qSOFA.v1.dsv?token=71534f46412e7631:1546300799000:01ab4f9ed555a4fe0ee7555fc017d713&language=sv))
 ----------
+###<b>Revised Geneva Score</b> (rGeneva)
+####Description
+- The rGeneva (revised) score for Pulmonary Embolism is a tool that helps to identify at risk groups for PE (Pulmonary Embolism).
+
+####Archetype dependencies
+- openEHR-EHR-OBSERVATION.basic_demographic.v1 (openEHR CKM)
+- openEHR-EHR-OBSERVATION.geneva_score_revised_for_pe.v1 (NEW)
+- openEHR-EHR-OBSERVATION.pulse.v1 (openEHR CKM)
+- openEHR-EHR-EVALUATION.geneva_score_revised_for_pe_assessment.v1 (NEW)
+
+####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/rGeneva.v1.dsv?token=7247656e6576612e7631:1546300799000:43215fbcb41dab3ae6518ae6de91e3ca&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/rGeneva.v1.dsv?token=7247656e6576612e7631:1546300799000:43215fbcb41dab3ae6518ae6de91e3ca&language=sv))
+----------
 ###<b>Wells’ Criteria for DVT</b>
 ####Description
 - The Wells’ DVT criteria can be used in the outpatient and emergency department setting. With a low risk (Wells’ Score <2) and a negative d-dimer the clinician can exclude the need for ultrasound to rule out DVT. 
