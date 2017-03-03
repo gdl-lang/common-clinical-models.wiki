@@ -96,6 +96,8 @@ To view a description of the app and its components, click on the app name. To t
 
 [Revised Geneva Score (rGeneva))](https://github.com/rongchen/common-clinical-models/wiki/Public-Guideline-Library#revised-geneva-score-rgeneva) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/rGeneva.v1.dsv?token=7247656e6576612e7631:1546300799000:43215fbcb41dab3ae6518ae6de91e3ca&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/rGeneva.v1.dsv?token=7247656e6576612e7631:1546300799000:43215fbcb41dab3ae6518ae6de91e3ca&language=sv))
 
+[Vancouver Chest Pain Rule (VCPR))](https://github.com/rongchen/common-clinical-models/wiki/Public-Guideline-Library#vancouver-chest-pain-rule-vcpr) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/Vancouver_CPR.v1.dsv?token=56616e636f757665725f4350522e7631:1546300799000:9296d606513ca5e7268bde5a1a2b1e68&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/Vancouver_CPR.v1.dsv?token=56616e636f757665725f4350522e7631:1546300799000:9296d606513ca5e7268bde5a1a2b1e68&language=sv))
+
 [Wells Criteria for deep vein thrombosis (DVT)](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library#wells-criteria-for-dvt) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/Wells_DVT.v1.dsv?token=57656c6c735f4456542e7631:1546300799000:52c403343e4dfdd2502b7106b4976dbd&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/Wells_DVT.v1.dsv?token=57656c6c735f4456542e7631:1546300799000:52c403343e4dfdd2502b7106b4976dbd&language=sv))
 
 ----------
