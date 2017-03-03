@@ -309,6 +309,16 @@ This page will be used to showcase the clinical models developed for this projec
 
 ####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/Wells_DVT.v1.dsv?token=57656c6c735f4456542e7631:1546300799000:52c403343e4dfdd2502b7106b4976dbd&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/Wells_DVT.v1.dsv?token=57656c6c735f4456542e7631:1546300799000:52c403343e4dfdd2502b7106b4976dbd&language=sv))
 ----------
+# Neonatology
+###<b>Apgar Score</b>
+####Description
+- Apgar is an acronym for Appearance, Pulse, Grimace, Activity, Respiration. The Apgar score is used as a simple, repeatable method to document the state of the newborn infant immediately after birth. The clinical score is derived from assessment of respiratory effort, heart rate, reflex irritability, muscle tone and skin colour.
+
+####Archetype dependencies
+- openEHR-EHR-OBSERVATION.apgar.v1 (openEHR CKM)
+
+####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/Apgar.v1.dsv?token=41706761722e7631:1546300799000:31b1ecb5bc62d452374acffc78d48321&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/Apgar.v1.dsv?token=41706761722e7631:1546300799000:31b1ecb5bc62d452374acffc78d48321&language=sv))
+----------
 # Nephrology
 ###<b>Albumin-Creatinine Ratio</b> (ACR)
 ####Description
