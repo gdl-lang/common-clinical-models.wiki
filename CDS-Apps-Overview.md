@@ -89,7 +89,7 @@ To view a description of the app and its components, click on the app name. To t
 ----------
 ### Neonatology
 ----------
-[Apgar Score](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library#albumin-creatinine-ratio-acr) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/Apgar.v1.dsv?token=41706761722e7631:1546300799000:31b1ecb5bc62d452374acffc78d48321&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/Apgar.v1.dsv?token=41706761722e7631:1546300799000:31b1ecb5bc62d452374acffc78d48321&language=sv))
+[Apgar Score](https://github.com/rongchen/common-clinical-models/wiki/Public-Guideline-Library#apgar-score) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/Apgar.v1.dsv?token=41706761722e7631:1546300799000:31b1ecb5bc62d452374acffc78d48321&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/Apgar.v1.dsv?token=41706761722e7631:1546300799000:31b1ecb5bc62d452374acffc78d48321&language=sv))
 
 ----------
 ### Nephrology
