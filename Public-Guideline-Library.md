@@ -606,6 +606,24 @@ This page will be used to showcase the clinical models developed for this projec
 
 ####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/ORT.v1.dsv?token=4f52542e7631:1546300799000:b6df2f8497823c7f0f3e658fbe736646&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/ORT.v1.dsv?token=4f52542e7631:1546300799000:b6df2f8497823c7f0f3e658fbe736646&language=sv))
 ----------
+###<b>World Health Organization Disability Assessment Schedule 2.0 - 12 item version</b> (WHODAS 2.0)
+####Description
+- World Health Organization Disability Assessment Schedule 2.0 enquires about difficulties or disabilities a patient may experience due to health/mental health issues in adults over 18 yrs. This is the 12 item short version used through self-assessment.
+
+####Archetype dependencies
+- openEHR-EHR-OBSERVATION.whodas_2_0.v1 (NEW)
+
+####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/WHODAS_2.0_12.v1.dsv?token=57484f4441535f322e305f31322e7631:1546300799000:9fa6f28b999688d98f26bd5e73cfb934&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/WHODAS_2.0_12.v1.dsv?token=57484f4441535f322e305f31322e7631:1546300799000:9fa6f28b999688d98f26bd5e73cfb934&language=sv))
+----------
+###<b>World Health Organization Disability Assessment Schedule 2.0 - full 36 item version</b> (WHODAS 2.0)
+####Description
+- World Health Organization Disability Assessment Schedule 2.0 enquires about difficulties or disabilities a patient may experience due to health/mental health issues in adults over 18 yrs. This is the 36 item version used through self-assessment and interview lead with both simple and complex scores (as well as the percentage scores for each domain) are calculated.
+
+####Archetype dependencies
+- openEHR-EHR-OBSERVATION.whodas_2_0.v1 (NEW)
+
+####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/WHODAS_2.0_36.v1.dsv?token=57484f4441535f322e305f33362e7631:1546300799000:ab75242f67fa3ee4140c3cddb90c9e91&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/WHODAS_2.0_36.v1.dsv?token=57484f4441535f322e305f33362e7631:1546300799000:ab75242f67fa3ee4140c3cddb90c9e91&language=sv))
+----------
 ## Psychiatry
 ###<b>Alcohol Use Disorders Identification Test Consumption</b> (AUDIT-C)
 ####Description
