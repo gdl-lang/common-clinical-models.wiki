@@ -42,6 +42,15 @@ This page will be used to showcase the clinical models developed for this projec
 
 ####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/DASH_VTE.v1.dsv?token=444153485f5654452e7631:1546300799000:996a78952adc51ebdb054ebeba18be49&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/DASH_VTE.v1.dsv?token=444153485f5654452e7631:1546300799000:996a78952adc51ebdb054ebeba18be49&language=sv))
 ----------
+###<b>Duke Criteria</b>
+####Description
+- Diagnostic criteria for classifying endocarditis.
+
+####Archetype dependencies
+- openEHR-EHR-OBSERVATION.duke_criteria_for_infective_endocarditis.v1 (NEW)
+
+####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/Duke_Criteria.v1.dsv?token=44756b655f43726974657269612e7631:1546300799000:7638e586b6b57e5eae6b321ff41ee0cc&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/Duke_Criteria.v1.dsv?token=44756b655f43726974657269612e7631:1546300799000:7638e586b6b57e5eae6b321ff41ee0cc&language=sv))
+----------
 ###<b>New York Heart Association Functional Classification</b> (NYHA)
 ####Description
 - The NYHA: New York Heart Association Functional Classification allocates patients with heart failure into one of 4 categories across patient symptoms and objective assessment via a questionnaire format related to their limitations, if any, during physical activity.
