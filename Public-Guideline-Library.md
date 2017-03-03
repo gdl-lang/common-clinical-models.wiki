@@ -574,6 +574,16 @@ This page will be used to showcase the clinical models developed for this projec
 
 ####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/LDL.v1.dsv?token=4c444c2e7631:1546300799000:514f76df40e6fc2c0bfc3c4b6360f1dc&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/LDL.v1.dsv?token=4c444c2e7631:1546300799000:514f76df40e6fc2c0bfc3c4b6360f1dc&language=sv))
 ----------
+###<b>Opioid Risk Tool</b> (ORT)
+####Description
+- The Opioid Risk Tool (ORT) helps to ascertain the risk of aberrant behaviour of patients who have issues of opioid use or misuse.
+
+####Archetype dependencies
+- openEHR-EHR-OBSERVATION.basic_demographic.v1
+- openEHR-EHR-OBSERVATION.opioid_risk_tool.v1
+
+####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/ORT.v1.dsv?token=4f52542e7631:1546300799000:b6df2f8497823c7f0f3e658fbe736646&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/ORT.v1.dsv?token=4f52542e7631:1546300799000:b6df2f8497823c7f0f3e658fbe736646&language=sv))
+----------
 ## Psychiatry
 ###<b>Alcohol Use Disorders Identification Test Consumption</b> (AUDIT-C)
 ####Description
