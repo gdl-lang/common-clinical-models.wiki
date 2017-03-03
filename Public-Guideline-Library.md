@@ -51,15 +51,52 @@ This page will be used to showcase the clinical models developed for this projec
 
 ####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/Duke_Criteria.v1.dsv?token=44756b655f43726974657269612e7631:1546300799000:7638e586b6b57e5eae6b321ff41ee0cc&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/Duke_Criteria.v1.dsv?token=44756b655f43726974657269612e7631:1546300799000:7638e586b6b57e5eae6b321ff41ee0cc&language=sv))
 ----------
-###<b>New York Heart Association Functional Classification</b> (NYHA)
+###<b>Global Registry of Acute Coronary Events</b> (GRACE)
 ####Description
-- The NYHA: New York Heart Association Functional Classification allocates patients with heart failure into one of 4 categories across patient symptoms and objective assessment via a questionnaire format related to their limitations, if any, during physical activity.
+- GRACE [Global Registry of Acute Coronary Events] acute coronary syndrome (ACS) risk estimates admission-6-month mortality for patients with ACS.
 
 ####Archetype dependencies
-- openEHR-EHR-OBSERVATION.nyha_questionnaire.v1 (NEW)
-- openEHR-EHR-EVALUATION.nyha_classification.v1 (NEW)
+- openEHR-EHR-OBSERVATION.basic_demographic.v1 (openEHR CKM)
+- openEHR-EHR-OBSERVATION.blood_pressure.v1 (openEHR CKM)
+- openEHR-EHR-OBSERVATION.grace_acs_risk.v1 (NEW)
+- openEHR-EHR-OBSERVATION.lab_test-urea_and_electrolytes.v1 (openEHR CKM)
+- openEHR-EHR-OBSERVATION.pulse.v1 (openEHR CKM)
 
-####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/NYHA.v1.dsv?token=4e5948412e7631:1546300799000:8e910d27ef38dbcf65bd85dfc4988777&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/NYHA.v1.dsv?token=4e5948412e7631:1546300799000:8e910d27ef38dbcf65bd85dfc4988777&language=sv))
+####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/GRACE_ACS.v1.dsv?token=47524143455f4143532e7631:1546300799000:ebbb03ddc8cbd8e5d171b5b44b969647&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/GRACE_ACS.v1.dsv?token=47524143455f4143532e7631:1546300799000:ebbb03ddc8cbd8e5d171b5b44b969647&language=sv))
+----------
+###<b>Get With The Guidelines in Heart Failure Risk Score</b> (GWTG-HF)
+####Description
+- The GWTG-HF (Get With The Guidelines in Heart failure) Risk Score estimates risk among heart failure patients using routinely collected clinical data.
+
+####Archetype dependencies
+- openEHR-EHR-OBSERVATION.basic_demographic.v1 (openEHR CKM)
+- openEHR-EHR-OBSERVATION.blood_pressure.v1 (openEHR CKM)
+- openEHR-EHR-OBSERVATION.gwtg_hf.v1
+- openEHR-EHR-OBSERVATION.lab_test-urea_and_electrolytes.v1 (openEHR CKM)
+- openEHR-EHR-OBSERVATION.pulse.v1 (openEHR CKM)
+
+####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/GWTG_HF.v1.dsv?token=475754475f48462e7631:1546300799000:fe09135a1fed361f1d841bc9dbead57d&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/GWTG_HF.v1.dsv?token=475754475f48462e7631:1546300799000:fe09135a1fed361f1d841bc9dbead57d&language=sv))
+----------
+###<b>HAS-BLED Bleeding Risk Score</b> (HAS-BLED)
+####Description
+- HAS-BLED bleeding risk score estimates risk of major bleeding for patients on anticoagulation for atrial fibrillation.
+
+####Archetype dependencies
+- openEHR-EHR-OBSERVATION.alcohol_use.v1
+- openEHR-EHR-OBSERVATION.basic_demographic.v1 (openEHR CKM)
+- openEHR-EHR-OBSERVATION.blood_pressure.v1 (openEHR CKM)
+- openEHR-EHR-OBSERVATION.has_bled.v1
+- openEHR-EHR-OBSERVATION.gwtg_hf.v1
+- openEHR-EHR-OBSERVATION.lab_test-alp.v1
+- openEHR-EHR-OBSERVATION.lab_test-alt.v1
+- openEHR-EHR-OBSERVATION.lab_test-ast.v1
+- openEHR-EHR-OBSERVATION.lab_test-bilirubin.v1
+- openEHR-EHR-OBSERVATION.lab_test_creatinine.v1
+- openEHR-EHR-OBSERVATION.lab_test-urea_and_electrolytes.v1 (openEHR CKM)
+- openEHR-EHR-EVALUATION.has_bled_assessment.v1
+
+
+####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/HAS-BLED.v1.dsv?token=4841532d424c45442e7631:1546300799000:811ed40431829f1ab857157f279143a3&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/HAS-BLED.v1.dsv?token=4841532d424c45442e7631:1546300799000:811ed40431829f1ab857157f279143a3&language=sv))
 ----------
 ###<b>New York Heart Association Functional Classification</b> (NYHA)
 ####Description
