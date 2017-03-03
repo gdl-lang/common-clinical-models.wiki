@@ -369,6 +369,16 @@ This page will be used to showcase the clinical models developed for this projec
 
 ####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/rGeneva.v1.dsv?token=7247656e6576612e7631:1546300799000:43215fbcb41dab3ae6518ae6de91e3ca&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/rGeneva.v1.dsv?token=7247656e6576612e7631:1546300799000:43215fbcb41dab3ae6518ae6de91e3ca&language=sv))
 ----------
+###<b>Vancouver Chest Pain Rule</b> (VCPR)
+####Description
+- The Vancouver Chest Pain Rule (VCPR) is a fast evaluation tool to ascertain those patients with chest pain who are at low enough risk to allow to be discharged
+
+####Archetype dependency
+- openEHR-EHR-OBSERVATION.basic_demographic.v1 (openEHR CKM)
+- openEHR-EHR-OBSERVATION.vancouver_cpr_score.v1 (NEW)
+
+####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/Vancouver_CPR.v1.dsv?token=56616e636f757665725f4350522e7631:1546300799000:9296d606513ca5e7268bde5a1a2b1e68&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/Vancouver_CPR.v1.dsv?token=56616e636f757665725f4350522e7631:1546300799000:9296d606513ca5e7268bde5a1a2b1e68&language=sv))
+----------
 ###<b>Wells’ Criteria for DVT</b>
 ####Description
 - The Wells’ DVT criteria can be used in the outpatient and emergency department setting. With a low risk (Wells’ Score <2) and a negative d-dimer the clinician can exclude the need for ultrasound to rule out DVT. 
