@@ -162,6 +162,10 @@ To view a description of the app and its components, click on the app name. To t
 
 [Opioid Risk Tool (ORT)](https://github.com/rongchen/common-clinical-models/wiki/Public-Guideline-Library#opioid-risk-tool-ort) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/ORT.v1.dsv?token=4f52542e7631:1546300799000:b6df2f8497823c7f0f3e658fbe736646&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/ORT.v1.dsv?token=4f52542e7631:1546300799000:b6df2f8497823c7f0f3e658fbe736646&language=sv))
 
+[World Health Organization Disability Assessment Schedule 2.0 - 12 item version (WHODAS 2.0)](https://github.com/rongchen/common-clinical-models/wiki/Public-Guideline-Library#world-health-organization-disability-assessment-schedule-20---12-item-version-whodas-20) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/WHODAS_2.0_12.v1.dsv?token=57484f4441535f322e305f31322e7631:1546300799000:9fa6f28b999688d98f26bd5e73cfb934&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/WHODAS_2.0_12.v1.dsv?token=57484f4441535f322e305f31322e7631:1546300799000:9fa6f28b999688d98f26bd5e73cfb934&language=sv))
+
+[World Health Organization Disability Assessment Schedule 2.0 - full 36 item version (WHODAS 2.0)](https://github.com/rongchen/common-clinical-models/wiki/Public-Guideline-Library#world-health-organization-disability-assessment-schedule-20---full-36-item-version-whodas-20) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/WHODAS_2.0_36.v1.dsv?token=57484f4441535f322e305f33362e7631:1546300799000:ab75242f67fa3ee4140c3cddb90c9e91&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/WHODAS_2.0_36.v1.dsv?token=57484f4441535f322e305f33362e7631:1546300799000:ab75242f67fa3ee4140c3cddb90c9e91&language=sv))
+
 ----------
 
 ### Psychiatry
