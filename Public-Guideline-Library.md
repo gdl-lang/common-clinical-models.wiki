@@ -98,6 +98,17 @@ This page will be used to showcase the clinical models developed for this projec
 
 ####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/HAS-BLED.v1.dsv?token=4841532d424c45442e7631:1546300799000:811ed40431829f1ab857157f279143a3&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/HAS-BLED.v1.dsv?token=4841532d424c45442e7631:1546300799000:811ed40431829f1ab857157f279143a3&language=sv))
 ----------
+###<b>Hemorr2hages Score</b>
+####Description
+- The HEMORR2HAGES score is used to assess and divide patients in terms of risk of bleeding after anticoagulation for atrial fibrillation.
+
+####Archetype dependencies
+- openEHR-EHR-OBSERVATION.basic_demographic.v1 (openEHR CKM)
+- openEHR-EHR-OBSERVATION.haemorr2hages_score_for_major_bleeding_risk.v1 (NEW)
+
+
+####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/Hemorr2hages.v1.dsv?token=48656d6f72723268616765732e7631:1546300799000:61457e91c70746fb46408af84a7125a0&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/Hemorr2hages.v1.dsv?token=48656d6f72723268616765732e7631:1546300799000:61457e91c70746fb46408af84a7125a0&language=sv))
+----------
 ###<b>New York Heart Association Functional Classification</b> (NYHA)
 ####Description
 - The NYHA: New York Heart Association Functional Classification allocates patients with heart failure into one of 4 categories across patient symptoms and objective assessment via a questionnaire format related to their limitations, if any, during physical activity.
