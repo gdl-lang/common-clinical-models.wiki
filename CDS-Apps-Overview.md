@@ -8,8 +8,11 @@ To view a description of the app and its components, click on the app name. To t
 Categories by specialty
 
 [Cardiology](https://github.com/rongchen/common-clinical-models/wiki/CDS-Apps-Overview#cardiology)
+
 [Clinical Chemistry](https://github.com/rongchen/common-clinical-models/wiki/CDS-Apps-Overview#clinical-chemistry)
-[Intensive Care]
+
+[Intensive Care](https://github.com/rongchen/common-clinical-models/wiki/CDS-Apps-Overview#intensive-care)
+
 
 
 ----------
