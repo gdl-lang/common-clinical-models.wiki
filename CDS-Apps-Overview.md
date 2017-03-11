@@ -3,7 +3,7 @@
 Summary page of clinical decision support (CDS) apps that are published for demonstration purposes and apps that are under active development. 
 To view a description of the app and its components, click on the app name. To test the app, click on "ENG" to access the English version, and "SWE" for the Swedish version.
 
-###*Published CDS Apps: 81*
+###*Published CDS Apps: 87*
 ----------
 ### Categories by specialty
 
@@ -41,6 +41,8 @@ To view a description of the app and its components, click on the app name. To t
 
 ----------
 
+[ATRIA Bleeding Risk Score](https://github.com/rongchen/common-clinical-models/wiki/Public-Guideline-Library#atria-bleeding-risk-score) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/ATRIA_bleeding_risk.v1.dsv?token=41545249415f626c656564696e675f7269736b2e7631:1546300799000:debfc531d8b3dd663e52e9b837411c20&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/ATRIA_bleeding_risk.v1.dsv?token=41545249415f626c656564696e675f7269736b2e7631:1546300799000:debfc531d8b3dd663e52e9b837411c20&language=sv))
+
 [ATRIA Stroke Risk Score](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library#atria-stroke-risk-score) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/ATRIA.v1.dsv?token=41545249412e7631:1546300799000:3dcf54b91961160aebb39860f3c22805&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/ATRIA.v1.dsv?token=41545249412e7631:1546300799000:3dcf54b91961160aebb39860f3c22805&language=sv))
 
 [CHA2DS2-VASc Score](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library#cha2ds2-vasc-score) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/CHA2DS2-VASc.v1.dsv?token=434841324453322d564153632e7631:1546300799000:ae41a8cdd978eae9c92992f0dc10b9ff&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/CHA2DS2-VASc.v1.dsv?token=434841324453322d564153632e7631:1546300799000:ae41a8cdd978eae9c92992f0dc10b9ff&language=sv))
@@ -48,6 +50,8 @@ To view a description of the app and its components, click on the app name. To t
 [DASH Prediction Score for Recurrent VTE](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library#dash-prediction-score-for-recurrent-vte) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/DASH_VTE.v1.dsv?token=444153485f5654452e7631:1546300799000:996a78952adc51ebdb054ebeba18be49&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/DASH_VTE.v1.dsv?token=444153485f5654452e7631:1546300799000:996a78952adc51ebdb054ebeba18be49&language=sv))
 
 [Duke Criteria](https://github.com/rongchen/common-clinical-models/wiki/Public-Guideline-Library#duke-criteria) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/Duke_Criteria.v1.dsv?token=44756b655f43726974657269612e7631:1546300799000:7638e586b6b57e5eae6b321ff41ee0cc&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/Duke_Criteria.v1.dsv?token=44756b655f43726974657269612e7631:1546300799000:7638e586b6b57e5eae6b321ff41ee0cc&language=sv))
+
+[Emergency Heart Failure Mortality Risk Grade (EHMRG)](https://github.com/rongchen/common-clinical-models/wiki/Public-Guideline-Library#emergency-heart-failure-mortality-risk-grade-ehmrg) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/EHMRG.v1.dsv?token=45484d52472e7631:1546300799000:65f74b004f33f0dab7df793de414ac1f&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/EHMRG.v1.dsv?token=45484d52472e7631:1546300799000:65f74b004f33f0dab7df793de414ac1f&language=sv))
 
 [Get With The Guidelines in Heart Failure Risk Score (GWTG-HF)](https://github.com/rongchen/common-clinical-models/wiki/Public-Guideline-Library#get-with-the-guidelines-in-heart-failure-risk-score-gwtg-hf) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/GWTG_HF.v1.dsv?token=475754475f48462e7631:1546300799000:fe09135a1fed361f1d841bc9dbead57d&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/GWTG_HF.v1.dsv?token=475754475f48462e7631:1546300799000:fe09135a1fed361f1d841bc9dbead57d&language=sv))
 
@@ -112,6 +116,8 @@ To view a description of the app and its components, click on the app name. To t
 
 [Revised Geneva Score (rGeneva)](https://github.com/rongchen/common-clinical-models/wiki/Public-Guideline-Library#revised-geneva-score-rgeneva) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/rGeneva.v1.dsv?token=7247656e6576612e7631:1546300799000:43215fbcb41dab3ae6518ae6de91e3ca&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/rGeneva.v1.dsv?token=7247656e6576612e7631:1546300799000:43215fbcb41dab3ae6518ae6de91e3ca&language=sv))
 
+[San Francisco Syncope Rule (SFSR)](https://github.com/rongchen/common-clinical-models/wiki/Public-Guideline-Library#san-francisco-syncope-rule-sfsr) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/SFSR.v1.dsv?token=534653522e7631:1546300799000:b2246461662589744ce62b5b2e83ef51&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/SFSR.v1.dsv?token=534653522e7631:1546300799000:b2246461662589744ce62b5b2e83ef51&language=sv))
+
 [Vancouver Chest Pain Rule (VCPR)](https://github.com/rongchen/common-clinical-models/wiki/Public-Guideline-Library#vancouver-chest-pain-rule-vcpr) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/Vancouver_CPR.v1.dsv?token=56616e636f757665725f4350522e7631:1546300799000:9296d606513ca5e7268bde5a1a2b1e68&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/Vancouver_CPR.v1.dsv?token=56616e636f757665725f4350522e7631:1546300799000:9296d606513ca5e7268bde5a1a2b1e68&language=sv))
 
 [Wells Criteria for deep vein thrombosis (DVT)](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library#wells-criteria-for-dvt) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/Wells_DVT.v1.dsv?token=57656c6c735f4456542e7631:1546300799000:52c403343e4dfdd2502b7106b4976dbd&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/Wells_DVT.v1.dsv?token=57656c6c735f4456542e7631:1546300799000:52c403343e4dfdd2502b7106b4976dbd&language=sv))
@@ -149,6 +155,10 @@ To view a description of the app and its components, click on the app name. To t
 [Albumin-Creatinine Ratio (ACR)](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library#albumin-creatinine-ratio-acr) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/ACR.v1.dsv?token=4143522e7631:1546300799000:bdb8cfdc3f63a4868933dd208a31114b&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/ACR.v1.dsv?token=4143522e7631:1546300799000:bdb8cfdc3f63a4868933dd208a31114b&language=sv))
 
 [Charlson Comorbidity Scoring System (CCI)](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library#charlson-comorbidity-index-cci) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/CCI.v1.dsv?token=4343492e7631:1546300799000:c06d112b9082ee9626f2f6ffaadb4fc7&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/CCI.v1.dsv?token=4343492e7631:1546300799000:c06d112b9082ee9626f2f6ffaadb4fc7&language=sv))
+
+[Fractional Excretion of Sodium (FENa)](https://github.com/rongchen/common-clinical-models/wiki/Public-Guideline-Library#fractional-excretion-of-sodium-fena) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/FENa.v1.dsv?token=46454e612e7631:1546300799000:dd00df106dd9e606ac00012da4052686&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/FENa.v1.dsv?token=46454e612e7631:1546300799000:dd00df106dd9e606ac00012da4052686&language=sv))
+
+[Fractional Excretion of Urea (FEUrea)](https://github.com/rongchen/common-clinical-models/wiki/Public-Guideline-Library#fractional-excretion-of-urea-feurea) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/FEUrea.v1.dsv?token=4645557265612e7631:1546300799000:6732db4d32c6af409458ec618631c6ed&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/FEUrea.v1.dsv?token=4645557265612e7631:1546300799000:6732db4d32c6af409458ec618631c6ed&language=sv))
 
 [Glomerular Filtration Rate (CKD-EPI)](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library#glomerular-filtration-rate-ckd-epi) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/GFR_CKD-EPI.v1.dsv?token=4746525f434b442d4550492e7631:1546300799000:72fbba6d7307d85d33e95f973bc404fe&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/GFR_CKD-EPI.v1.dsv?token=4746525f434b442d4550492e7631:1546300799000:72fbba6d7307d85d33e95f973bc404fe&language=sv))
 
@@ -262,6 +272,8 @@ To view a description of the app and its components, click on the app name. To t
 [ABC Score for massive transfusion](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library#abc-score-for-massive-transfusion) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/ABC_massive_transfusion.v1.dsv?token=4142435f6d6173736976655f7472616e73667573696f6e2e7631:1546300799000:f116ac3223887878f943dbf44215e021&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/ABC_massive_transfusion.v1.dsv?token=4142435f6d6173736976655f7472616e73667573696f6e2e7631:1546300799000:f116ac3223887878f943dbf44215e021&language=sv))
 
 [Injury Severity Score (ISS)](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library#injury-severity-score-iss) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/ISS.v1.dsv?token=4953532e7631:1546300799000:2c055844543615831795d634d86099ed&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/ISS.v1.dsv?token=4953532e7631:1546300799000:2c055844543615831795d634d86099ed&language=sv))
+
+[Trauma Associated Severe Hemorrhage (TASH)](https://github.com/rongchen/common-clinical-models/wiki/Public-Guideline-Library#trauma-associated-severe-hemorrhage-tash) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/TASH.v1.dsv?token=544153482e7631:1546300799000:562a198b04b4d001211cf50c145b2fe3&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/TASH.v1.dsv?token=544153482e7631:1546300799000:562a198b04b4d001211cf50c145b2fe3&language=sv))
 
 ----------
 
