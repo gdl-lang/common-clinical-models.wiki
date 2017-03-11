@@ -37,6 +37,20 @@ This page will be used to showcase the clinical models developed for this projec
 ----------
 # Cardiology
 
+###<b>ATRIA Bleeding Risk Score</b>
+####Description
+- A risk stratification score to predict warfarin-associated hemorrhage and guide physician decision-making regarding warfarin use in atrial fibrillation. This hemorrhage risk stratification scheme is based on the ATRIA (Anticoagulation and Risk Factors in Atrial Fibrillation) study and classifies individuals with atrial fibrillation as low, intermediate or high risk of major hemorrhage (fatal OR requiring ≥2 U of packed red blood cells OR hemorrhage into a critical anatomical site e.g intracranial or retroperitoneal). Points are assigned based on the presence of the following 5 easily assessable clinical variables: anemia = 3 points; severe renal disease (estimated glomerular filtration rate <30 ml/min or on dialysis) = 3 points; age ≥75 years = 2 points; prior bleeding = 1 point and hypertension = 1 point, with a minimum = 0 and a maximum = 10. Individuals with total score <4 are at low risk (0.8%) of warfarin-associated hemorrhage, score of 4 is intermediate risk (2.6 %) and score >4 is classified as high risk (5.8%). It has been validated as simple and effective particularly in predicting external hemorrhage risk, but is out-performed by HAS-BLED score, particularly in predicting risk of  internal hemorrhage.
+
+####Archetype dependencies
+- openEHR-EHR-OBSERVATION.ATRIA_bleeding_risk_score.v1 (NEW)
+- openEHR-EHR-OBSERVATION.basic_demographic.v1 (NEW)
+- openEHR-EHR-OBSERVATION.estimated_glomerular_filtration_rate.v1 (openEHR CKM)
+- openEHR-EHR-OBSERVATION.history_prior_medical_diagnosis.v1 (NEW)
+- openEHR-EHR-OBSERVATION.lab_test-full_blood_count.v1 (openEHR CKM)
+- openEHR-EHR-EVALUATION.ATRIA_bleeding_risk_score.v1 (NEW)
+
+####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/ATRIA_bleeding_risk.v1.dsv?token=41545249415f626c656564696e675f7269736b2e7631:1546300799000:debfc531d8b3dd663e52e9b837411c20&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/ATRIA_bleeding_risk.v1.dsv?token=41545249415f626c656564696e675f7269736b2e7631:1546300799000:debfc531d8b3dd663e52e9b837411c20&language=sv))
+----------
 ###<b>ATRIA Stroke Risk Score</b>
 ####Description
 - ATRIA (anticoagulation and risk factors in atrial fibrillation) stroke risk score is used to determine the risk of stroke in patients with atrial fibrillation. It is the sum of points assigned for the presence (or absence) of certain risk factors: previous stroke, age, sex, comorbidities (diabetes, congestive heart failure, hypertension), proteinuria, and eGFR < 45ml/min (or end stage renal disease) in the patient. The ATRIA stroke risk score takes a value between 0 - 15, and it is from this score that ATRIA stroke risk is predicted. A score between 0 - 5 predicts a risk of ischaemic stroke/TE less than 1%; a score of 6 predicts 1 - <2% risk; and a score >6 predicts ≥2% risk.
@@ -78,6 +92,20 @@ This page will be used to showcase the clinical models developed for this projec
 - openEHR-EHR-OBSERVATION.duke_criteria_for_infective_endocarditis.v1 (NEW)
 
 ####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/Duke_Criteria.v1.dsv?token=44756b655f43726974657269612e7631:1546300799000:7638e586b6b57e5eae6b321ff41ee0cc&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/Duke_Criteria.v1.dsv?token=44756b655f43726974657269612e7631:1546300799000:7638e586b6b57e5eae6b321ff41ee0cc&language=sv))
+----------
+###<b>Emergency Heart Failure Mortality Risk Grade</b> (EHMRG)
+####Description
+- The Emergency Heart Failure Mortality Risk Grade (EHMRG) provides a 7 day estimate of mortality among emergency CHF (Congestive Heart Failure) patients.
+
+####Archetype dependencies
+- openEHR-EHR-OBSERVATION.basic_demographic.v1 (NEW)
+- openEHR-EHR-OBSERVATION.blood_pressure.v1
+- openEHR-EHR-OBSERVATION.emergency_hf_mortality_risk_grade.v1 (NEW)
+- openEHR-EHR-OBSERVATION.lab_test-blood_gases.v1
+- openEHR-EHR-OBSERVATION.lab_test-urea_and_electrolytes.v1
+- openEHR-EHR-OBSERVATION.pulse.v1
+
+####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/EHMRG.v1.dsv?token=45484d52472e7631:1546300799000:65f74b004f33f0dab7df793de414ac1f&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/EHMRG.v1.dsv?token=45484d52472e7631:1546300799000:65f74b004f33f0dab7df793de414ac1f&language=sv))
 ----------
 ###<b>Global Registry of Acute Coronary Events</b> (GRACE)
 ####Description
@@ -336,6 +364,19 @@ This page will be used to showcase the clinical models developed for this projec
 
 ####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/rGeneva.v1.dsv?token=7247656e6576612e7631:1546300799000:43215fbcb41dab3ae6518ae6de91e3ca&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/rGeneva.v1.dsv?token=7247656e6576612e7631:1546300799000:43215fbcb41dab3ae6518ae6de91e3ca&language=sv))
 ----------
+###<b>San Francisco Syncope Rule</b> (SFSR)
+####Description
+- The SFSR (San Francisco Syncope Rule) identifies patients with high-risk of syncope.
+
+####Archetype dependencies
+- openEHR-EHR-OBSERVATION.basic_demographic.v1 
+- openEHR-EHR-OBSERVATION.blood.pressure.v1 
+- openEHR-EHR-OBSERVATION.lab_test-full_blood_count.v1
+- openEHR-EHR-OBSERVATION.san_francisco_syncope_rule.v1
+- openEHR-EHR-EVALUATION.san_francisco_syncope_rule.v1 (NEW)
+
+####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/SFSR.v1.dsv?token=534653522e7631:1546300799000:b2246461662589744ce62b5b2e83ef51&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/SFSR.v1.dsv?token=534653522e7631:1546300799000:b2246461662589744ce62b5b2e83ef51&language=sv))
+----------
 ###<b>Vancouver Chest Pain Rule</b> (VCPR)
 ####Description
 - The Vancouver Chest Pain Rule (VCPR) is a fast evaluation tool to ascertain those patients with chest pain who are at low enough risk to allow to be discharged
@@ -459,6 +500,24 @@ This page will be used to showcase the clinical models developed for this projec
 - openEHR-EHR-OBSERVATION.cci_scoring_system.v1 (NEW)
 
 ####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/CCI.v1.dsv?token=4343492e7631:1546300799000:c06d112b9082ee9626f2f6ffaadb4fc7&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/CCI.v1.dsv?token=4343492e7631:1546300799000:c06d112b9082ee9626f2f6ffaadb4fc7&language=sv))
+----------
+###<b>Fractional Excretion of Sodium</b> (FENa)
+####Description
+- Calculates the fractional excretion of sodium (FENa) which is the percentage of the sodium filtered by the kidney which is excreted in the urine. FENa helps distinguish between prerenal, intrinsic renal and postrenal causes of renal failure, and is widely used to differentiate prerenal disease (decreased renal perfusion) from acute tubular necrosis (ATN) as the cause of acute kidney injury (AKI). The calculation requires serum (sNa) and urine (uNa) sodium concentrations (mmol/L), and serum (sCr) and urine (uCr) creatinine concentrations (umol/L or mg/dl). FENa < 1% and uNa < 20mmol/L suggests kidney injury of prerenal etiology; FENa > 1% and uNa > 40mmol/L suggests an intrinsic renal etiology; while FENa > 4% and uNa > 40mmol/L suggests a postrenal etiology.
+
+####Archetype dependencies
+- openEHR-EHR-OBSERVATION.lab_test-fractional_sodium_excretion.v1 
+
+####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/FENa.v1.dsv?token=46454e612e7631:1546300799000:dd00df106dd9e606ac00012da4052686&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/FENa.v1.dsv?token=46454e612e7631:1546300799000:dd00df106dd9e606ac00012da4052686&language=sv))
+----------
+###<b>Fractional Excretion of Urea</b> (FEUrea)
+####Description
+- Fractional excretion of urea (FEUrea) is the percentage of blood urea nitrogen filtered by the kidney which is excreted in the urine. FEUrea helps distinguish between prerenal and intrinsic renal causes of acute renal failure, specifically prerenal azotemia and acute tubular nerosis (ATN). Though less common than fractional excretion of sodium (FENa), it is more specific and sensitive and potentially more useful because urea excretion (unlike sodium) is not significantly affected by diuretics. The calculation requires blood urea nitrogen (BUN) and urine urea (uUrea) concentrations (mmol/L or mg/dl), and serum (sCr) and urine (uCr) creatinine concentrations (umol/L or mg/dl). FEUrea <= 35% suggests kidney injury of prerenal etiology while FEUrea > 50% suggests an intrinsic renal etiology.
+
+####Archetype dependencies
+- openEHR-EHR-OBSERVATION.lab_test-fractional_urea_excretion.v1
+
+####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/FEUrea.v1.dsv?token=4645557265612e7631:1546300799000:6732db4d32c6af409458ec618631c6ed&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/FEUrea.v1.dsv?token=4645557265612e7631:1546300799000:6732db4d32c6af409458ec618631c6ed&language=sv))
 ----------
 ###<b>Glomerular Filtration Rate (CKD-EPI)</b>
 ####Description
@@ -914,4 +973,19 @@ ABC score was the simplest and the quickest, but least accurate (13.1%), in an e
 - openEHR-EHR-OBSERVATION.injury_severity_score.v1 (NEW)
 
 ####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/ISS.v1.dsv?token=4953532e7631:1546300799000:2c055844543615831795d634d86099ed&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/ISS.v1.dsv?token=4953532e7631:1546300799000:2c055844543615831795d634d86099ed&language=sv))
+----------
+###<b>Trauma Associated Severe Hemorrhage</b> (TASH)
+####Description
+- Trauma Associated Severe Hemorrhage (TASH) score is used in the management of severe haemorrhage and to predict the risk of needing to provide a massive transfusion for a trauma patient.
+
+####Archetype dependencies
+- openEHR-EHR-OBSERVATION.basic_demographic.v1
+- openEHR-EHR-OBSERVATION.blood_pressure.v1
+- openEHR-EHR-OBSERVATION.lab_test-blood_gases.v1
+- openEHR-EHR-OBSERVATION.lab_test-full_blood_count.v1
+- openEHR-EHR-OBSERVATION.pulse.v1
+- openEHR-EHR-OBSERVATION.tash.v1
+- openEHR-EHR-EVALUATION.trauma_associated_severe_hemorrhage_assessment.v1
+
+####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/TASH.v1.dsv?token=544153482e7631:1546300799000:562a198b04b4d001211cf50c145b2fe3&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/TASH.v1.dsv?token=544153482e7631:1546300799000:562a198b04b4d001211cf50c145b2fe3&language=sv))
 ----------
