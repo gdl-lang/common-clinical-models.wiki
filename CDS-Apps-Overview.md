@@ -55,20 +55,6 @@ Categories by specialty
 [Estimated Average Glucose (eAG)](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library#estimated-average-glucose-eag) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/eAG.v1.dsv?token=6541472e7631:1546300799000:c3472ac935fa472ad7ec284e724c5cac&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/eAG.v1.dsv?token=6541472e7631:1546300799000:c3472ac935fa472ad7ec284e724c5cac&language=sv))
 
 ----------
-### Intensive Care
-
-----------
-
-[Modified Early Warning Score (MEWS)](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library#modified-early-warning-score-mews) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/MEWS.v1.dsv?token=4d4557532e7631:1546300799000:95f3a5d781a0b2423b8a64558678ea17&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/MEWS.v1.dsv?token=4d4557532e7631:1546300799000:95f3a5d781a0b2423b8a64558678ea17&language=sv))
-
-[National Early Warning Score (NEWS)](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library#national-early-warning-score-news) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/NEWS.v1.dsv?token=4e4557532e7631:1546300799000:f952c2bcf75022bc22ebb9cecdd2ed7f&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/NEWS.v1.dsv?token=4e4557532e7631:1546300799000:f952c2bcf75022bc22ebb9cecdd2ed7f&language=sv))
-
-[Parkland Formula for Burns](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library#parkland-formula) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/Parkland_Formula.v1.dsv?token=5061726b6c616e645f466f726d756c612e7631:1546300799000:1005ea78071e50f94b7887d096b1d122&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/Parkland_Formula.v1.dsv?token=5061726b6c616e645f466f726d756c612e7631:1546300799000:1005ea78071e50f94b7887d096b1d122&language=sv))
-
-[Sequential Organ Failure Assessment (SOFA)](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library#sequential-organ-failure-assessment-sofa) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/SOFA.v1.dsv?token=534f46412e7631:1546300799000:d384ae80e02e4915e812013ce9d22ebc&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/SOFA.v1.dsv?token=534f46412e7631:1546300799000:d384ae80e02e4915e812013ce9d22ebc&language=sv))
-
-----------
-
 
 ### Elderly Care
 
@@ -117,6 +103,20 @@ Categories by specialty
 [Model For End-Stage Liver Disease Score (MELD)] (https://github.com/rongchen/common-clinical-models/wiki/Public-Guideline-Library#model-for-end-stage-liver-disease-score-meld) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/MELD.v1.dsv?token=4d454c442e7631:1546300799000:fe4879610a670690b829250a44e41cfc&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/MELD.v1.dsv?token=4d454c442e7631:1546300799000:fe4879610a670690b829250a44e41cfc&language=sv))
 
 ----------
+### Intensive Care
+
+----------
+
+[Modified Early Warning Score (MEWS)](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library#modified-early-warning-score-mews) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/MEWS.v1.dsv?token=4d4557532e7631:1546300799000:95f3a5d781a0b2423b8a64558678ea17&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/MEWS.v1.dsv?token=4d4557532e7631:1546300799000:95f3a5d781a0b2423b8a64558678ea17&language=sv))
+
+[National Early Warning Score (NEWS)](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library#national-early-warning-score-news) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/NEWS.v1.dsv?token=4e4557532e7631:1546300799000:f952c2bcf75022bc22ebb9cecdd2ed7f&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/NEWS.v1.dsv?token=4e4557532e7631:1546300799000:f952c2bcf75022bc22ebb9cecdd2ed7f&language=sv))
+
+[Parkland Formula for Burns](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library#parkland-formula) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/Parkland_Formula.v1.dsv?token=5061726b6c616e645f466f726d756c612e7631:1546300799000:1005ea78071e50f94b7887d096b1d122&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/Parkland_Formula.v1.dsv?token=5061726b6c616e645f466f726d756c612e7631:1546300799000:1005ea78071e50f94b7887d096b1d122&language=sv))
+
+[Sequential Organ Failure Assessment (SOFA)](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library#sequential-organ-failure-assessment-sofa) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/SOFA.v1.dsv?token=534f46412e7631:1546300799000:d384ae80e02e4915e812013ce9d22ebc&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/SOFA.v1.dsv?token=534f46412e7631:1546300799000:d384ae80e02e4915e812013ce9d22ebc&language=sv))
+
+----------
+
 ### Neonatology
 ----------
 [Apgar Score](https://github.com/rongchen/common-clinical-models/wiki/Public-Guideline-Library#apgar-score) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/Apgar.v1.dsv?token=41706761722e7631:1546300799000:31b1ecb5bc62d452374acffc78d48321&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/Apgar.v1.dsv?token=41706761722e7631:1546300799000:31b1ecb5bc62d452374acffc78d48321&language=sv))
