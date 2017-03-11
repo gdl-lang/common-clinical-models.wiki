@@ -5,7 +5,7 @@ To view a description of the app and its components, click on the app name. To t
 
 *Published CDS Apps: 81*
 ----------
-## Categories by specialty
+### Categories by specialty
 
 [Cardiology](https://github.com/rongchen/common-clinical-models/wiki/CDS-Apps-Overview#cardiology)
 
