@@ -11,9 +11,27 @@ Categories by specialty
 
 [Clinical Chemistry](https://github.com/rongchen/common-clinical-models/wiki/CDS-Apps-Overview#clinical-chemistry)
 
+[Elderly Care](https://github.com/rongchen/common-clinical-models/wiki/CDS-Apps-Overview#elderly-care)
+
+[Emergency Medicine](https://github.com/rongchen/common-clinical-models/wiki/CDS-Apps-Overview#emergency-medicine)
+
+[Gastroenterology](https://github.com/rongchen/common-clinical-models/wiki/CDS-Apps-Overview#gastroenterology)
+
 [Intensive Care](https://github.com/rongchen/common-clinical-models/wiki/CDS-Apps-Overview#intensive-care)
 
+[Neonatology](https://github.com/rongchen/common-clinical-models/wiki/CDS-Apps-Overview#neonatology)
 
+[Nephrology](https://github.com/rongchen/common-clinical-models/wiki/CDS-Apps-Overview#nephrology)
+
+[Neurology](https://github.com/rongchen/common-clinical-models/wiki/CDS-Apps-Overview#neurology)
+
+[Primary Care](https://github.com/rongchen/common-clinical-models/wiki/CDS-Apps-Overview#primary-care)
+
+[Psychiatry](https://github.com/rongchen/common-clinical-models/wiki/CDS-Apps-Overview#psychiatry)
+
+[Rheumatology](https://github.com/rongchen/common-clinical-models/wiki/CDS-Apps-Overview#rheumatology)
+
+[Trauma Care](https://github.com/rongchen/common-clinical-models/wiki/CDS-Apps-Overview#trauma-care)
 
 ----------
 
