@@ -166,67 +166,6 @@ This page will be used to showcase the clinical models developed for this projec
 ####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/eAG.v1.dsv?token=6541472e7631:1546300799000:c3472ac935fa472ad7ec284e724c5cac&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/eAG.v1.dsv?token=6541472e7631:1546300799000:c3472ac935fa472ad7ec284e724c5cac&language=sv))
 
 ----------
-# Critical Care
-###<b>Modified Early Warning Score</b> (MEWS)
-####Description
-- MEWS acts as a 'track and trigger' system (reaction system) that is used to provide an objective indication of the degree of disease in a patient, so that actions can be put in at the right time.
-
-####Archetype dependencies
-- openEHR-EHR-OBSERVATION.avpu.v1 (Norwegian CKM)
-- openEHR-EHR-OBSERVATION.blood_pressure.v1 (openEHR CKM)
-- openEHR-EHR-OBSERVATION.body_temperature.v1 (openEHR CKM)
-- openEHR-EHR-OBSERVATION.mews.v1 (NEW)
-- openEHR-EHR-OBSERVATION.pulse.v1 (openEHR CKM)
-- openEHR-EHR-OBSERVATION.respiration.v1 (openEHR CKM)
-- openEHR-EHR-OBSERVATION.urine_output.v1 (NEW)
-
-####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/MEWS.v1.dsv?token=4d4557532e7631:1546300799000:95f3a5d781a0b2423b8a64558678ea17&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/MEWS.v1.dsv?token=4d4557532e7631:1546300799000:95f3a5d781a0b2423b8a64558678ea17&language=sv))
-///
-<b>Alternative version</b>
-####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/MEWS_alt.v1.dsv?token=4d4557535f616c742e7631:1546300799000:8469438b213e200f31b6befe6a8c4615&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/MEWS_alt.v1.dsv?token=4d4557535f616c742e7631:1546300799000:8469438b213e200f31b6befe6a8c4615&language=sv))
-----------
-###<b>National Early Warning Score</b> (NEWS)
-####Description
-- NEWS (National Early Warning Score) is a clinical score developed to standardize an objective method used to indicate a patient's degree of clinical deterioration. The current version is issued by the UK Royal College of Physicians.
-
-####Archetype dependencies
-- openEHR-EHR-OBSERVATION.avpu.v1 (Norwegian CKM)
-- openEHR-EHR-OBSERVATION.blood pressure.v1 (OpenEHR CKM)
-- openEHR-EHR-OBSERVATION.body_temperature.v1 (openEHR CKM)
-- openEHR-EHR-OBSERVATION.lab_test-blood_gases.v1 (OpenEHR CKM)
-- openEHR-EHR-OBSERVATION.news_uk_rcp.v1 (OpenEHR CKM)
-- openEHR-EHR-OBSERVATION.oxygen_therapy.v1 (NEW)
-- openEHR-EHR-OBSERVATION.pulse.v1 (openEHR CKM)
-- openEHR-EHR-OBSERVATION.respiration.v1 (openEHR CKM)
-- openEHR-EHR-EVALUATION.news_assessment.v1 (NEW)
-
-####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/NEWS.v1.dsv?token=4e4557532e7631:1546300799000:f952c2bcf75022bc22ebb9cecdd2ed7f&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/NEWS.v1.dsv?token=4e4557532e7631:1546300799000:f952c2bcf75022bc22ebb9cecdd2ed7f&language=sv))
-----------
-###<b>Parkland Formula</b> 
-####Description
-- The Parkland formula for burns is used to estimate fluid requirements during the first 24 hours in burn patients. The formula: TBSA (%) x Wt (kg) x 4mL.
-
-####Archetype dependencies
-- openEHR-EHR-OBSERVATION.body_weight.v1 (OpenEHR CKM)
-- openEHR-EHR-OBSERVATION.parkland_formula_for_burns.v1 (NEW)
-
-####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/Parkland_Formula.v1.dsv?token=5061726b6c616e645f466f726d756c612e7631:1546300799000:1005ea78071e50f94b7887d096b1d122&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/Parkland_Formula.v1.dsv?token=5061726b6c616e645f466f726d756c612e7631:1546300799000:1005ea78071e50f94b7887d096b1d122&language=sv))
-----------
-###<b>Sequential Organ Failure Assessment</b> (SOFA)
-####Description
-- SOFA: Sequential Organ Failure Assessment - A scoring system developed by the European Society of Intensive Care Medicine that provides an indicator of mortality and morbidity prognosis among ICU patients.
-
-####Archetype dependencies
-- openEHR-EHR-OBSERVATION.blood_pressure.v1 (openEHR CKM)
-- openEHR-EHR-OBSERVATION.calculated_urine_output.v1 (NEW)
-- openEHR-EHR-OBSERVATION.glasgow_coma_scale.v1 (openEHR CKM)
-- openEHR-EHR-OBSERVATION.lab_test-bilirubin.v1 (OpenEHR CKM)
-- openEHR-EHR-OBSERVATION.lab_test-blood_gases.v1 (OpenEHR CKM)
-- openEHR-EHR-OBSERVATION.lab_test_creatinine.v1 (NEW)
-- openEHR-EHR-OBSERVATION.sequential_organ_failure_assessment.v1 (NEW)
-
-####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/SOFA.v1.dsv?token=534f46412e7631:1546300799000:d384ae80e02e4915e812013ce9d22ebc&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/SOFA.v1.dsv?token=534f46412e7631:1546300799000:d384ae80e02e4915e812013ce9d22ebc&language=sv))
-----------
 # Elderly Care
 ###<b>Downton Fall Risk Index</b> (DFRI)
 ####Description
@@ -400,6 +339,67 @@ This page will be used to showcase the clinical models developed for this projec
 - openEHR-EHR-OBSERVATION.meld_score.v1
 
 ####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/MELD.v1.dsv?token=4d454c442e7631:1546300799000:fe4879610a670690b829250a44e41cfc&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/MELD.v1.dsv?token=4d454c442e7631:1546300799000:fe4879610a670690b829250a44e41cfc&language=sv))
+----------
+# Intensive Care
+###<b>Modified Early Warning Score</b> (MEWS)
+####Description
+- MEWS acts as a 'track and trigger' system (reaction system) that is used to provide an objective indication of the degree of disease in a patient, so that actions can be put in at the right time.
+
+####Archetype dependencies
+- openEHR-EHR-OBSERVATION.avpu.v1 (Norwegian CKM)
+- openEHR-EHR-OBSERVATION.blood_pressure.v1 (openEHR CKM)
+- openEHR-EHR-OBSERVATION.body_temperature.v1 (openEHR CKM)
+- openEHR-EHR-OBSERVATION.mews.v1 (NEW)
+- openEHR-EHR-OBSERVATION.pulse.v1 (openEHR CKM)
+- openEHR-EHR-OBSERVATION.respiration.v1 (openEHR CKM)
+- openEHR-EHR-OBSERVATION.urine_output.v1 (NEW)
+
+####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/MEWS.v1.dsv?token=4d4557532e7631:1546300799000:95f3a5d781a0b2423b8a64558678ea17&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/MEWS.v1.dsv?token=4d4557532e7631:1546300799000:95f3a5d781a0b2423b8a64558678ea17&language=sv))
+///
+<b>Alternative version</b>
+####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/MEWS_alt.v1.dsv?token=4d4557535f616c742e7631:1546300799000:8469438b213e200f31b6befe6a8c4615&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/MEWS_alt.v1.dsv?token=4d4557535f616c742e7631:1546300799000:8469438b213e200f31b6befe6a8c4615&language=sv))
+----------
+###<b>National Early Warning Score</b> (NEWS)
+####Description
+- NEWS (National Early Warning Score) is a clinical score developed to standardize an objective method used to indicate a patient's degree of clinical deterioration. The current version is issued by the UK Royal College of Physicians.
+
+####Archetype dependencies
+- openEHR-EHR-OBSERVATION.avpu.v1 (Norwegian CKM)
+- openEHR-EHR-OBSERVATION.blood pressure.v1 (OpenEHR CKM)
+- openEHR-EHR-OBSERVATION.body_temperature.v1 (openEHR CKM)
+- openEHR-EHR-OBSERVATION.lab_test-blood_gases.v1 (OpenEHR CKM)
+- openEHR-EHR-OBSERVATION.news_uk_rcp.v1 (OpenEHR CKM)
+- openEHR-EHR-OBSERVATION.oxygen_therapy.v1 (NEW)
+- openEHR-EHR-OBSERVATION.pulse.v1 (openEHR CKM)
+- openEHR-EHR-OBSERVATION.respiration.v1 (openEHR CKM)
+- openEHR-EHR-EVALUATION.news_assessment.v1 (NEW)
+
+####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/NEWS.v1.dsv?token=4e4557532e7631:1546300799000:f952c2bcf75022bc22ebb9cecdd2ed7f&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/NEWS.v1.dsv?token=4e4557532e7631:1546300799000:f952c2bcf75022bc22ebb9cecdd2ed7f&language=sv))
+----------
+###<b>Parkland Formula</b> 
+####Description
+- The Parkland formula for burns is used to estimate fluid requirements during the first 24 hours in burn patients. The formula: TBSA (%) x Wt (kg) x 4mL.
+
+####Archetype dependencies
+- openEHR-EHR-OBSERVATION.body_weight.v1 (OpenEHR CKM)
+- openEHR-EHR-OBSERVATION.parkland_formula_for_burns.v1 (NEW)
+
+####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/Parkland_Formula.v1.dsv?token=5061726b6c616e645f466f726d756c612e7631:1546300799000:1005ea78071e50f94b7887d096b1d122&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/Parkland_Formula.v1.dsv?token=5061726b6c616e645f466f726d756c612e7631:1546300799000:1005ea78071e50f94b7887d096b1d122&language=sv))
+----------
+###<b>Sequential Organ Failure Assessment</b> (SOFA)
+####Description
+- SOFA: Sequential Organ Failure Assessment - A scoring system developed by the European Society of Intensive Care Medicine that provides an indicator of mortality and morbidity prognosis among ICU patients.
+
+####Archetype dependencies
+- openEHR-EHR-OBSERVATION.blood_pressure.v1 (openEHR CKM)
+- openEHR-EHR-OBSERVATION.calculated_urine_output.v1 (NEW)
+- openEHR-EHR-OBSERVATION.glasgow_coma_scale.v1 (openEHR CKM)
+- openEHR-EHR-OBSERVATION.lab_test-bilirubin.v1 (OpenEHR CKM)
+- openEHR-EHR-OBSERVATION.lab_test-blood_gases.v1 (OpenEHR CKM)
+- openEHR-EHR-OBSERVATION.lab_test_creatinine.v1 (NEW)
+- openEHR-EHR-OBSERVATION.sequential_organ_failure_assessment.v1 (NEW)
+
+####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/SOFA.v1.dsv?token=534f46412e7631:1546300799000:d384ae80e02e4915e812013ce9d22ebc&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/SOFA.v1.dsv?token=534f46412e7631:1546300799000:d384ae80e02e4915e812013ce9d22ebc&language=sv))
 ----------
 # Neonatology
 ###<b>Apgar Score</b>
