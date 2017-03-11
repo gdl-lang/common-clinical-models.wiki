@@ -5,7 +5,33 @@ This page will be used to showcase the clinical models developed for this projec
 **Feel free to give them a try!**
 <br></br>
 
-### <b>Applications</b>
+### <b>Categories by specialty</b>
+
+[Cardiology](https://github.com/rongchen/common-clinical-models/wiki/Public-Guideline-Library#cardiology)
+
+[Clinical Chemistry](https://github.com/rongchen/common-clinical-models/wiki/Public-Guideline-Library#clinical-chemistry)
+
+[Elderly Care](https://github.com/rongchen/common-clinical-models/wiki/Public-Guideline-Library#elderly-care)
+
+[Emergency Medicine](https://github.com/rongchen/common-clinical-models/wiki/Public-Guideline-Library#emergency-medicine)
+
+[Gastroenterology](https://github.com/rongchen/common-clinical-models/wiki/Public-Guideline-Library#gastroenterology)
+
+[Intensive Care](https://github.com/rongchen/common-clinical-models/wiki/Public-Guideline-Library#intensive-care)
+
+[Neonatology](https://github.com/rongchen/common-clinical-models/wiki/Public-Guideline-Library#neonatology)
+
+[Nephrology](https://github.com/rongchen/common-clinical-models/wiki/Public-Guideline-Library#nephrology)
+
+[Neurology](https://github.com/rongchen/common-clinical-models/wiki/Public-Guideline-Library#neurology)
+
+[Primary Care](https://github.com/rongchen/common-clinical-models/wiki/Public-Guideline-Library#primary-care)
+
+[Psychiatry](https://github.com/rongchen/common-clinical-models/wiki/Public-Guideline-Library#psychiatry)
+
+[Rheumatology](https://github.com/rongchen/common-clinical-models/wiki/Public-Guideline-Library#rheumatology)
+
+[Trauma Care](https://github.com/rongchen/common-clinical-models/wiki/Public-Guideline-Library#trauma-care)
 ----------
 # Cardiology
 
@@ -624,7 +650,7 @@ This page will be used to showcase the clinical models developed for this projec
 
 ####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/WHODAS_2.0_36.v1.dsv?token=57484f4441535f322e305f33362e7631:1546300799000:ab75242f67fa3ee4140c3cddb90c9e91&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/WHODAS_2.0_36.v1.dsv?token=57484f4441535f322e305f33362e7631:1546300799000:ab75242f67fa3ee4140c3cddb90c9e91&language=sv))
 ----------
-## Psychiatry
+# Psychiatry
 ###<b>Alcohol Use Disorders Identification Test Consumption</b> (AUDIT-C)
 ####Description
 - AUDIT-C is a three-item questionnaire used to screen for alcohol abuse. It is derived from the full Alcohol Use Disorders Identification Test (AUDIT). A score of ≥3 points for females and ≥4 points for males indicates alcohol misuse, whereas a score of 5 points or more is consistent with alcohol abuse and possible liver damage.
@@ -793,7 +819,7 @@ This page will be used to showcase the clinical models developed for this projec
 
 ####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/YMRS.v1.dsv?token=594d52532e7631:1546300799000:2acb717803c4d07e7e28fc472e882d18&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/YMRS.v1.dsv?token=594d52532e7631:1546300799000:2acb717803c4d07e7e28fc472e882d18&language=sv))
 ----------
-## Rheumatology
+# Rheumatology
 ###<b>ACR/EULAR Rheumatoid Arthritis</b>
 ####Description
 - Criteria developed by the ACR (American College of Rheumatology)/EULAR (European League Against Rheumatism) working groups in 2010 used to identify early signs that would make a high likelihood of “definite RA” (Rheumatoid Arthritis) of otherwise undiagnosed patients with undifferentiated synovitis.
@@ -864,7 +890,7 @@ This page will be used to showcase the clinical models developed for this projec
 
 ####Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/SDAI.v1.dsv?token=534441492e7631:1546300799000:463586cd52f7b0c324620fd3219ff927&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/SDAI.v1.dsv?token=534441492e7631:1546300799000:463586cd52f7b0c324620fd3219ff927&language=sv))
 ----------
-## Trauma Care
+# Trauma Care
 ###<b>ABC Score for massive transfusion</b>
 ####Description
 - Assessment of Blood Consumption (ABC) Score is used for early and rapid estimation of the need for massive transfusion in acutely injured patients, using four simple clinical and bedside criteria: penetrating mechanism of injury, arrival systolic blood pressure of 90 mmHg or less, arrival heart rate of 120 bpm or greater, and positive FAST (focused assessment with sonography in trauma). The presence of any variable contributes one point to the total score giving a minimum score of 0 and a maximum possible score of 4. A score of 2 or greater is likely to require massive transfusion.
