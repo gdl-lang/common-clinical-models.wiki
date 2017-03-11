@@ -4,6 +4,12 @@ Summary page of clinical decision support (CDS) apps that are published for demo
 To view a description of the app and its components, click on the app name. To test the app, click on "ENG" to access the English version, and "SWE" for the Swedish version.
 
 **Published CDS Apps: 81**
+----------
+Categories by specialty
+
+[Cardiology](https://github.com/rongchen/common-clinical-models/wiki/CDS-Apps-Overview#cardiology)
+
+----------
 
 ----------
 
