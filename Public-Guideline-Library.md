@@ -32,6 +32,8 @@ This page will be used to showcase the clinical models developed for this projec
 [Rheumatology](https://github.com/rongchen/common-clinical-models/wiki/Public-Guideline-Library#rheumatology)
 
 [Trauma Care](https://github.com/rongchen/common-clinical-models/wiki/Public-Guideline-Library#trauma-care-1)
+
+
 ----------
 # Cardiology
 
