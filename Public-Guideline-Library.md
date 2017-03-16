@@ -716,7 +716,7 @@ This page will be used to showcase the clinical models developed for this projec
 #### Description
 - AUDIT-C is a three-item questionnaire used to screen for alcohol abuse. It is derived from the full Alcohol Use Disorders Identification Test (AUDIT). A score of ≥3 points for females and ≥4 points for males indicates alcohol misuse, whereas a score of 5 points or more is consistent with alcohol abuse and possible liver damage.
 
-####Archetype dependencies
+#### Archetype dependencies
 - openEHR-EHR-OBSERVATION.audit-C.v1 (NEW)
 
 #### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/AUDIT-C.v1.dsv?token=41554449542d432e7631:1546300799000:e6dcb32d0cb05c0992a549e0572f062b&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/AUDIT-C.v1.dsv?token=41554449542d432e7631:1546300799000:e6dcb32d0cb05c0992a549e0572f062b&language=sv))
