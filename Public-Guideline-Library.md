@@ -186,6 +186,20 @@ This page will be used to showcase the clinical models developed for this projec
 
 #### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/Padua.v1.dsv?token=50616475612e7631:1546300799000:73fa8e5049530503432d7635ccbecafa&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/Padua.v1.dsv?token=50616475612e7631:1546300799000:73fa8e5049530503432d7635ccbecafa&language=sv))
 ----------
+### <b>TIMI Risk Index (TRI)</b>
+#### Description
+- The thrombolysis in myocardial infarction risk index: TIMI Risk Index (TRI) is a simple bedside score that predicts 30-day mortality in ST-elevation myocardial infarction (STEMI) patients. The index provides a mortality estimate in patients with ACS (Acute Coronary Syndrome) using only blood pressure, heart rate, and age. For specific risk rates, please see the detailed description.
+
+#### Archetype dependencies
+- openEHR-EHR-OBSERVATION.basic_demographic.v1 (NEW)
+- openEHR-EHR-OBSERVATION.blood_pressure.v1 (openEHR CKM)
+- openEHR-EHR-OBSERVATION.pulse.v1 (Norwegian CKM)
+- openEHR-EHR-OBSERVATION.timi_risk_index.v1 (NEW)
+- openEHR-EHR-EVALUATION.timi_risk_index_assessment.v1 (NEW)
+
+
+#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/TRI.v1.dsv?token=5452492e7631:1546300799000:80214541910854b64cabcd81cf3f197b&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/TRI.v1.dsv?token=5452492e7631:1546300799000:80214541910854b64cabcd81cf3f197b&language=sv))
+----------
 ### <b>TIMI for STEMI</b>
 #### Description
 - The TIMI Score for STEMI (The Thrombolysis in Myocardial Infarction risk score for STEMI) derives from the InTIME II trial of 15,000 STEMI patients in a study which included the use of thrombolytics. 
