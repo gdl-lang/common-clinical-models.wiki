@@ -25,6 +25,8 @@ This page will be used to showcase the clinical models developed for this projec
 
 [Neurology](https://github.com/rongchen/common-clinical-models/wiki/Public-Guideline-Library#neurology)
 
+[Obstetrics]
+
 [Primary Care](https://github.com/rongchen/common-clinical-models/wiki/Public-Guideline-Library#primary-care)
 
 [Psychiatry](https://github.com/rongchen/common-clinical-models/wiki/Public-Guideline-Library#psychiatry)
@@ -599,6 +601,17 @@ This page will be used to showcase the clinical models developed for this projec
 - openEHR-EHR-OBSERVATION.modified_fatigue_impact_scale.v1 (NEW)
 
 #### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/MFIS_shortened.v1.dsv?token=4d4649535f73686f7274656e65642e7631:1546300799000:6a3b71889ae63abbe38aaacb38a556a5&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/MFIS_shortened.v1.dsv?token=4d4649535f73686f7274656e65642e7631:1546300799000:6a3b71889ae63abbe38aaacb38a556a5&language=sv))
+----------
+# Obstetrics
+### <b>Bishop Score</b>
+#### Description
+- The Bishop Score is used to predict need for induction of labor.
+
+#### Archetype dependencies
+- openEHR-EHR-OBSERVATION.bishop_score.v1 (NEW)
+- openEHR-EHR-EVALUATION.bishop_score_assessment.v1 (NEW)
+
+#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/Bishop.v1.dsv?token=426973686f702e7631:1546300799000:18109583a6a7953c861d8ed2aabb7ed4&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/Bishop.v1.dsv?token=426973686f702e7631:1546300799000:18109583a6a7953c861d8ed2aabb7ed4&language=sv))
 ----------
 # Primary care
 ### <b>ASSIGN Score</b>
