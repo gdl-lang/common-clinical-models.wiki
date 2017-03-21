@@ -25,6 +25,8 @@ To view a description of the app and its components, click on the app name. To t
 
 [Neurology](https://github.com/rongchen/common-clinical-models/wiki/CDS-Apps-Overview#neurology)
 
+[Obstetrics](https://github.com/rongchen/common-clinical-models/wiki/CDS-Apps-Overview#obstetrics)
+
 [Primary Care](https://github.com/rongchen/common-clinical-models/wiki/CDS-Apps-Overview#primary-care)
 
 [Psychiatry](https://github.com/rongchen/common-clinical-models/wiki/CDS-Apps-Overview#psychiatry)
