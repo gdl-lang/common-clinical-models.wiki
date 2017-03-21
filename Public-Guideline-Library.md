@@ -25,7 +25,7 @@ This page will be used to showcase the clinical models developed for this projec
 
 [Neurology](https://github.com/rongchen/common-clinical-models/wiki/Public-Guideline-Library#neurology)
 
-[Obstetrics]
+[Obstetrics](https://github.com/rongchen/common-clinical-models/wiki/Public-Guideline-Library#obstetrics)
 
 [Primary Care](https://github.com/rongchen/common-clinical-models/wiki/Public-Guideline-Library#primary-care)
 
