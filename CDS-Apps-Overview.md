@@ -179,6 +179,10 @@ To view a description of the app and its components, click on the app name. To t
 
 [Modified Fatigue Impact Scale - shortened (MFIS-s)](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library#modified-fatigue-impact-scale---shortened-version) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/MFIS_shortened.v1.dsv?token=4d4649535f73686f7274656e65642e7631:1546300799000:6a3b71889ae63abbe38aaacb38a556a5&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/MFIS_shortened.v1.dsv?token=4d4649535f73686f7274656e65642e7631:1546300799000:6a3b71889ae63abbe38aaacb38a556a5&language=sv))
 
+[Modified National Institutes of Health Stroke Scale (mNIHSS)](https://github.com/rongchen/common-clinical-models/wiki/Public-Guideline-Library#modified-national-institutes-of-health-stroke-scale-mnihss) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/mNIHSS.v1.dsv?token=6d4e494853532e7631:1546300799000:7a6aae41783475f3b1c4254b039cf340&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/mNIHSS.v1.dsv?token=6d4e494853532e7631:1546300799000:7a6aae41783475f3b1c4254b039cf340&language=sv))
+
+[National Institutes of Health Stroke Scale (NIHSS)](https://github.com/rongchen/common-clinical-models/wiki/Public-Guideline-Library#national-institutes-of-health-stroke-scale-nihss) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/NIHSS.v1.dsv?token=4e494853532e7631:1546300799000:a7cd87b01addd0633d7958337ac6f061&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/NIHSS.v1.dsv?token=4e494853532e7631:1546300799000:a7cd87b01addd0633d7958337ac6f061&language=sv))
+
 ----------
 ### Obstetrics
 
@@ -210,6 +214,8 @@ To view a description of the app and its components, click on the app name. To t
 [LDL Calculated](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library#ldl-calculated) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/LDL.v1.dsv?token=4c444c2e7631:1546300799000:514f76df40e6fc2c0bfc3c4b6360f1dc&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/LDL.v1.dsv?token=4c444c2e7631:1546300799000:514f76df40e6fc2c0bfc3c4b6360f1dc&language=sv))
 
 [Opioid Risk Tool (ORT)](https://github.com/rongchen/common-clinical-models/wiki/Public-Guideline-Library#opioid-risk-tool-ort) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/ORT.v1.dsv?token=4f52542e7631:1546300799000:b6df2f8497823c7f0f3e658fbe736646&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/ORT.v1.dsv?token=4f52542e7631:1546300799000:b6df2f8497823c7f0f3e658fbe736646&language=sv))
+
+[Stress and Crisis Inventory 93 (SCI-93)](https://github.com/rongchen/common-clinical-models/wiki/Public-Guideline-Library#stress-and-crisis-inventory-93-sci-93) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/SCI-93.v1.dsv?token=5343492d39332e7631:1546300799000:65d80a63be067f2ecaf9f7daca755fc5&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/SCI-93.v1.dsv?token=5343492d39332e7631:1546300799000:65d80a63be067f2ecaf9f7daca755fc5&language=sv))
 
 [World Health Organization Disability Assessment Schedule 2.0 - 12 item version (WHODAS 2.0)](https://github.com/rongchen/common-clinical-models/wiki/Public-Guideline-Library#world-health-organization-disability-assessment-schedule-20---12-item-version-whodas-20) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/WHODAS_2.0_12.v1.dsv?token=57484f4441535f322e305f31322e7631:1546300799000:9fa6f28b999688d98f26bd5e73cfb934&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/WHODAS_2.0_12.v1.dsv?token=57484f4441535f322e305f31322e7631:1546300799000:9fa6f28b999688d98f26bd5e73cfb934&language=sv))
 
