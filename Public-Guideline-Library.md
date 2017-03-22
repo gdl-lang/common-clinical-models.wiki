@@ -602,6 +602,24 @@ This page will be used to showcase the clinical models developed for this projec
 
 #### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/MFIS_shortened.v1.dsv?token=4d4649535f73686f7274656e65642e7631:1546300799000:6a3b71889ae63abbe38aaacb38a556a5&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/MFIS_shortened.v1.dsv?token=4d4649535f73686f7274656e65642e7631:1546300799000:6a3b71889ae63abbe38aaacb38a556a5&language=sv))
 ----------
+### <b>Modified National Institutes of Health Stroke Scale</b> (mNIHSS)
+#### Description
+- The Modified National Institutes of Health Stroke Scale (mNIHSS) is an instrument used to measure and evaluate the neurological severity of a stroke. It is derived from the original NIHSS and was constructed to create a more efficient tool, excluding items that had poor interrater reliability. It consists of eleven parameters obtained through clinical neurological assessment.
+
+#### Archetype dependencies
+- openEHR-EHR-OBSERVATION.mnihss.v1 (NEW)
+
+#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/mNIHSS.v1.dsv?token=6d4e494853532e7631:1546300799000:7a6aae41783475f3b1c4254b039cf340&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/mNIHSS.v1.dsv?token=6d4e494853532e7631:1546300799000:7a6aae41783475f3b1c4254b039cf340&language=sv))
+----------
+### <b>National Institutes of Health Stroke Scale</b> (NIHSS)
+#### Description
+- The National Institutes of Health Stroke Scale (NIHSS) is an evaluation tool used to measure and assess the neurological severity of a stroke. It consists of fifteen parameters obtained through clinical neurological assessment.
+
+#### Archetype dependencies
+- openEHR-EHR-OBSERVATION.nihss.v1 (NEW)
+
+#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/NIHSS.v1.dsv?token=4e494853532e7631:1546300799000:a7cd87b01addd0633d7958337ac6f061&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/NIHSS.v1.dsv?token=4e494853532e7631:1546300799000:a7cd87b01addd0633d7958337ac6f061&language=sv))
+----------
 # Obstetrics
 ### <b>Bishop Score</b>
 #### Description
@@ -719,6 +737,15 @@ This page will be used to showcase the clinical models developed for this projec
 - openEHR-EHR-OBSERVATION.opioid_risk_tool.v1
 
 #### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/ORT.v1.dsv?token=4f52542e7631:1546300799000:b6df2f8497823c7f0f3e658fbe736646&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/ORT.v1.dsv?token=4f52542e7631:1546300799000:b6df2f8497823c7f0f3e658fbe736646&language=sv))
+----------
+### <b>Stress and Crisis Inventory 93</b> (SCI-93)
+#### Description
+- The Stress and Crisis Inventory is used to measure symptoms related to autonomic dysfunction. The current assessments used in the model are only brief summaries - for full information, please review the references.
+
+#### Archetype dependencies
+- openEHR-EHR-OBSERVATION.sci_93.v1 (NEW)
+
+#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/SCI-93.v1.dsv?token=5343492d39332e7631:1546300799000:65d80a63be067f2ecaf9f7daca755fc5&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/SCI-93.v1.dsv?token=5343492d39332e7631:1546300799000:65d80a63be067f2ecaf9f7daca755fc5&language=sv))
 ----------
 ### <b>World Health Organization Disability Assessment Schedule 2.0 - 12 item version</b> (WHODAS 2.0)
 #### Description
