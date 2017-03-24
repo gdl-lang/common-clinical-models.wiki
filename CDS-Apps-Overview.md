@@ -6,7 +6,7 @@ We've gathered all of the available applications in one place and organized them
 
 If you would like to test an app, simply click on "ENG" to access the English version, and "SWE" for the Swedish version. To view a detailed description of the app and its components, click on the application name.
 
-### *Published CDS Apps: 91*
+### *Published Apps: 91*
 ----------
 ### Categories by specialty
 Click on a medical specialty below to view the available apps.
@@ -38,8 +38,6 @@ Click on a medical specialty below to view the available apps.
 [Rheumatology](https://github.com/rongchen/common-clinical-models/wiki/CDS-Apps-Overview#rheumatology)
 
 [Trauma Care](https://github.com/rongchen/common-clinical-models/wiki/CDS-Apps-Overview#trauma-care)
-
-----------
 
 ----------
 
