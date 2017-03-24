@@ -1,7 +1,10 @@
 # Introduction
 
-Summary page of clinical decision support (CDS) apps that are published for demonstration purposes and apps that are under active development. 
-To view a description of the app and its components, click on the app name. To test the app, click on "ENG" to access the English version, and "SWE" for the Swedish version.
+Welcome to the overview page of the clinical decision support (CDS) apps!
+
+We've gathered all of the available apps in one place and sorted them by specialty for quick access. Please note the apps are published for demonstration purposes only and should NOT be used to make medical decisions!
+
+To view a description of the app and its components, click on the application name. If you would like to test an app, simply click on "ENG" to access the English version, and "SWE" for the Swedish version.
 
 ### *Published CDS Apps: 91*
 ----------
