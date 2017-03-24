@@ -9,6 +9,7 @@ If you would like to test an app, simply click on "ENG" to access the English ve
 ### *Published CDS Apps: 91*
 ----------
 ### Categories by specialty
+Click on the specialty of your choice to view the available CDS apps.
 
 [Cardiology](https://github.com/rongchen/common-clinical-models/wiki/CDS-Apps-Overview#cardiology)
 
