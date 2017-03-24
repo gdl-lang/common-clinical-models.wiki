@@ -1,6 +1,6 @@
 # Introduction
 
-Welcome to the overview page of the clinical decision support (CDS) apps!
+Welcome to the overview page of the clinical decision support (CDS) apps.
 
 We've gathered all of the available apps in one place and sorted them by specialty for quick access. Please note the apps are published for demonstration purposes only and should NOT be used to make medical decisions!
 
