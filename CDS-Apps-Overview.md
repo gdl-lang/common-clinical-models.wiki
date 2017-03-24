@@ -9,6 +9,7 @@ If you would like to test an app, simply click on "ENG" to access the English ve
 ### *Published Apps: 91*
 ----------
 ### Categories by specialty
+
 Click on a medical specialty below to view the apps available.
 
 [Cardiology](https://github.com/rongchen/common-clinical-models/wiki/CDS-Apps-Overview#cardiology)
@@ -291,9 +292,5 @@ Click on a medical specialty below to view the apps available.
 [Injury Severity Score (ISS)](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library#injury-severity-score-iss) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/ISS.v1.dsv?token=4953532e7631:1546300799000:2c055844543615831795d634d86099ed&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/ISS.v1.dsv?token=4953532e7631:1546300799000:2c055844543615831795d634d86099ed&language=sv))
 
 [Trauma Associated Severe Hemorrhage (TASH)](https://github.com/rongchen/common-clinical-models/wiki/Public-Guideline-Library#trauma-associated-severe-hemorrhage-tash) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/TASH.v1.dsv?token=544153482e7631:1546300799000:562a198b04b4d001211cf50c145b2fe3&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/TASH.v1.dsv?token=544153482e7631:1546300799000:562a198b04b4d001211cf50c145b2fe3&language=sv))
-
-----------
-
-**Apps under development: 5**
 
 ----------
