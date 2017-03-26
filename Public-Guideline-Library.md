@@ -7,6 +7,7 @@ Please note that the apps have been published for **demonstration purposes** onl
 ### *Published Apps: 91*
 
 ### <b>Categories by specialty</b>
+_Select a medical specialty below to view the available apps._
 
 [Cardiology](https://github.com/rongchen/common-clinical-models/wiki/Public-Guideline-Library#cardiology)
 
