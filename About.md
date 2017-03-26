@@ -4,7 +4,7 @@ The goal of the common-clinical-models project is to create a library of common 
 
 Our main focus is on creating **GDL guidelines** by using archetypes to express clinical rules in a machine-readable format. If the desired archetypes are available from the public Clinical Knowledge Manager (CKM) repositories listed below - we tend to use them - otherwise, we model new archetypes from scratch.
 
-Public archetype repositories (CKMs)
+Public archetype repositories (CKMs):
 1. The global openEHR CKM: http://www.openehr.org/ckm/
 2. The Nasjonal IKT CKM (Norway): http://arketyper.no/ckm/
 3. The Apperta Foundation CKM (UK): http://clinicalmodels.org.uk/ckm/
