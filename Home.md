@@ -6,7 +6,7 @@ Our main focus is on creating **GDL guidelines** by using **archetypes** to expr
 
 We have also created a dedicated "Knowledge Manager" (KM) for the project (available at: https://common-clinical-models.cambiocds.com/km/), where GDL guidelines can be viewed and tested online. It's currently limited to the project team, but will soon be publicly accessible.
 
-The team behind the common-clinical-models project includes the developers that created the [original GDL design specification](http://www.openehr.org/news_events/releases.php?id=79) and open source implementation work, published in 2013.
+The development team behind the common-clinical-models project include the creators of the [original GDL design specification](http://www.openehr.org/news_events/releases.php?id=79) and open source implementation work, published in 2013.
 
 --------
 
