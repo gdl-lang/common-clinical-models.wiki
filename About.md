@@ -8,6 +8,8 @@ The team behind common-clinical-models project consists of the same people that 
 
 We have also created a "Knowledge Manager" (KM) for the project at: https://common-clinical-models.cambiocds.com/km/, where GDL guidelines can be viewed and tested online. It's currently limited to the project team, but will be made publicly accessible soon!
 
+--------
+
 Public archetype repositories (CKMs):
 1. The global openEHR CKM: http://www.openehr.org/ckm/
 2. The Nasjonal IKT CKM (Norway): http://arketyper.no/ckm/
