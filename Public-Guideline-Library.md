@@ -1,13 +1,10 @@
 ### Introduction
 
-This page contains detailed information about the available clinical decision support (CDS) applications - including links to fully executable apps in both English (ENG) and Swedish (SWE). 
+This page contains detailed information about the available clinical decision support (CDS) applications - including links to links to fully executable apps in both English (ENG) and Swedish (SWE). 
 
-Please note that the apps have been published for **demonstration purposes** only and should **NOT** be used to make medical decisions in their current state.
-This page will be used to showcase the clinical models developed for this project. The project team is continuously developing new applications and this page will be updated regularly with links to fully executable applications. The models are available in English and Swedish and no credentials are needed to test them.  
+The project team is continuously developing new applications and this page will be updated regularly. Please note that the apps have been published for **demonstration purposes** only and should **NOT** be used to make medical decisions in their current state. 
 
 ### *Published Apps: 91*
-
-<br></br>
 
 ### <b>Categories by specialty</b>
 
