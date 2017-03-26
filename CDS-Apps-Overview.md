@@ -10,7 +10,7 @@ If you would like to test an app, simply click on "ENG" to access the English ve
 ----------
 ### Categories by specialty
 
-_Click on a medical specialty below to view the apps available._
+_Click on a medical specialty below to view the available apps._
 
 [Cardiology](https://github.com/rongchen/common-clinical-models/wiki/CDS-Apps-Overview#cardiology)
 
