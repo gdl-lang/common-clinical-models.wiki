@@ -1,4 +1,4 @@
-##Introduction
+## Introduction
 
 The goal of this project is to create a library of common and reusable clinical guidelines in the form of openEHR archetypes and guideline definition language (GDL), for the latest GDL specifications please see http://www.openehr.org/releases/CDS/latest/docs/GDL/GDL.html.
 
