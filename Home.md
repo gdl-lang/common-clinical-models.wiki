@@ -4,10 +4,9 @@ The goal of the **common-clinical-models** project is to create a library of com
 
 Our main focus is on creating **GDL guidelines** by using **archetypes** to express clinical rules in a machine-readable format. If the desired archetypes are available from public Clinical Knowledge Manager (CKM) repositories (listed below) - we tend to use them - otherwise, we also create new archetypes from the ground up.
 
+We have also created a "Knowledge Manager" (KM) for the project (available at: https://common-clinical-models.cambiocds.com/km/), where GDL guidelines can be viewed and tested online. It's currently limited to the project team, but will soon be publicly accessible.
+
 The team behind the common-clinical-models project includes the same people that created the [original GDL design specification](http://www.openehr.org/news_events/releases.php?id=79) and open source implementation work, published in 2013.
-
-Furthermore, we have also created a "Knowledge Manager" (KM) for the project (available at: https://common-clinical-models.cambiocds.com/km/), where GDL guidelines can be viewed and tested online. It's currently limited to the project team, but will soon be publicly accessible.
-
 --------
 
 Public archetype repositories (CKMs):
