@@ -2,7 +2,7 @@
 
 The goal of the **common-clinical-models** project is to create a library of common and reusable clinical guidelines in the form of [openEHR archetypes](http://openehr.org/programs/clinicalmodels/) and [guideline definition language](https://gdl-lang.org/) (GDL) guidelines. 
 
-Our main focus is on creating **GDL guidelines** by using **archetypes** to express clinical rules in a machine-readable format. If the desired archetypes are available from public Clinical Knowledge Manager (CKM) repositories (listed below) - we tend to use them - otherwise, we create brand new archetypes from to model the guidelines.
+Our main focus is on creating **GDL guidelines** by using **archetypes** to express clinical rules in a machine-readable format. If the desired archetypes are available from public Clinical Knowledge Manager (CKM) repositories (listed below) - we tend to use them - otherwise, we create new archetypes from the ground up.  
 
 Public archetype repositories (CKMs):
 1. The global openEHR CKM: http://www.openehr.org/ckm/
