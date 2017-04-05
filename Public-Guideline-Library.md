@@ -688,7 +688,7 @@ _Select a medical specialty below to view the available apps._
 - openEHR-EHR-OBSERVATION.centor_criteria.v1 (NEW)
 - openEHR-EHR-EVALUATION.centor_criteria.v1 (NEW)
 
-#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/Centor_Criteria.v1.dsv?token=43656e746f725f43726974657269612e7631:1483477191992:708fe6bcdce7234987072b584c8908dc&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/Centor_Criteria.v1.dsv?token=43656e746f725f43726974657269612e7631:1483477191992:708fe6bcdce7234987072b584c8908dc&language=sv))
+#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/Centor_Criteria.v1.dsv?token=43656e746f725f43726974657269612e7631:1546300799000:baa66cca54e17cd1141ddc9eeb727ab9&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/Centor_Criteria.v1.dsv?token=43656e746f725f43726974657269612e7631:1546300799000:baa66cca54e17cd1141ddc9eeb727ab9&language=sv))
 ----------
 ### <b>Epworth Sleepiness Scale</b>
 #### Description
