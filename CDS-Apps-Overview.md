@@ -32,6 +32,10 @@ _Select a medical specialty below to view the available apps._
 
 [Obstetrics](https://github.com/rongchen/common-clinical-models/wiki/CDS-Apps-Overview#obstetrics)
 
+[Orthopedic Surgery]
+
+[Pediatrics] 
+
 [Primary Care](https://github.com/rongchen/common-clinical-models/wiki/CDS-Apps-Overview#primary-care)
 
 [Psychiatry](https://github.com/rongchen/common-clinical-models/wiki/CDS-Apps-Overview#psychiatry)
@@ -79,6 +83,7 @@ _Select a medical specialty below to view the available apps._
 ### Clinical Chemistry
 
 ----------
+[Bicarbonate deficit calculator](https://github.com/gdl-lang/common-clinical-models/wiki/Public-Guideline-Library#bicarbonate-deficit-calculator) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/Bicarbonate_deficit.v1.dsv?token=4269636172626f6e6174655f646566696369742e7631:1492387200000:e7970cf1d7cb58233ec2aaf31a04c3b9&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/Bicarbonate_deficit.v1.dsv?token=4269636172626f6e6174655f646566696369742e7631:1492387200000:e7970cf1d7cb58233ec2aaf31a04c3b9&language=sv))
 
 [Corrected Calcium](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library#corrected-calcium) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/Corrected_Calcium.v1.dsv?token=436f727265637465645f43616c6369756d2e7631:1546300799000:6c67ba2385202a2b81ee7b85b2ebb8a5&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/Corrected_Calcium.v1.dsv?token=436f727265637465645f43616c6369756d2e7631:1546300799000:6c67ba2385202a2b81ee7b85b2ebb8a5&language=sv))
 
@@ -89,6 +94,8 @@ _Select a medical specialty below to view the available apps._
 ### Elderly Care
 
 ----------
+[Abbey Pain Scale (APS)](https://github.com/gdl-lang/common-clinical-models/wiki/Public-Guideline-Library#abbey-pain-scale-aps) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/APS.v1.dsv?token=4150532e7631:1492387200000:dcb6bc814068dc8e9be1edcf96376d9b&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/APS.v1.dsv?token=4150532e7631:1492387200000:dcb6bc814068dc8e9be1edcf96376d9b&language=sv))
+
 [Downton Fall Risk Index (DFRI)](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library#downton-fall-risk-index-dfri) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/DFRI.v1.dsv?token=444652492e7631:1546300799000:1d7108e5135325ae75ac78a658210499&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/DFRI.v1.dsv?token=444652492e7631:1546300799000:1d7108e5135325ae75ac78a658210499&language=sv))
 
 [Mini Nutritional Assessment (MNA)](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library#mini-nutritional-assessment-mna) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/MNA.v1.dsv?token=4d4e412e7631:1546300799000:282684a5ba5df3f862bf759b18858364&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/MNA.v1.dsv?token=4d4e412e7631:1546300799000:282684a5ba5df3f862bf759b18858364&language=sv))
@@ -127,6 +134,7 @@ _Select a medical specialty below to view the available apps._
 
 [Wells Criteria for deep vein thrombosis (DVT)](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library#wells-criteria-for-dvt) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/Wells_DVT.v1.dsv?token=57656c6c735f4456542e7631:1546300799000:52c403343e4dfdd2502b7106b4976dbd&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/Wells_DVT.v1.dsv?token=57656c6c735f4456542e7631:1546300799000:52c403343e4dfdd2502b7106b4976dbd&language=sv))
 
+[Wells Criteria for pulmonary embolism](https://github.com/gdl-lang/common-clinical-models/wiki/Public-Guideline-Library#wells-criteria-for-pulmonary-embolism) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/Wells_Criteria_PE.v1.dsv?token=57656c6c735f43726974657269615f50452e7631:1492387200000:71d3a4d23c36f8fd43b10fb900a03e56&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/Wells_Criteria_PE.v1.dsv?token=57656c6c735f43726974657269615f50452e7631:1492387200000:71d3a4d23c36f8fd43b10fb900a03e56&language=sv))
 ----------
 
 ### Gastroenterology
@@ -194,6 +202,17 @@ _Select a medical specialty below to view the available apps._
 
 ----------
 
+### Orthopedic Surgery
+
+----------
+[Kocher Criteria](https://github.com/gdl-lang/common-clinical-models/wiki/Public-Guideline-Library#kocher-criteria) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/Kocher_Criteria.v1.dsv?token=4b6f636865725f43726974657269612e7631:1492387200000:7bfcc85aeebf1bb7620c5ca773ed888c&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/Kocher_Criteria.v1.dsv?token=4b6f636865725f43726974657269612e7631:1492387200000:7bfcc85aeebf1bb7620c5ca773ed888c&language=sv))
+----------
+
+### Pediatrics
+
+----------
+[Behavioral Observational Pain Scale (BOPS)](https://github.com/gdl-lang/common-clinical-models/wiki/Public-Guideline-Library#behavioral-observational-pain-scale-bops) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/BOPS.v1.dsv?token=424f50532e7631:1492387200000:ac174735f657b7336093b2e902f9bc5d&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/BOPS.v1.dsv?token=424f50532e7631:1492387200000:ac174735f657b7336093b2e902f9bc5d&language=sv))
+----------
 
 ### Primary care
 
@@ -209,6 +228,8 @@ _Select a medical specialty below to view the available apps._
 [Centor Criteria](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library#centor-criteria) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/Centor_Criteria.v1.dsv?token=43656e746f725f43726974657269612e7631:1546300799000:baa66cca54e17cd1141ddc9eeb727ab9&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/Centor_Criteria.v1.dsv?token=43656e746f725f43726974657269612e7631:1546300799000:baa66cca54e17cd1141ddc9eeb727ab9&language=sv))
 
 [Epworth Sleepiness Scale](https://github.com/rongchen/common-clinical-models/wiki/Public-Guideline-Library#epworth-sleepiness-scale) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/ESS.v1.dsv?token=4553532e7631:1546300799000:c9a859d9cbb453b5d54dfcdca9b4a0b4&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/ESS.v1.dsv?token=4553532e7631:1546300799000:c9a859d9cbb453b5d54dfcdca9b4a0b4&language=sv))
+
+[Estimated PEF-value](https://github.com/gdl-lang/common-clinical-models/wiki/Public-Guideline-Library#estimated-pef-value) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/PEFR_estimated.v1.dsv?token=504546525f657374696d617465642e7631:1492387200000:1ee0ea236cad43860572b0755205bc25&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/PEFR_estimated.v1.dsv?token=504546525f657374696d617465642e7631:1492387200000:1ee0ea236cad43860572b0755205bc25&language=sv))
 
 [Ideal Body Weight (IBW)](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library#ideal-body-weight-ibw) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/IBW.v1.dsv?token=4942572e7631:1546300799000:9546ca74e9e710d599008c55763d8ef9&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/IBW.v1.dsv?token=4942572e7631:1546300799000:9546ca74e9e710d599008c55763d8ef9&language=sv))
 
