@@ -11,35 +11,35 @@ _Select a medical specialty below to view the available apps._
 
 [Cardiology](https://github.com/gdl-lang/common-clinical-models/wiki/Public-Guideline-Library#cardiology)
 
-[Clinical Chemistry](https://github.com/rongchen/common-clinical-models/wiki/Public-Guideline-Library#clinical-chemistry)
+[Clinical Chemistry](https://github.com/gdl-lang/common-clinical-models/wiki/Public-Guideline-Library#clinical-chemistry)
 
-[Elderly Care](https://github.com/rongchen/common-clinical-models/wiki/Public-Guideline-Library#elderly-care)
+[Elderly Care](https://github.com/gdl-lang/common-clinical-models/wiki/Public-Guideline-Library#elderly-care)
 
-[Emergency Medicine](https://github.com/rongchen/common-clinical-models/wiki/Public-Guideline-Library#emergency-medicine)
+[Emergency Medicine](https://github.com/gdl-lang/common-clinical-models/wiki/Public-Guideline-Library#emergency-medicine)
 
-[Gastroenterology](https://github.com/rongchen/common-clinical-models/wiki/Public-Guideline-Library#gastroenterology)
+[Gastroenterology](https://github.com/gdl-lang/common-clinical-models/wiki/Public-Guideline-Library#gastroenterology)
 
-[Intensive Care](https://github.com/rongchen/common-clinical-models/wiki/Public-Guideline-Library#intensive-care)
+[Intensive Care](https://github.com/gdl-lang/common-clinical-models/wiki/Public-Guideline-Library#intensive-care)
 
-[Neonatology](https://github.com/rongchen/common-clinical-models/wiki/Public-Guideline-Library#neonatology)
+[Neonatology](https://github.com/gdl-lang/common-clinical-models/wiki/Public-Guideline-Library#neonatology)
 
-[Nephrology](https://github.com/rongchen/common-clinical-models/wiki/Public-Guideline-Library#nephrology)
+[Nephrology](https://github.com/gdl-lang/common-clinical-models/wiki/Public-Guideline-Library#nephrology)
 
-[Neurology](https://github.com/rongchen/common-clinical-models/wiki/Public-Guideline-Library#neurology)
+[Neurology](https://github.com/gdl-lang/common-clinical-models/wiki/Public-Guideline-Library#neurology)
 
-[Obstetrics](https://github.com/rongchen/common-clinical-models/wiki/Public-Guideline-Library#obstetrics)
+[Obstetrics](https://github.com/gdl-lang/common-clinical-models/wiki/Public-Guideline-Library#obstetrics)
 
 [Orthopedic surgery](https://github.com/gdl-lang/common-clinical-models/wiki/Public-Guideline-Library#orthopedic-surgery)
 
 [Pediatric medicine](https://github.com/gdl-lang/common-clinical-models/wiki/Public-Guideline-Library#pediatrics)
 
-[Primary Care](https://github.com/rongchen/common-clinical-models/wiki/Public-Guideline-Library#primary-care)
+[Primary Care](https://github.com/gdl-lang/common-clinical-models/wiki/Public-Guideline-Library#primary-care)
 
-[Psychiatry](https://github.com/rongchen/common-clinical-models/wiki/Public-Guideline-Library#psychiatry)
+[Psychiatry](https://github.com/gdl-lang/common-clinical-models/wiki/Public-Guideline-Library#psychiatry)
 
-[Rheumatology](https://github.com/rongchen/common-clinical-models/wiki/Public-Guideline-Library#rheumatology)
+[Rheumatology](https://github.com/gdl-lang/common-clinical-models/wiki/Public-Guideline-Library#rheumatology)
 
-[Trauma Care](https://github.com/rongchen/common-clinical-models/wiki/Public-Guideline-Library#trauma-care)
+[Trauma Care](https://github.com/gdl-lang/common-clinical-models/wiki/Public-Guideline-Library#trauma-care)
 
 
 ----------
