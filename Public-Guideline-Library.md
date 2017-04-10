@@ -29,7 +29,7 @@ _Select a medical specialty below to view the available apps._
 
 [Obstetrics](https://github.com/rongchen/common-clinical-models/wiki/Public-Guideline-Library#obstetrics)
 
-[Orthopedic surgery]
+[Orthopedic surgery](https://github.com/gdl-lang/common-clinical-models/wiki/Public-Guideline-Library#orthopedic-surgery)
 
 [Pediatric medicine]
 
