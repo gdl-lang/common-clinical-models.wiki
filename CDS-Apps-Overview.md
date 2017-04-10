@@ -32,7 +32,7 @@ _Select a medical specialty below to view the available apps._
 
 [Obstetrics](https://github.com/rongchen/common-clinical-models/wiki/CDS-Apps-Overview#obstetrics)
 
-[Orthopedic Surgery]
+[Orthopedic Surgery](https://github.com/gdl-lang/common-clinical-models/wiki/CDS-Apps-Overview#orthopedic-surgery)
 
 [Pediatrics] 
 
