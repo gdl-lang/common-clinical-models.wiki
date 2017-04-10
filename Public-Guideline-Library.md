@@ -4,7 +4,7 @@ This page contains detailed information about the clinical decision support (CDS
 
 Please note that the apps have been published for **demonstration purposes** only and should **NOT** be used to make medical decisions in their current state. 
 
-### *Published Apps: 91*
+### *Published Apps: 97*
 
 ### <b>Categories by specialty</b>
 _Select a medical specialty below to view the available apps._
@@ -28,6 +28,10 @@ _Select a medical specialty below to view the available apps._
 [Neurology](https://github.com/rongchen/common-clinical-models/wiki/Public-Guideline-Library#neurology)
 
 [Obstetrics](https://github.com/rongchen/common-clinical-models/wiki/Public-Guideline-Library#obstetrics)
+
+[Orthopedic surgery]
+
+[Pediatric medicine]
 
 [Primary Care](https://github.com/rongchen/common-clinical-models/wiki/Public-Guideline-Library#primary-care)
 
@@ -219,6 +223,17 @@ _Select a medical specialty below to view the available apps._
 #### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/TIMI_STEMI.v1.dsv?token=54494d495f5354454d492e7631:1546300799000:b09ce69af0d1c9a4f12a6c1cfcb4beb2&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/TIMI_STEMI.v1.dsv?token=54494d495f5354454d492e7631:1546300799000:b09ce69af0d1c9a4f12a6c1cfcb4beb2&language=sv))
 ----------
 # Clinical Chemistry
+### <b>Bicarbonate deficit calculator</b> 
+#### Description
+- This tool calculates an estimate of a patient's total body bicarbonate from their weight and bicarbonate level.
+
+#### Archetype dependencies
+- openEHR-EHR-OBSERVATION.bicarbonate_deficit.v1 (openEHR CKM)
+- openEHR-EHR-OBSERVATION.body_weight.v1 (openEHR CKM)
+- openEHR-EHR-OBSERVATION.lab_test-urea_and_electrolytes.v1 (openEHR CKM)
+
+#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/Bicarbonate_deficit.v1.dsv?token=4269636172626f6e6174655f646566696369742e7631:1492387200000:e7970cf1d7cb58233ec2aaf31a04c3b9&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/Bicarbonate_deficit.v1.dsv?token=4269636172626f6e6174655f646566696369742e7631:1492387200000:e7970cf1d7cb58233ec2aaf31a04c3b9&language=sv))
+----------
 ### <b>Corrected Calcium</b> 
 #### Description
 - Corrected calcium is the total calcium concentration in an individual when adjusted for the presence of hypoalbuminaemia in that individual. Because serum calcium (part of total calcium concentration) is principally bound to the plasma protein albumin, when levels of albumin are low it results in a falsely low total calcium concentration. The Payne formula performs the necessary adjustments to determine the actual total calcium concentration in individuals with hypoalbuminaemia: corrected calcium = serum calcium  + 0.8 * [(40 - serum albumin) / 10]. Serum calcium is measured in mg/dl, serum albumin is measured in g/L and 40 in the equation refers to 40 g/L which is the assumed population normal for albumin.
@@ -241,6 +256,15 @@ _Select a medical specialty below to view the available apps._
 
 ----------
 # Elderly Care
+### <b>Abbey Pain Scale</b> (APS)
+#### Description
+- The Abbey pain scale for dementia patients (APS) is a tool to help grade the severity of pain in patients with advanced dementia.
+
+#### Archetype dependencies
+- openEHR-EHR-OBSERVATION.abbey_pain_scale_for_dementia_patients.v1 (NEW)
+
+#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/APS.v1.dsv?token=4150532e7631:1492387200000:dcb6bc814068dc8e9be1edcf96376d9b&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/APS.v1.dsv?token=4150532e7631:1492387200000:dcb6bc814068dc8e9be1edcf96376d9b&language=sv))
+----------
 ### <b>Downton Fall Risk Index</b> (DFRI)
 #### Description
 - Downton Fall Risk Index is an established instrument that has been used for a long time and in different types of care. It is important to not only focus on the total score. Points in different areas provide important information about risk areas where appropriate actions should be taken. The risk factors are added together for a total of 0-11, where three or more points indicate a high risk of falling.
@@ -413,6 +437,17 @@ _Select a medical specialty below to view the available apps._
 - openEHR-EHR-OBSERVATION.wells_criteria_dvt.v1 (NEW)
 
 #### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/Wells_DVT.v1.dsv?token=57656c6c735f4456542e7631:1546300799000:52c403343e4dfdd2502b7106b4976dbd&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/Wells_DVT.v1.dsv?token=57656c6c735f4456542e7631:1546300799000:52c403343e4dfdd2502b7106b4976dbd&language=sv))
+----------
+### <b>Wells’ Criteria for pulmonary embolism</b>
+#### Description
+- Quantifies the risk of Pulmonary Embolism (PE).
+
+#### Archetype dependency
+- openEHR-EHR-OBSERVATION.pulse.v1
+- openEHR-EHR-OBSERVATION.wells_criteria_for_pulmonary_embolism.v1 (NEW)
+- openEHR-EHR-EVALUATION.wells_criteria_for_pe_assessment.v1 (NEW)
+
+#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/Wells_Criteria_PE.v1.dsv?token=57656c6c735f43726974657269615f50452e7631:1492387200000:71d3a4d23c36f8fd43b10fb900a03e56&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/Wells_Criteria_PE.v1.dsv?token=57656c6c735f43726974657269615f50452e7631:1492387200000:71d3a4d23c36f8fd43b10fb900a03e56&language=sv))
 ----------
 # Gastroenterology
 ### <b>Model For End-Stage Liver Disease Score</b> (MELD)
@@ -633,6 +668,30 @@ _Select a medical specialty below to view the available apps._
 
 #### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/Bishop.v1.dsv?token=426973686f702e7631:1546300799000:18109583a6a7953c861d8ed2aabb7ed4&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/Bishop.v1.dsv?token=426973686f702e7631:1546300799000:18109583a6a7953c861d8ed2aabb7ed4&language=sv))
 ----------
+# Orthopedic surgery
+### <b>Kocher Criteria</b>
+#### Description
+- The Kocher Criteria is a guideline used to differentiate septic arthritis from transient synovitis in children with an acutely irritable hip.
+
+#### Archetype dependencies
+- openEHR-EHR-OBSERVATION.body_temperature.v1
+- openEHR-EHR-OBSERVATION.lab_test-full_blood_count.v1
+- openEHR-EHR-OBSERVATION.kocher_criteria.v1 (NEW)
+- openEHR-EHR-EVALUATION.kocher_criteria_assessment.v1 (NEW)
+
+#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/Kocher_Criteria.v1.dsv?token=4b6f636865725f43726974657269612e7631:1492387200000:7bfcc85aeebf1bb7620c5ca773ed888c&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/Kocher_Criteria.v1.dsv?token=4b6f636865725f43726974657269612e7631:1492387200000:7bfcc85aeebf1bb7620c5ca773ed888c&language=sv))
+----------
+# Pediatrics
+### <b>Behavioral Observational Pain Scale</b>
+#### Description
+- Behavioral Observational Pain Scale (BOPS) for Post-Op Pediatric Pain. Quantifies post-operative pain for children aged 1-7 years.
+
+#### Archetype dependencies
+- openEHR-EHR-OBSERVATION.behavioral_observational_pain_scale_pediatric.v1 (NEW)
+- openEHR-EHR-EVALUATION.behavioral_observational_pain_scale_pediatric_assessment.v1 (NEW)
+
+#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/BOPS.v1.dsv?token=424f50532e7631:1492387200000:ac174735f657b7336093b2e902f9bc5d&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/BOPS.v1.dsv?token=424f50532e7631:1492387200000:ac174735f657b7336093b2e902f9bc5d&language=sv))
+----------
 # Primary care
 ### <b>ASSIGN Score</b>
 #### Description
@@ -699,6 +758,17 @@ _Select a medical specialty below to view the available apps._
 - openEHR-EHR-EVALUATION.epworth_sleepiness_scale_assessment.v1 (NEW)
 
 #### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/ESS.v1.dsv?token=4553532e7631:1546300799000:c9a859d9cbb453b5d54dfcdca9b4a0b4&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/ESS.v1.dsv?token=4553532e7631:1546300799000:c9a859d9cbb453b5d54dfcdca9b4a0b4&language=sv))
+----------
+### <b>Estimated PEF-value</b>
+#### Description
+- Peak expiratory flow (peak expiratory flow rate, PEFR) is the maximum flow rate of air generated during forceful exhalation from fully inflated lungs. It is a measure of flow through large airways and though traditionally measured by a portable peak flow meter or by spirometry, in their absence a baseline expected value can be estimated using various formulae that generally include the individual's age, height and sex. PEFR is measured in litres per minute (L/min) and is invaluable in assessing and monitoring the degree of airway obstruction in patients with asthma and chronic obstructive pulmonary disease (COPD). 
+
+#### Archetype dependency
+- openEHR-EHR-OBSERVATION.basic_demographic.v1 (NEW)
+- openEHR-EHR-OBSERVATION.height.v1
+- openEHR-EHR-OBSERVATION.peak_expiratory_flow_estimated.v1
+
+#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/PEFR_estimated.v1.dsv?token=504546525f657374696d617465642e7631:1492387200000:1ee0ea236cad43860572b0755205bc25&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/PEFR_estimated.v1.dsv?token=504546525f657374696d617465642e7631:1492387200000:1ee0ea236cad43860572b0755205bc25&language=sv))
 ----------
 ### <b>Ideal Body Weight</b> (IBW)
 #### Description
