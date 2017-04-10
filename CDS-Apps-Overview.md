@@ -12,37 +12,37 @@ If you would like to test an app, simply click on "ENG" to access the English ve
 
 _Select a medical specialty below to view the available apps._
 
-[Cardiology](https://github.com/rongchen/common-clinical-models/wiki/CDS-Apps-Overview#cardiology)
+[Cardiology](https://github.com/gdl-lang/common-clinical-models/wiki/CDS-Apps-Overview#cardiology)
 
-[Clinical Chemistry](https://github.com/rongchen/common-clinical-models/wiki/CDS-Apps-Overview#clinical-chemistry)
+[Clinical Chemistry](https://github.com/gdl-lang/common-clinical-models/wiki/CDS-Apps-Overview#clinical-chemistry)
 
-[Elderly Care](https://github.com/rongchen/common-clinical-models/wiki/CDS-Apps-Overview#elderly-care)
+[Elderly Care](https://github.com/gdl-lang/common-clinical-models/wiki/CDS-Apps-Overview#elderly-care)
 
-[Emergency Medicine](https://github.com/rongchen/common-clinical-models/wiki/CDS-Apps-Overview#emergency-medicine)
+[Emergency Medicine](https://github.com/gdl-lang/common-clinical-models/wiki/CDS-Apps-Overview#emergency-medicine)
 
-[Gastroenterology](https://github.com/rongchen/common-clinical-models/wiki/CDS-Apps-Overview#gastroenterology)
+[Gastroenterology](https://github.com/gdl-lang/common-clinical-models/wiki/CDS-Apps-Overview#gastroenterology)
 
-[Intensive Care](https://github.com/rongchen/common-clinical-models/wiki/CDS-Apps-Overview#intensive-care)
+[Intensive Care](https://github.com/gdl-lang/common-clinical-models/wiki/CDS-Apps-Overview#intensive-care)
 
-[Neonatology](https://github.com/rongchen/common-clinical-models/wiki/CDS-Apps-Overview#neonatology)
+[Neonatology](https://github.com/gdl-lang/common-clinical-models/wiki/CDS-Apps-Overview#neonatology)
 
-[Nephrology](https://github.com/rongchen/common-clinical-models/wiki/CDS-Apps-Overview#nephrology)
+[Nephrology](https://github.com/gdl-lang/common-clinical-models/wiki/CDS-Apps-Overview#nephrology)
 
-[Neurology](https://github.com/rongchen/common-clinical-models/wiki/CDS-Apps-Overview#neurology)
+[Neurology](https://github.com/gdl-lang/common-clinical-models/wiki/CDS-Apps-Overview#neurology)
 
-[Obstetrics](https://github.com/rongchen/common-clinical-models/wiki/CDS-Apps-Overview#obstetrics)
+[Obstetrics](https://github.com/gdl-lang/common-clinical-models/wiki/CDS-Apps-Overview#obstetrics)
 
 [Orthopedic Surgery](https://github.com/gdl-lang/common-clinical-models/wiki/CDS-Apps-Overview#orthopedic-surgery)
 
 [Pediatrics](https://github.com/gdl-lang/common-clinical-models/wiki/CDS-Apps-Overview#pediatrics) 
 
-[Primary Care](https://github.com/rongchen/common-clinical-models/wiki/CDS-Apps-Overview#primary-care)
+[Primary Care](https://github.com/gdl-lang/common-clinical-models/wiki/CDS-Apps-Overview#primary-care)
 
-[Psychiatry](https://github.com/rongchen/common-clinical-models/wiki/CDS-Apps-Overview#psychiatry)
+[Psychiatry](https://github.com/gdl-lang/common-clinical-models/wiki/CDS-Apps-Overview#psychiatry)
 
-[Rheumatology](https://github.com/rongchen/common-clinical-models/wiki/CDS-Apps-Overview#rheumatology)
+[Rheumatology](https://github.com/gdl-lang/common-clinical-models/wiki/CDS-Apps-Overview#rheumatology)
 
-[Trauma Care](https://github.com/rongchen/common-clinical-models/wiki/CDS-Apps-Overview#trauma-care)
+[Trauma Care](https://github.com/gdl-lang/common-clinical-models/wiki/CDS-Apps-Overview#trauma-care)
 
 ----------
 
@@ -50,9 +50,9 @@ _Select a medical specialty below to view the available apps._
 
 ----------
 
-[ATRIA Bleeding Risk Score](https://github.com/rongchen/common-clinical-models/wiki/Public-Guideline-Library#atria-bleeding-risk-score) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/ATRIA_bleeding_risk.v1.dsv?token=41545249415f626c656564696e675f7269736b2e7631:1546300799000:debfc531d8b3dd663e52e9b837411c20&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/ATRIA_bleeding_risk.v1.dsv?token=41545249415f626c656564696e675f7269736b2e7631:1546300799000:debfc531d8b3dd663e52e9b837411c20&language=sv))
+[ATRIA Bleeding Risk Score](https://github.com/gdl-lang/common-clinical-models/wiki/Public-Guideline-Library#atria-bleeding-risk-score) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/ATRIA_bleeding_risk.v1.dsv?token=41545249415f626c656564696e675f7269736b2e7631:1546300799000:debfc531d8b3dd663e52e9b837411c20&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/ATRIA_bleeding_risk.v1.dsv?token=41545249415f626c656564696e675f7269736b2e7631:1546300799000:debfc531d8b3dd663e52e9b837411c20&language=sv))
 
-[ATRIA Stroke Risk Score](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library#atria-stroke-risk-score) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/ATRIA.v1.dsv?token=41545249412e7631:1546300799000:3dcf54b91961160aebb39860f3c22805&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/ATRIA.v1.dsv?token=41545249412e7631:1546300799000:3dcf54b91961160aebb39860f3c22805&language=sv))
+[ATRIA Stroke Risk Score](https://github.com/gdl-lang/common-clinical-models/wiki/Public-guideline-library#atria-stroke-risk-score) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/ATRIA.v1.dsv?token=41545249412e7631:1546300799000:3dcf54b91961160aebb39860f3c22805&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/ATRIA.v1.dsv?token=41545249412e7631:1546300799000:3dcf54b91961160aebb39860f3c22805&language=sv))
 
 [CHA2DS2-VASc Score](https://github.com/rongchen/common-clinical-models/wiki/Public-guideline-library#cha2ds2-vasc-score) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/CHA2DS2-VASc.v1.dsv?token=434841324453322d564153632e7631:1546300799000:ae41a8cdd978eae9c92992f0dc10b9ff&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/CHA2DS2-VASc.v1.dsv?token=434841324453322d564153632e7631:1546300799000:ae41a8cdd978eae9c92992f0dc10b9ff&language=sv))
 
