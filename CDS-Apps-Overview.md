@@ -34,7 +34,7 @@ _Select a medical specialty below to view the available apps._
 
 [Orthopedic Surgery](https://github.com/gdl-lang/common-clinical-models/wiki/CDS-Apps-Overview#orthopedic-surgery)
 
-[Pediatrics] 
+[Pediatrics](https://github.com/gdl-lang/common-clinical-models/wiki/CDS-Apps-Overview#pediatrics) 
 
 [Primary Care](https://github.com/rongchen/common-clinical-models/wiki/CDS-Apps-Overview#primary-care)
 
