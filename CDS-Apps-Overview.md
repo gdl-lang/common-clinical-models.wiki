@@ -206,12 +206,14 @@ _Select a medical specialty below to view the available apps._
 
 ----------
 [Kocher Criteria](https://github.com/gdl-lang/common-clinical-models/wiki/Public-Guideline-Library#kocher-criteria) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/Kocher_Criteria.v1.dsv?token=4b6f636865725f43726974657269612e7631:1492387200000:7bfcc85aeebf1bb7620c5ca773ed888c&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/Kocher_Criteria.v1.dsv?token=4b6f636865725f43726974657269612e7631:1492387200000:7bfcc85aeebf1bb7620c5ca773ed888c&language=sv))
+
 ----------
 
 ### Pediatrics
 
 ----------
 [Behavioral Observational Pain Scale (BOPS)](https://github.com/gdl-lang/common-clinical-models/wiki/Public-Guideline-Library#behavioral-observational-pain-scale-bops) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/BOPS.v1.dsv?token=424f50532e7631:1492387200000:ac174735f657b7336093b2e902f9bc5d&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/BOPS.v1.dsv?token=424f50532e7631:1492387200000:ac174735f657b7336093b2e902f9bc5d&language=sv))
+
 ----------
 
 ### Primary care
