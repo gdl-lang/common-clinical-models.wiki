@@ -77,8 +77,8 @@ _Select a medical specialty below to view the available apps._
 - Risk stratification for stroke based on the CHA2DS2-VASc score defined by the European Society of Cardiology (ESC) guidelines for management of atrial fibrillation. The result is interpreted as 0p - low risk, 1p - intermediate risk, 2p or more - high risk. For specific risk rates, please view model description or reference [4].
 
 #### Archetype dependencies
-- openEHR-EHR-OBSERVATION.basic_demographic.v1
-- openEHR-EHR-OBSERVATION.chadsvasc_score.v1
+- openEHR-EHR-OBSERVATION.basic_demographic.v1 (NEW)
+- openEHR-EHR-OBSERVATION.chadsvasc_score.v1 (NEW)
 
 #### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/CHA2DS2-VASc.v1.dsv?token=434841324453322d564153632e7631:1546300799000:ae41a8cdd978eae9c92992f0dc10b9ff&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/CHA2DS2-VASc.v1.dsv?token=434841324453322d564153632e7631:1546300799000:ae41a8cdd978eae9c92992f0dc10b9ff&language=sv))
 ----------
@@ -107,11 +107,11 @@ _Select a medical specialty below to view the available apps._
 
 #### Archetype dependencies
 - openEHR-EHR-OBSERVATION.basic_demographic.v1 (NEW)
-- openEHR-EHR-OBSERVATION.blood_pressure.v1
+- openEHR-EHR-OBSERVATION.blood_pressure.v1 (openEHR CKM)
 - openEHR-EHR-OBSERVATION.emergency_hf_mortality_risk_grade.v1 (NEW)
-- openEHR-EHR-OBSERVATION.lab_test-blood_gases.v1
-- openEHR-EHR-OBSERVATION.lab_test-urea_and_electrolytes.v1
-- openEHR-EHR-OBSERVATION.pulse.v1
+- openEHR-EHR-OBSERVATION.lab_test-blood_gases.v1 (openEHR CKM)
+- openEHR-EHR-OBSERVATION.lab_test-urea_and_electrolytes.v1 (openEHR CKM)
+- openEHR-EHR-OBSERVATION.pulse.v1 (openEHR CKM)
 
 #### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/EHMRG.v1.dsv?token=45484d52472e7631:1546300799000:65f74b004f33f0dab7df793de414ac1f&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/EHMRG.v1.dsv?token=45484d52472e7631:1546300799000:65f74b004f33f0dab7df793de414ac1f&language=sv))
 ----------
@@ -121,9 +121,9 @@ _Select a medical specialty below to view the available apps._
 
 #### Archetype dependencies
 - openEHR-EHR-OBSERVATION.basic_demographic.v1 (NEW)
-- openEHR-EHR-OBSERVATION.blood_pressure.v1
+- openEHR-EHR-OBSERVATION.blood_pressure.v1 (openEHR CKM)
 - openEHR-EHR-OBSERVATION.framingham_chd_risk_score.v1 (NEW)
-- openEHR-EHR-OBSERVATION.lab_test-lipids.v1
+- openEHR-EHR-OBSERVATION.lab_test-lipids.v1 (openEHR CKM)
 - openEHR-EHR-EVALUATION.framingham_chd_risk_score_assessment.v1 (NEW)
 
 #### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/Framingham_CHD.v1.dsv?token=4672616d696e6768616d5f4348442e7631:1492646400000:6e401e5b5bca601825c8e026947ffa97&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/Framingham_CHD.v1.dsv?token=4672616d696e6768616d5f4348442e7631:1492646400000:6e401e5b5bca601825c8e026947ffa97&language=sv))
@@ -148,7 +148,7 @@ _Select a medical specialty below to view the available apps._
 #### Archetype dependencies
 - openEHR-EHR-OBSERVATION.basic_demographic.v1 (openEHR CKM)
 - openEHR-EHR-OBSERVATION.blood_pressure.v1 (openEHR CKM)
-- openEHR-EHR-OBSERVATION.gwtg_hf.v1
+- openEHR-EHR-OBSERVATION.gwtg_hf.v1 (NEW)
 - openEHR-EHR-OBSERVATION.lab_test-urea_and_electrolytes.v1 (openEHR CKM)
 - openEHR-EHR-OBSERVATION.pulse.v1 (openEHR CKM)
 
@@ -159,18 +159,16 @@ _Select a medical specialty below to view the available apps._
 - HAS-BLED bleeding risk score estimates risk of major bleeding for patients on anticoagulation for atrial fibrillation.
 
 #### Archetype dependencies
-- openEHR-EHR-OBSERVATION.alcohol_use.v1
+- openEHR-EHR-OBSERVATION.alcohol_use.v1 (openEHR CKM)
 - openEHR-EHR-OBSERVATION.basic_demographic.v1 (openEHR CKM)
 - openEHR-EHR-OBSERVATION.blood_pressure.v1 (openEHR CKM)
-- openEHR-EHR-OBSERVATION.has_bled.v1
-- openEHR-EHR-OBSERVATION.gwtg_hf.v1
-- openEHR-EHR-OBSERVATION.lab_test-alp.v1
-- openEHR-EHR-OBSERVATION.lab_test-alt.v1
-- openEHR-EHR-OBSERVATION.lab_test-ast.v1
-- openEHR-EHR-OBSERVATION.lab_test-bilirubin.v1
-- openEHR-EHR-OBSERVATION.lab_test_creatinine.v1
-- openEHR-EHR-OBSERVATION.lab_test-urea_and_electrolytes.v1 (openEHR CKM)
-- openEHR-EHR-EVALUATION.has_bled_assessment.v1
+- openEHR-EHR-OBSERVATION.has_bled.v1 (NEW)
+- openEHR-EHR-OBSERVATION.lab_test-alp.v1 (openEHR CKM)
+- openEHR-EHR-OBSERVATION.lab_test-alt.v1 (openEHR CKM)
+- openEHR-EHR-OBSERVATION.lab_test-ast.v1 (openEHR CKM)
+- openEHR-EHR-OBSERVATION.lab_test-bilirubin.v1 (openEHR CKM)
+- openEHR-EHR-OBSERVATION.lab_test_creatinine.v1 (NEW)
+- openEHR-EHR-EVALUATION.has_bled_assessment.v1 (NEW)
 
 
 #### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/HAS-BLED.v1.dsv?token=4841532d424c45442e7631:1546300799000:811ed40431829f1ab857157f279143a3&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/HAS-BLED.v1.dsv?token=4841532d424c45442e7631:1546300799000:811ed40431829f1ab857157f279143a3&language=sv))
@@ -424,10 +422,10 @@ _Select a medical specialty below to view the available apps._
 - The SFSR (San Francisco Syncope Rule) identifies patients with high-risk of syncope.
 
 #### Archetype dependencies
-- openEHR-EHR-OBSERVATION.basic_demographic.v1 
-- openEHR-EHR-OBSERVATION.blood.pressure.v1 
-- openEHR-EHR-OBSERVATION.lab_test-full_blood_count.v1
-- openEHR-EHR-OBSERVATION.san_francisco_syncope_rule.v1
+- openEHR-EHR-OBSERVATION.basic_demographic.v1 (NEW)
+- openEHR-EHR-OBSERVATION.blood.pressure.v1 (openEHR CKM)
+- openEHR-EHR-OBSERVATION.lab_test-full_blood_count.v1 (openEHR CKM)
+- openEHR-EHR-OBSERVATION.san_francisco_syncope_rule.v1 (NEW)
 - openEHR-EHR-EVALUATION.san_francisco_syncope_rule.v1 (NEW)
 
 #### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/SFSR.v1.dsv?token=534653522e7631:1546300799000:b2246461662589744ce62b5b2e83ef51&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/SFSR.v1.dsv?token=534653522e7631:1546300799000:b2246461662589744ce62b5b2e83ef51&language=sv))
@@ -456,7 +454,7 @@ _Select a medical specialty below to view the available apps._
 - Quantifies the risk of Pulmonary Embolism (PE).
 
 #### Archetype dependency
-- openEHR-EHR-OBSERVATION.pulse.v1
+- openEHR-EHR-OBSERVATION.pulse.v1 (openEHR CKM)
 - openEHR-EHR-OBSERVATION.wells_criteria_for_pulmonary_embolism.v1 (NEW)
 - openEHR-EHR-EVALUATION.wells_criteria_for_pe_assessment.v1 (NEW)
 
@@ -468,9 +466,9 @@ _Select a medical specialty below to view the available apps._
 - Model For End-Stage Liver Disease (MELD) score is a measure of mortality risk in patients with end-stage liver disease. It is a reliable way of estimating disease severity, determining prognosis, and assigning organ allocation priority in patients with end-stage liver disease. It is the standard used by the Organ Procurement and Transplantation Network (OPTN) and determines who is the highest priority to receive liver transplants in the US. The score is calculated from a regression equation that includes serum sodium, creatinine and total bilirubin concentrations, the International Normalized Ratio for prothrombin time (INR) and whether or not the individual has had at least two dialysis sessions in the last week before serum creatinine was measured. It is based on a previous "Original MELD score" that is calculated using the same equation and the same set of variables, but does not include serum sodium concentration. MELD score is considered as good as the Child-Turcotte-Pugh (CTP) score in predicting short-term mortality in end-stage liver disease, as well as an accurate predictor of survival in patients with variceal bleeding, mortality in patients with cirrhosis who develop infections, mortality in patients with fulminant hepatic failure, alcoholic hepatitis and other forms of chronic liver disease.
 
 #### Archetype dependencies
-- openEHR-EHR-OBSERVATION.lab_test-coagulation_profile.v1
-- openEHR-EHR-OBSERVATION.lab_test-liver_function.v1
-- openEHR-EHR-OBSERVATION.lab_test-urea_and_electrolytes.v1
+- openEHR-EHR-OBSERVATION.lab_test-coagulation_profile.v1 (openEHR CKM)
+- openEHR-EHR-OBSERVATION.lab_test-liver_function.v1 (openEHR CKM)
+- openEHR-EHR-OBSERVATION.lab_test-urea_and_electrolytes.v1 (openEHR CKM)
 - openEHR-EHR-OBSERVATION.meld_score.v1
 
 #### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/MELD.v1.dsv?token=4d454c442e7631:1546300799000:fe4879610a670690b829250a44e41cfc&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/MELD.v1.dsv?token=4d454c442e7631:1546300799000:fe4879610a670690b829250a44e41cfc&language=sv))
@@ -481,11 +479,11 @@ _Select a medical specialty below to view the available apps._
 - Basal metabolic rate (BMR) is the amount of energy (kcal/day) that a person needs to keep the body functioning at rest. It is estimated from different equations using weight (kg), height (cm), age (years) and gender (male vs female). The Harris–Benedict, revised Harris–Benedict, and Mifflin St Jeor equations use weight, height, age and gender; the Schofield equations use weight, age and gender; while the Katch-McArdle/Cunningham equation uses lean body mass (LBM) only.
 
 #### Archetype dependencies
-- openEHR-EHR-OBSERVATION.basal_metabolic_rate.v1
-- openEHR-EHR-OBSERVATION.basic_demographic.v1
-- openEHR-EHR-OBSERVATION.body_weight.v1
-- openEHR-EHR-OBSERVATION.height.v1
-- openEHR-EHR-OBSERVATION.lean_body_mass.v1
+- openEHR-EHR-OBSERVATION.basal_metabolic_rate.v1 (NEW)
+- openEHR-EHR-OBSERVATION.basic_demographic.v1 (NEW)
+- openEHR-EHR-OBSERVATION.body_weight.v1 (openEHR CKM)
+- openEHR-EHR-OBSERVATION.height.v1 (openEHR CKM)
+- openEHR-EHR-OBSERVATION.lean_body_mass.v1 (NEW)
 
 #### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/BMR_Calculation.v1.dsv?token=424d525f43616c63756c6174696f6e2e7631:1492646400000:827540a027647e2b0c2bebf739ed8150&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/BMR_Calculation.v1.dsv?token=424d525f43616c63756c6174696f6e2e7631:1492646400000:827540a027647e2b0c2bebf739ed8150&language=sv))
 ----------
@@ -585,7 +583,7 @@ _Select a medical specialty below to view the available apps._
 - Calculates the fractional excretion of sodium (FENa) which is the percentage of the sodium filtered by the kidney which is excreted in the urine. FENa helps distinguish between prerenal, intrinsic renal and postrenal causes of renal failure, and is widely used to differentiate prerenal disease (decreased renal perfusion) from acute tubular necrosis (ATN) as the cause of acute kidney injury (AKI). The calculation requires serum (sNa) and urine (uNa) sodium concentrations (mmol/L), and serum (sCr) and urine (uCr) creatinine concentrations (umol/L or mg/dl). FENa < 1% and uNa < 20mmol/L suggests kidney injury of prerenal etiology; FENa > 1% and uNa > 40mmol/L suggests an intrinsic renal etiology; while FENa > 4% and uNa > 40mmol/L suggests a postrenal etiology.
 
 #### Archetype dependencies
-- openEHR-EHR-OBSERVATION.lab_test-fractional_sodium_excretion.v1 
+- openEHR-EHR-OBSERVATION.lab_test-fractional_sodium_excretion.v1 (openEHR CKM)
 
 #### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/FENa.v1.dsv?token=46454e612e7631:1546300799000:dd00df106dd9e606ac00012da4052686&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/FENa.v1.dsv?token=46454e612e7631:1546300799000:dd00df106dd9e606ac00012da4052686&language=sv))
 ----------
@@ -594,7 +592,7 @@ _Select a medical specialty below to view the available apps._
 - Fractional excretion of urea (FEUrea) is the percentage of blood urea nitrogen filtered by the kidney which is excreted in the urine. FEUrea helps distinguish between prerenal and intrinsic renal causes of acute renal failure, specifically prerenal azotemia and acute tubular nerosis (ATN). Though less common than fractional excretion of sodium (FENa), it is more specific and sensitive and potentially more useful because urea excretion (unlike sodium) is not significantly affected by diuretics. The calculation requires blood urea nitrogen (BUN) and urine urea (uUrea) concentrations (mmol/L or mg/dl), and serum (sCr) and urine (uCr) creatinine concentrations (umol/L or mg/dl). FEUrea <= 35% suggests kidney injury of prerenal etiology while FEUrea > 50% suggests an intrinsic renal etiology.
 
 #### Archetype dependencies
-- openEHR-EHR-OBSERVATION.lab_test-fractional_urea_excretion.v1
+- openEHR-EHR-OBSERVATION.lab_test-fractional_urea_excretion.v1 (openEHR CKM)
 
 #### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/FEUrea.v1.dsv?token=4645557265612e7631:1546300799000:6732db4d32c6af409458ec618631c6ed&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/FEUrea.v1.dsv?token=4645557265612e7631:1546300799000:6732db4d32c6af409458ec618631c6ed&language=sv))
 ----------
@@ -700,8 +698,8 @@ _Select a medical specialty below to view the available apps._
 - The Kocher Criteria is a guideline used to differentiate septic arthritis from transient synovitis in children with an acutely irritable hip.
 
 #### Archetype dependencies
-- openEHR-EHR-OBSERVATION.body_temperature.v1
-- openEHR-EHR-OBSERVATION.lab_test-full_blood_count.v1
+- openEHR-EHR-OBSERVATION.body_temperature.v1 (openEHR CKM)
+- openEHR-EHR-OBSERVATION.lab_test-full_blood_count.v1 (openEHR CKM)
 - openEHR-EHR-OBSERVATION.kocher_criteria.v1 (NEW)
 - openEHR-EHR-EVALUATION.kocher_criteria_assessment.v1 (NEW)
 
@@ -780,10 +778,10 @@ _Select a medical specialty below to view the available apps._
 - The Dutch Lipid Clinic Network (DLCN) criteria are a set of 10 questions recommended by the European Atherosclerosis Society (EAS) for aiding the diagnosis of heterozygous Familial Hypercholesterolaemia (FH) in adults. The questions fall into 5 groups: family history (first degree relative with premature coronary heart disease, tendon xanthoma, corneal arcus, or LDL cholesterol >95th percentile); clinical history (premature coronary heart disease, or premature cerebral or peripheral vascular disease); physical examination (tendon xanthoma, or corneal arcus); biochemical results (LDL cholesterol); and molecular genetic testing (DNA analysis). Presence of each criterion carries a specific number of points, but only the highest scoring criterion present is selected from each group to contribute to the final DLCN score; minimum score = 0 and maximum score = 26. DLCN score >8 is ‘definite FH’, score 6 - 8 is ‘probable FH', score 3 - 5 is ‘possible FH’ and score 0 - 2 is ‘unlikely FH’.
 
 #### Archetype dependencies
-- openEHR-EHR-OBSERVATION.basic_demographic.v1
+- openEHR-EHR-OBSERVATION.basic_demographic.v1 (NEW)
 - openEHR-EHR-OBSERVATION.dutch_lipid_clinic_network_score.v1 (NEW)
-- openEHR-EHR-OBSERVATION.lab_test-lipids.v1
-- openEHR-EHR-OBSERVATION.history_prior_medical_diagnosis.v1
+- openEHR-EHR-OBSERVATION.lab_test-lipids.v1 (openEHR CKM)
+- openEHR-EHR-OBSERVATION.history_prior_medical_diagnosis.v1 (NEW)
 - openEHR-EHR-EVALUATION.dutch_lipid_clinic_network_score.v1 (NEW)
 
 
@@ -805,8 +803,8 @@ _Select a medical specialty below to view the available apps._
 
 #### Archetype dependency
 - openEHR-EHR-OBSERVATION.basic_demographic.v1 (NEW)
-- openEHR-EHR-OBSERVATION.height.v1
-- openEHR-EHR-OBSERVATION.peak_expiratory_flow_estimated.v1
+- openEHR-EHR-OBSERVATION.height.v1 (openEHR CKM)
+- openEHR-EHR-OBSERVATION.peak_expiratory_flow_estimated.v1 (NEW)
 
 #### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/PEFR_estimated.v1.dsv?token=504546525f657374696d617465642e7631:1492387200000:1ee0ea236cad43860572b0755205bc25&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/PEFR_estimated.v1.dsv?token=504546525f657374696d617465642e7631:1492387200000:1ee0ea236cad43860572b0755205bc25&language=sv))
 ----------
@@ -845,8 +843,8 @@ _Select a medical specialty below to view the available apps._
 - The Opioid Risk Tool (ORT) helps to ascertain the risk of aberrant behaviour of patients who have issues of opioid use or misuse.
 
 #### Archetype dependencies
-- openEHR-EHR-OBSERVATION.basic_demographic.v1
-- openEHR-EHR-OBSERVATION.opioid_risk_tool.v1
+- openEHR-EHR-OBSERVATION.basic_demographic.v1 (NEW)
+- openEHR-EHR-OBSERVATION.opioid_risk_tool.v1 (NEW)
 
 #### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/ORT.v1.dsv?token=4f52542e7631:1546300799000:b6df2f8497823c7f0f3e658fbe736646&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/ORT.v1.dsv?token=4f52542e7631:1546300799000:b6df2f8497823c7f0f3e658fbe736646&language=sv))
 ----------
@@ -919,7 +917,7 @@ _Select a medical specialty below to view the available apps._
 - Scale used to assess severity of alcohol withdrawal. The revised Clinical Institute Withdrawal Assessment for alcohol scale (CIWA-Ar) is a 10-item scale based on the following parameters: 	Use to assess severity of alcohol withdrawal. The revised Clinical Institute Withdrawal Assessment for alcohol scale (CIWA-Ar) is a 10-item scale based on the following parameters:Nausea and vomiting (0-7p, Tremor (0-7p), Paroxysmal sweats (0-7p), Anxiety (0-7p), Agitation (0-7p), Tactile disturbances (0-7p), Auditory disturbances (0-7p), Visual disturbances (0-7p), Headache, fullness in head (0-7p), and Orientation and clouding of sensorium (0-4p).
 
 #### Archetype dependencies
-- openEHR-EHR-OBSERVATION.ciwa_ar_questionnaire.v1
+- openEHR-EHR-OBSERVATION.ciwa_ar_questionnaire.v1 (NEW)
 
 #### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/CIWA-Ar.v1.dsv?token=434957412d41722e7631:1546300799000:d25e67d64339165612363b6a61559b91&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/CIWA-Ar.v1.dsv?token=434957412d41722e7631:1546300799000:d25e67d64339165612363b6a61559b91&language=sv))
 ----------
@@ -1145,11 +1143,11 @@ ABC score was the simplest and the quickest, but least accurate (13.1%), in an e
 - Revised Trauma Score (RTS) is a physiologic score of injury severity performed at first patient contact following trauma, and it numerically summarizes assessments of circulatory (Systolic Blood Pressure), respiratory (Respiratory Rate) and central nervous system (Glasgow Coma Scale score) function, using coded and weighted forms of the three physiologic variables. It has high inter-rater ability and is used to quantify the severity of injury, to predict survival/death outcome and (with unweighted forms of the variables) as a triage tool in the pre-hospital setting (Triage-RTS). RTS is scored from 0 - 7.8408 (includes non-integer values), and higher RTS scores are associated with greater probability of survival. T-RTS is scored from 0 - 12 (only integer values), and patients with T-RTS = 1 - 10 (T1) require immediate life-saving intervention; T-RTS = 11 (T2) require urgent intervention within two to four hours, T-RTS = 12 (T3) can have delayed care, while T-RTS = 0 implies a dead patient.
 
 #### Archetype dependencies
-- openEHR-EHR-OBSERVATION.blood_pressure.v1
-- openEHR-EHR-OBSERVATION.glasgow_coma_scale.v1
-- openEHR-EHR-OBSERVATION.respiration.v1
-- openEHR-EHR-OBSERVATION.revised_trauma_score.v1
-- openEHR-EHR-EVALUATION.revised_trauma_score.v1
+- openEHR-EHR-OBSERVATION.blood_pressure.v1 (openEHR CKM)
+- openEHR-EHR-OBSERVATION.glasgow_coma_scale.v1 (openEHR CKM)
+- openEHR-EHR-OBSERVATION.respiration.v1 (openEHR CKM)
+- openEHR-EHR-OBSERVATION.revised_trauma_score.v1 (NEW)
+- openEHR-EHR-EVALUATION.revised_trauma_score.v1 (NEW)
 
 #### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/RTS.v1.dsv?token=5254532e7631:1492646400000:29815b00247561508c1c22172cf332eb&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/RTS.v1.dsv?token=5254532e7631:1492646400000:29815b00247561508c1c22172cf332eb&language=sv))
 ----------
@@ -1158,13 +1156,13 @@ ABC score was the simplest and the quickest, but least accurate (13.1%), in an e
 - Trauma Associated Severe Hemorrhage (TASH) score is used in the management of severe haemorrhage and to predict the risk of needing to provide a massive transfusion for a trauma patient.
 
 #### Archetype dependencies
-- openEHR-EHR-OBSERVATION.basic_demographic.v1
-- openEHR-EHR-OBSERVATION.blood_pressure.v1
-- openEHR-EHR-OBSERVATION.lab_test-blood_gases.v1
-- openEHR-EHR-OBSERVATION.lab_test-full_blood_count.v1
-- openEHR-EHR-OBSERVATION.pulse.v1
-- openEHR-EHR-OBSERVATION.tash.v1
-- openEHR-EHR-EVALUATION.trauma_associated_severe_hemorrhage_assessment.v1
+- openEHR-EHR-OBSERVATION.basic_demographic.v1 (NEW)
+- openEHR-EHR-OBSERVATION.blood_pressure.v1 (openEHR CKM)
+- openEHR-EHR-OBSERVATION.lab_test-blood_gases.v1 (openEHR CKM)
+- openEHR-EHR-OBSERVATION.lab_test-full_blood_count.v1 (openEHR CKM)
+- openEHR-EHR-OBSERVATION.pulse.v1 (openEHR CKM)
+- openEHR-EHR-OBSERVATION.tash.v1 (NEW)
+- openEHR-EHR-EVALUATION.trauma_associated_severe_hemorrhage_assessment.v1 (NEW)
 
 #### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/TASH.v1.dsv?token=544153482e7631:1546300799000:562a198b04b4d001211cf50c145b2fe3&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/TASH.v1.dsv?token=544153482e7631:1546300799000:562a198b04b4d001211cf50c145b2fe3&language=sv))
 ----------
