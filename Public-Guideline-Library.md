@@ -115,6 +115,19 @@ _Select a medical specialty below to view the available apps._
 
 #### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/EHMRG.v1.dsv?token=45484d52472e7631:1546300799000:65f74b004f33f0dab7df793de414ac1f&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/EHMRG.v1.dsv?token=45484d52472e7631:1546300799000:65f74b004f33f0dab7df793de414ac1f&language=sv))
 ----------
+### <b>Framingham CHD Risk Score</b>
+#### Description
+- The Framingham CHD (Coronary Artery Disease)  Risk Score estimates the risk of heart attack in 10 years.
+
+#### Archetype dependencies
+- openEHR-EHR-OBSERVATION.basic_demographic.v1 (NEW)
+- openEHR-EHR-OBSERVATION.blood_pressure.v1
+- openEHR-EHR-OBSERVATION.framingham_chd_risk_score.v1 (NEW)
+- openEHR-EHR-OBSERVATION.lab_test-lipids.v1
+- openEHR-EHR-EVALUATION.framingham_chd_risk_score_assessment.v1 (NEW)
+
+#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/Framingham_CHD.v1.dsv?token=4672616d696e6768616d5f4348442e7631:1492646400000:6e401e5b5bca601825c8e026947ffa97&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/Framingham_CHD.v1.dsv?token=4672616d696e6768616d5f4348442e7631:1492646400000:6e401e5b5bca601825c8e026947ffa97&language=sv))
+----------
 ### <b>Global Registry of Acute Coronary Events</b> (GRACE)
 #### Description
 - GRACE [Global Registry of Acute Coronary Events] acute coronary syndrome (ACS) risk estimates admission-6-month mortality for patients with ACS.
@@ -463,6 +476,19 @@ _Select a medical specialty below to view the available apps._
 #### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/MELD.v1.dsv?token=4d454c442e7631:1546300799000:fe4879610a670690b829250a44e41cfc&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/MELD.v1.dsv?token=4d454c442e7631:1546300799000:fe4879610a670690b829250a44e41cfc&language=sv))
 ----------
 # Intensive Care
+### <b>Basal Metabolic Rate Calculator</b> (BMR)
+#### Description
+- Basal metabolic rate (BMR) is the amount of energy (kcal/day) that a person needs to keep the body functioning at rest. It is estimated from different equations using weight (kg), height (cm), age (years) and gender (male vs female). The Harris–Benedict, revised Harris–Benedict, and Mifflin St Jeor equations use weight, height, age and gender; the Schofield equations use weight, age and gender; while the Katch-McArdle/Cunningham equation uses lean body mass (LBM) only.
+
+#### Archetype dependencies
+- openEHR-EHR-OBSERVATION.basal_metabolic_rate.v1
+- openEHR-EHR-OBSERVATION.basic_demographic.v1
+- openEHR-EHR-OBSERVATION.body_weight.v1
+- openEHR-EHR-OBSERVATION.height.v1
+- openEHR-EHR-OBSERVATION.lean_body_mass.v1
+
+#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/BMR_Calculation.v1.dsv?token=424d525f43616c63756c6174696f6e2e7631:1492646400000:827540a027647e2b0c2bebf739ed8150&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/BMR_Calculation.v1.dsv?token=424d525f43616c63756c6174696f6e2e7631:1492646400000:827540a027647e2b0c2bebf739ed8150&language=sv))
+----------
 ### <b>Modified Early Warning Score</b> (MEWS)
 #### Description
 - MEWS acts as a 'track and trigger' system (reaction system) that is used to provide an objective indication of the degree of disease in a patient, so that actions can be put in at the right time.
@@ -748,6 +774,20 @@ _Select a medical specialty below to view the available apps._
 - openEHR-EHR-EVALUATION.centor_criteria.v1 (NEW)
 
 #### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/Centor_Criteria.v1.dsv?token=43656e746f725f43726974657269612e7631:1546300799000:baa66cca54e17cd1141ddc9eeb727ab9&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/Centor_Criteria.v1.dsv?token=43656e746f725f43726974657269612e7631:1546300799000:baa66cca54e17cd1141ddc9eeb727ab9&language=sv))
+----------
+### <b>Dutch Lipid Clinic Network Criteria</b> (DLCN)
+#### Description
+- The Dutch Lipid Clinic Network (DLCN) criteria are a set of 10 questions recommended by the European Atherosclerosis Society (EAS) for aiding the diagnosis of heterozygous Familial Hypercholesterolaemia (FH) in adults. The questions fall into 5 groups: family history (first degree relative with premature coronary heart disease, tendon xanthoma, corneal arcus, or LDL cholesterol >95th percentile); clinical history (premature coronary heart disease, or premature cerebral or peripheral vascular disease); physical examination (tendon xanthoma, or corneal arcus); biochemical results (LDL cholesterol); and molecular genetic testing (DNA analysis). Presence of each criterion carries a specific number of points, but only the highest scoring criterion present is selected from each group to contribute to the final DLCN score; minimum score = 0 and maximum score = 26. DLCN score >8 is ‘definite FH’, score 6 - 8 is ‘probable FH', score 3 - 5 is ‘possible FH’ and score 0 - 2 is ‘unlikely FH’.
+
+#### Archetype dependencies
+- openEHR-EHR-OBSERVATION.basic_demographic.v1
+- openEHR-EHR-OBSERVATION.dutch_lipid_clinic_network_score.v1 (NEW)
+- openEHR-EHR-OBSERVATION.lab_test-lipids.v1
+- openEHR-EHR-OBSERVATION.history_prior_medical_diagnosis.v1
+- openEHR-EHR-EVALUATION.dutch_lipid_clinic_network_score.v1 (NEW)
+
+
+#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/DLCN.v1.dsv?token=444c434e2e7631:1492646400000:4a12ddaade39ee0bd1e0d3b05143bbb2&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/DLCN.v1.dsv?token=444c434e2e7631:1492646400000:4a12ddaade39ee0bd1e0d3b05143bbb2&language=sv))
 ----------
 ### <b>Epworth Sleepiness Scale</b>
 #### Description
@@ -1099,6 +1139,19 @@ ABC score was the simplest and the quickest, but least accurate (13.1%), in an e
 - openEHR-EHR-OBSERVATION.injury_severity_score.v1 (NEW)
 
 #### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/ISS.v1.dsv?token=4953532e7631:1546300799000:2c055844543615831795d634d86099ed&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/ISS.v1.dsv?token=4953532e7631:1546300799000:2c055844543615831795d634d86099ed&language=sv))
+----------
+### <b>Revised Trauma Score</b> (RTS)
+#### Description
+- Revised Trauma Score (RTS) is a physiologic score of injury severity performed at first patient contact following trauma, and it numerically summarizes assessments of circulatory (Systolic Blood Pressure), respiratory (Respiratory Rate) and central nervous system (Glasgow Coma Scale score) function, using coded and weighted forms of the three physiologic variables. It has high inter-rater ability and is used to quantify the severity of injury, to predict survival/death outcome and (with unweighted forms of the variables) as a triage tool in the pre-hospital setting (Triage-RTS). RTS is scored from 0 - 7.8408 (includes non-integer values), and higher RTS scores are associated with greater probability of survival. T-RTS is scored from 0 - 12 (only integer values), and patients with T-RTS = 1 - 10 (T1) require immediate life-saving intervention; T-RTS = 11 (T2) require urgent intervention within two to four hours, T-RTS = 12 (T3) can have delayed care, while T-RTS = 0 implies a dead patient.
+
+#### Archetype dependencies
+- openEHR-EHR-OBSERVATION.blood_pressure.v1
+- openEHR-EHR-OBSERVATION.glasgow_coma_scale.v1
+- openEHR-EHR-OBSERVATION.respiration.v1
+- openEHR-EHR-OBSERVATION.revised_trauma_score.v1
+- openEHR-EHR-EVALUATION.revised_trauma_score.v1
+
+#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/RTS.v1.dsv?token=5254532e7631:1492646400000:29815b00247561508c1c22172cf332eb&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/RTS.v1.dsv?token=5254532e7631:1492646400000:29815b00247561508c1c22172cf332eb&language=sv))
 ----------
 ### <b>Trauma Associated Severe Hemorrhage</b> (TASH)
 #### Description
