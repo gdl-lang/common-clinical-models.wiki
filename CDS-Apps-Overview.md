@@ -150,7 +150,7 @@ _Select a medical specialty below to view the available apps._
 
 ----------
 
-[Basal Metabolic Rate (BMR)](https://github.com/gdl-lang/common-clinical-models/wiki/Public-Guideline-Library#basal-metabolic-rate-calculator-bmr) - ([_ENG_](https://common-clinical models.cambiocds.com/km/views/execution/BMR_Calculation.v1.dsv?token=424d525f43616c63756c6174696f6e2e7631:1492646400000:827540a027647e2b0c2bebf739ed8150&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/BMR_Calculation.v1.dsv?token=424d525f43616c63756c6174696f6e2e7631:1492646400000:827540a027647e2b0c2bebf739ed8150&language=sv))
+[Basal Metabolic Rate (BMR)] (https://github.com/gdl-lang/common-clinical-models/wiki/Public-Guideline-Library#basal-metabolic-rate-calculator-bmr) - ([_ENG_](https://common-clinical models.cambiocds.com/km/views/execution/BMR_Calculation.v1.dsv?token=424d525f43616c63756c6174696f6e2e7631:1492646400000:827540a027647e2b0c2bebf739ed8150&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/BMR_Calculation.v1.dsv?token=424d525f43616c63756c6174696f6e2e7631:1492646400000:827540a027647e2b0c2bebf739ed8150&language=sv))
 
 [Modified Early Warning Score (MEWS)](https://github.com/gdl-lang/common-clinical-models/wiki/Public-guideline-library#modified-early-warning-score-mews) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/MEWS.v1.dsv?token=4d4557532e7631:1546300799000:95f3a5d781a0b2423b8a64558678ea17&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/MEWS.v1.dsv?token=4d4557532e7631:1546300799000:95f3a5d781a0b2423b8a64558678ea17&language=sv))
 
