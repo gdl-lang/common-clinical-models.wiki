@@ -205,6 +205,16 @@ _Select a medical specialty below to view the available apps._
 
 #### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/Padua.v1.dsv?token=50616475612e7631:1546300799000:73fa8e5049530503432d7635ccbecafa&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/Padua.v1.dsv?token=50616475612e7631:1546300799000:73fa8e5049530503432d7635ccbecafa&language=sv))
 ----------
+### <b>Corrected QT Interval (QTc) Calculator</b>
+#### Description
+- Calculates the corrected QT interval (QTc), which is an estimate of the QT interval at a heart rate of 60 beats per minute (bpm). QTc allows comparison of QT values over time at different heart rates and improves detection of patients at increased risk of arrhythmias. QTc is expressed in milliseconds and is estimated using the heart rate (bpm) and QT interval (milliseconds) as variously expressed by the Bazett, Fredericia, Framingham and Hodges formulae. QTc is prolonged if > 440ms in men or > 460ms in women, and associated with increased risk of torsades de pointes if > 500ms in any sex. QTc is abnormally short if < 350ms.
+
+#### Archetype dependencies
+- openEHR-EHR-OBSERVATION.pulse.v1 (openEHR CKM)
+- openEHR-EHR-OBSERVATION.ecg.v1 (openEHR CKM)
+
+#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/QTc_calculation.v1.dsv?token=5154635f63616c63756c6174696f6e2e7631:1492905600000:ec9d912f88f8bac3c96473de1b469704&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/QTc_calculation.v1.dsv?token=5154635f63616c63756c6174696f6e2e7631:1492905600000:ec9d912f88f8bac3c96473de1b469704&language=sv))
+----------
 ### <b>TIMI Risk Index (TRI)</b>
 #### Description
 - The thrombolysis in myocardial infarction risk index: TIMI Risk Index (TRI) is a simple bedside score that predicts 30-day mortality in ST-elevation myocardial infarction (STEMI) patients. The index provides a mortality estimate in patients with ACS (Acute Coronary Syndrome) using only blood pressure, heart rate, and age. For specific risk rates, please see the detailed description.
@@ -218,6 +228,17 @@ _Select a medical specialty below to view the available apps._
 
 
 #### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/TRI.v1.dsv?token=5452492e7631:1546300799000:80214541910854b64cabcd81cf3f197b&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/TRI.v1.dsv?token=5452492e7631:1546300799000:80214541910854b64cabcd81cf3f197b&language=sv))
+----------
+### <b>TIMI Risk Score for Unstable Angina and NSTEMI</b>
+#### Description
+- The TIMI Risk Score for Unstable Angina/NSTEMI is the best known chest pain risk score tool, and is used to grade patients with anginal symptoms.
+
+#### Archetype dependencies
+- openEHR-EHR-OBSERVATION.basic_demographic.v1 (NEW)
+- openEHR-EHR-OBSERVATION.timi_risk_ua_nstemi.v1 (NEW)
+- openEHR-EHR-EVALUATION.timi_risk_ua_nstemi_assessment.v1 (NEW)
+
+#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/TIMI_UA_NSTEMI.v1.dsv?token=54494d495f55415f4e5354454d492e7631:1492905600000:85baf60da435989673dc6a84a9c36aa9&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/TIMI_UA_NSTEMI.v1.dsv?token=54494d495f55415f4e5354454d492e7631:1492905600000:85baf60da435989673dc6a84a9c36aa9&language=sv))
 ----------
 ### <b>TIMI Score for STEMI</b>
 #### Description
