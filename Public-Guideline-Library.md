@@ -4,7 +4,7 @@ This page contains detailed information about the clinical decision support (CDS
 
 Please note that the apps have been published for **demonstration purposes** only and should **NOT** be used to make medical decisions in their current state. 
 
-### *Published Apps: 103*
+### *Published Apps: 102*
 
 ### <b>Categories by specialty</b>
 _Select a medical specialty below to view the available apps._
@@ -305,18 +305,6 @@ _Select a medical specialty below to view the available apps._
 - openEHR-EHR-OBSERVATION.downton_fall_risk_index.v1 (NEW)
 
 #### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/DFRI.v1.dsv?token=444652492e7631:1546300799000:1d7108e5135325ae75ac78a658210499&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/DFRI.v1.dsv?token=444652492e7631:1546300799000:1d7108e5135325ae75ac78a658210499&language=sv))
-----------
-### <b>Mini Nutritional Assessment</b> (MNA) 
-#### Description
-- The Mini Nutritional Assessment (MNA) is a risk assessment tool for malnutrition. The tool is validated to help detect geriatric patients age 65 and above who are malnourished or at risk of developing malnutrition.
-
-#### Archetype dependencies
-- openEHR-EHR-OBSERVATION.body_mass_index.v1 (OpenEHR CKM)
-- openEHR-EHR-OBSERVATION.body_weight.v1 (OpenEHR CKM)
-- openEHR-EHR-OBSERVATION.height.v1 (OpenEHR CKM)
-- openEHR-EHR-OBSERVATION.mini_nutritional_assessment.v1 (NEW)
-
-#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/MNA.v1.dsv?token=4d4e412e7631:1546300799000:282684a5ba5df3f862bf759b18858364&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/MNA.v1.dsv?token=4d4e412e7631:1546300799000:282684a5ba5df3f862bf759b18858364&language=sv))
 ----------
 ### <b>Modified Norton Scale</b> (MNS)
 #### Description
