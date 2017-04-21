@@ -4,7 +4,7 @@ This page contains detailed information about the clinical decision support (CDS
 
 Please note that the apps have been published for **demonstration purposes** only and should **NOT** be used to make medical decisions in their current state. 
 
-### *Published Apps: 102*
+### *Published Apps: 103*
 
 ### <b>Categories by specialty</b>
 _Select a medical specialty below to view the available apps._
@@ -314,6 +314,18 @@ _Select a medical specialty below to view the available apps._
 - openEHR-EHR-OBSERVATION.modified_norton_scale.v1 (NEW)
 
 #### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/MNS.v1.dsv?token=4d4e532e7631:1546300799000:80fbe9d0f75e231e8f6c99f59a752879&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/MNS.v1.dsv?token=4d4e532e7631:1546300799000:80fbe9d0f75e231e8f6c99f59a752879&language=sv))
+----------
+### <b>Mini Nutritional Assessment</b> (MNA) 
+#### Description
+- The Mini Nutritional Assessment (MNA) is a risk assessment tool for malnutrition. The tool is validated to help detect geriatric patients age 65 and above who are malnourished or at risk of developing malnutrition.
+
+#### Archetype dependencies
+- openEHR-EHR-OBSERVATION.body_mass_index.v1 (OpenEHR CKM)
+- openEHR-EHR-OBSERVATION.body_weight.v1 (OpenEHR CKM)
+- openEHR-EHR-OBSERVATION.height.v1 (OpenEHR CKM)
+- openEHR-EHR-OBSERVATION.mini_nutritional_assessment.v1 (NEW)
+
+#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/MNA.v1.dsv?token=4d4e412e7631:1546300799000:282684a5ba5df3f862bf759b18858364&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/MNA.v1.dsv?token=4d4e412e7631:1546300799000:282684a5ba5df3f862bf759b18858364&language=sv))
 ----------
 ### <b>Risk Assessment Pressure Sore</b> (RAPS)
 #### Description
