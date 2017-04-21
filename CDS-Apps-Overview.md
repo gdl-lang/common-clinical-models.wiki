@@ -142,7 +142,7 @@ _Select a medical specialty below to view the available apps._
 
 [Wells Criteria for deep vein thrombosis (DVT)](https://github.com/gdl-lang/common-clinical-models/wiki/Public-guideline-library#wells-criteria-for-dvt) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/Wells_DVT.v1.dsv?token=57656c6c735f4456542e7631:1546300799000:52c403343e4dfdd2502b7106b4976dbd&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/Wells_DVT.v1.dsv?token=57656c6c735f4456542e7631:1546300799000:52c403343e4dfdd2502b7106b4976dbd&language=sv))
 
-[Wells Criteria for pulmonary embolism](https://github.com/gdl-lang/common-clinical-models/wiki/Public-Guideline-Library#wells-criteria-for-pulmonary-embolism) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/Wells_Criteria_PE.v1.dsv?token=57656c6c735f43726974657269615f50452e7631:1492387200000:71d3a4d23c36f8fd43b10fb900a03e56&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/Wells_Criteria_PE.v1.dsv?token=57656c6c735f43726974657269615f50452e7631:1492387200000:71d3a4d23c36f8fd43b10fb900a03e56&language=sv))
+[Wells Criteria for pulmonary embolism](https://github.com/gdl-lang/common-clinical-models/wiki/Public-Guideline-Library#wells-criteria-for-pulmonary-embolism) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/Wells_Criteria_PE.v1.dsv?token=57656c6c735f43726974657269615f50452e7631:1493337600000:338dba4bd9821cec2d9902fbf7d9ff4c&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/Wells_Criteria_PE.v1.dsv?token=57656c6c735f43726974657269615f50452e7631:1493337600000:338dba4bd9821cec2d9902fbf7d9ff4c&language=sv))
 
 ----------
 
