@@ -727,6 +727,18 @@ _Select a medical specialty below to view the available apps._
 #### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/Kocher_Criteria.v1.dsv?token=4b6f636865725f43726974657269612e7631:1492387200000:7bfcc85aeebf1bb7620c5ca773ed888c&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/Kocher_Criteria.v1.dsv?token=4b6f636865725f43726974657269612e7631:1492387200000:7bfcc85aeebf1bb7620c5ca773ed888c&language=sv))
 ----------
 # Pediatrics
+### <b>Asthma Predictive Index</b> (API)
+#### Description
+- Asthma predictive index (API) applies to children/infants ≤3 years old and is a method for predicting likelihood of a later diagnosis of childhood asthma. It is based on the presence of at least one of 2 major criteria and at least two of 3 minor criteria, plus the number of wheezing episodes per year. Major criteria are: parent with asthma/patient with eczema; minor criteria are: patient with allergic rhinitis/wheezing apart from colds/eosinophilia (≥ 4% on FBC). A positive API is fulfilled by either 'strict index' (≥3 episodes of wheezing per year, AND ≥1 major criteria OR ≥2 minor criteria) or 'loose index' (<3 episodes of wheezing per year, AND ≥1 major criteria OR ≥2 minor criteria), and they each provide >95% specificity, and 80% specificity respectively. It has good specificity but is not a good screening tool and does not detect many patients who will later be diagnosed with asthma. It allows for more aggressive trials of asthma medications in patients who are likely to be diagnosed with asthma later in life.
+
+#### Archetype dependencies
+- openEHR-EHR-OBSERVATION.asthma_predictive_index.v1 (NEW)
+- openEHR-EHR-OBSERVATION.history_prior_medical_diagnosis.v1 (NEW)
+- openEHR-EHR-OBSERVATION.lab_test-full_blood_count.v1 (openEHR CKM)
+- openEHR-EHR-EVALUATION.asthma_predictive_index.v1 (NEW)
+
+#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/API.v1.dsv?token=4150492e7631:1493337600000:8470e49f1bebe6d8e59d5dde4bb94549&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/API.v1.dsv?token=4150492e7631:1493337600000:8470e49f1bebe6d8e59d5dde4bb94549&language=sv))
+----------
 ### <b>Behavioral Observational Pain Scale</b> (BOPS)
 #### Description
 - Behavioral Observational Pain Scale (BOPS) for Post-Op Pediatric Pain. Quantifies post-operative pain for children aged 1-7 years.
