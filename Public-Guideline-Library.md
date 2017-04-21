@@ -970,6 +970,16 @@ _Select a medical specialty below to view the available apps._
 
 #### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/CIWA-Ar.v1.dsv?token=434957412d41722e7631:1546300799000:d25e67d64339165612363b6a61559b91&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/CIWA-Ar.v1.dsv?token=434957412d41722e7631:1546300799000:d25e67d64339165612363b6a61559b91&language=sv))
 ----------
+### <b>Clinical Opiate Withdrawal Score</b> (COWS)
+#### Description
+- The Clinical Opiate Withdrawal Score (COWS) is used to measure the severity of opiate withdrawal.
+
+#### Archetype dependencies
+- openEHR-EHR-OBSERVATION.cows_score_for_opiate_withdrawal.v1 (NEW)
+- openEHR-EHR-OBSERVATION.pulse (openEHR CKM)
+
+#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/COWS.v1.dsv?token=434f57532e7631:1493337600000:fdafdc3c390ec2b26a1d29e826c9faf6&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/COWS.v1.dsv?token=434f57532e7631:1493337600000:fdafdc3c390ec2b26a1d29e826c9faf6&language=sv))
+----------
 ### <b>Drug Use Disorders Identification Test</b> (DUDIT)
 #### Description
 - Drug use disorders identification test (DUDIT) is a screening test for identifying individuals with drug-related problems, those in the risk zone, and those who clearly do not have drug-related problems. The test consists of 11 items or psychometric indicators which help assess drug-use patterns and various drug-related problems. The first 9 items are scored 0, 1, 2, 3 or 4, while the 10th and 11th items (assessing "harmful use" and "concern from others" respectively) are scored 0, 2 or 4. Minimum total score = 0 (no drug-related problems) and maximum score = 44 (extremely dependent on multiple drugs).
