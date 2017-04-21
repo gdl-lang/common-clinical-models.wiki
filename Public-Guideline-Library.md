@@ -834,7 +834,7 @@ _Select a medical specialty below to view the available apps._
 - openEHR-EHR-EVALUATION.dutch_lipid_clinic_network_score.v1 (NEW)
 
 
-#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/DLCN.v1.dsv?token=444c434e2e7631:1492646400000:4a12ddaade39ee0bd1e0d3b05143bbb2&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/DLCN.v1.dsv?token=444c434e2e7631:1492646400000:4a12ddaade39ee0bd1e0d3b05143bbb2&language=sv))
+#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/DLCN.v1.dsv?token=444c434e2e7631:1493337600000:45009b11c092f535303cd47651f01f5e&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/DLCN.v1.dsv?token=444c434e2e7631:1493337600000:45009b11c092f535303cd47651f01f5e&language=sv))
 ----------
 ### <b>Epworth Sleepiness Scale</b>
 #### Description
