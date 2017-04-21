@@ -740,7 +740,7 @@ _Select a medical specialty below to view the available apps._
 - openEHR-EHR-OBSERVATION.kocher_criteria.v1 (NEW)
 - openEHR-EHR-EVALUATION.kocher_criteria_assessment.v1 (NEW)
 
-#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/Kocher_Criteria.v1.dsv?token=4b6f636865725f43726974657269612e7631:1492387200000:7bfcc85aeebf1bb7620c5ca773ed888c&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/Kocher_Criteria.v1.dsv?token=4b6f636865725f43726974657269612e7631:1492387200000:7bfcc85aeebf1bb7620c5ca773ed888c&language=sv))
+#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/Kocher_Criteria.v1.dsv?token=4b6f636865725f43726974657269612e7631:1493337600000:2d53d4340ecbda97bca54a00fc95870e&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/Kocher_Criteria.v1.dsv?token=4b6f636865725f43726974657269612e7631:1493337600000:2d53d4340ecbda97bca54a00fc95870e&language=sv))
 ----------
 # Pediatrics
 ### <b>Asthma Predictive Index</b> (API)
