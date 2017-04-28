@@ -1084,6 +1084,16 @@ _Select a medical specialty below to view the available apps._
 
 #### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/QIDS.v1.dsv?token=514944532e7631:1546300799000:bbe5f3e6ff0f704bb8e4bdae10732289&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/QIDS.v1.dsv?token=514944532e7631:1546300799000:bbe5f3e6ff0f704bb8e4bdae10732289&language=sv))
 ----------
+### <b>Ritvo Autism and Asperger Diagnostic Scale 14</b> (RAADS-14)
+#### Description
+- This is the shortened version of the 80 item Ritvo Autism and Asperger Diagnostic Scale-Revised (RAADS-R). The score range from a minimum of 0 to a maximum of 42. Three main subdomains are included: Mentalizing deficits, Social anxiety and Sensory reactivity. Three scoring categories are possible: 31 & up - Autism found; 14 – 30 Autism likely; 0 – 13 No autism symptoms.
+
+#### Archetype dependencies
+- openEHR-EHR-OBSERVATION.raads_14_questionnaire.v1 (NEW)
+- openEHR-EHR-OBSERVATION.raads_14_assessment.v1 (NEW)
+
+#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/RAADS-14.v1.dsv?token=52414144532d31342e7631:1493942400000:65863197f02ab3359955b62da6afd0f7&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/RAADS-14.v1.dsv?token=52414144532d31342e7631:1493942400000:65863197f02ab3359955b62da6afd0f7&language=sv))
+----------
 ### <b>Social Phobia Inventory</b> (SPIN)
 #### Description
 - The Social Phobia Inventory was derived by Duke University's Behavioural Science Department. It is used to measure and screen for the extent of social phobia and anxiety disorder through 17 questions that require self-assessment around the three important aspects of fear, avoidance and psychological discomfort.
