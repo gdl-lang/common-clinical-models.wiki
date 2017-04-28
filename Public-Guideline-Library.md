@@ -82,6 +82,16 @@ _Select a medical specialty below to view the available apps._
 
 #### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/CHA2DS2-VASc.v1.dsv?token=434841324453322d564153632e7631:1546300799000:ae41a8cdd978eae9c92992f0dc10b9ff&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/CHA2DS2-VASc.v1.dsv?token=434841324453322d564153632e7631:1546300799000:ae41a8cdd978eae9c92992f0dc10b9ff&language=sv))
 ----------
+### <b>Corrected QT Interval (QTc) Calculator</b>
+#### Description
+- Calculates the corrected QT interval (QTc), which is an estimate of the QT interval at a heart rate of 60 beats per minute (bpm). QTc allows comparison of QT values over time at different heart rates and improves detection of patients at increased risk of arrhythmias. QTc is expressed in milliseconds and is estimated using the heart rate (bpm) and QT interval (milliseconds) as variously expressed by the Bazett, Fredericia, Framingham and Hodges formulae. QTc is prolonged if > 440ms in men or > 460ms in women, and associated with increased risk of torsades de pointes if > 500ms in any sex. QTc is abnormally short if < 350ms.
+
+#### Archetype dependencies
+- openEHR-EHR-OBSERVATION.pulse.v1 (openEHR CKM)
+- openEHR-EHR-OBSERVATION.ecg.v1 (openEHR CKM)
+
+#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/QTc_calculation.v1.dsv?token=5154635f63616c63756c6174696f6e2e7631:1492905600000:ec9d912f88f8bac3c96473de1b469704&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/QTc_calculation.v1.dsv?token=5154635f63616c63756c6174696f6e2e7631:1492905600000:ec9d912f88f8bac3c96473de1b469704&language=sv))
+----------
 ### <b>DASH Prediction Score for Recurrent VTE</b>
 #### Description
 - The DASH Prediction Score is an instrument for risk assessment of recurring venous thromboembolism (VTE) in patients with first time unprovoked VTE, and thereby aid in evaluating the need for continous anticoagulant therapy. For specific risk rates, please see the detailed model description.
@@ -184,6 +194,15 @@ _Select a medical specialty below to view the available apps._
 
 #### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/Hemorr2hages.v1.dsv?token=48656d6f72723268616765732e7631:1546300799000:61457e91c70746fb46408af84a7125a0&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/Hemorr2hages.v1.dsv?token=48656d6f72723268616765732e7631:1546300799000:61457e91c70746fb46408af84a7125a0&language=sv))
 ----------
+### <b>Mean Arterial Pressure (MAP)</b>
+#### Description
+- For clinical situations that require adjustment based on MAP rather than systolic blood pressure, as well as for patients with acute conditions where there is a concern for appropriate organ perfusion.
+
+#### Archetype dependencies
+- openEHR-EHR-OBSERVATION.blood.pressure.v1 (openEHR CKM)
+
+#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/MAP.v1.dsv?token=4d41502e7631:1493942400000:e2060793ac7deaeecfa0fbae8f51b7ca&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/MAP.v1.dsv?token=4d41502e7631:1493942400000:e2060793ac7deaeecfa0fbae8f51b7ca&language=sv))
+----------
 ### <b>New York Heart Association Functional Classification</b> (NYHA)
 #### Description
 - The NYHA: New York Heart Association Functional Classification allocates patients with heart failure into one of 4 categories across patient symptoms and objective assessment via a questionnaire format related to their limitations, if any, during physical activity.
@@ -204,16 +223,6 @@ _Select a medical specialty below to view the available apps._
 - openEHR-EHR-OBSERVATION.padua_prediction_score.v1 (NEW)
 
 #### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/Padua.v1.dsv?token=50616475612e7631:1546300799000:73fa8e5049530503432d7635ccbecafa&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/Padua.v1.dsv?token=50616475612e7631:1546300799000:73fa8e5049530503432d7635ccbecafa&language=sv))
-----------
-### <b>Corrected QT Interval (QTc) Calculator</b>
-#### Description
-- Calculates the corrected QT interval (QTc), which is an estimate of the QT interval at a heart rate of 60 beats per minute (bpm). QTc allows comparison of QT values over time at different heart rates and improves detection of patients at increased risk of arrhythmias. QTc is expressed in milliseconds and is estimated using the heart rate (bpm) and QT interval (milliseconds) as variously expressed by the Bazett, Fredericia, Framingham and Hodges formulae. QTc is prolonged if > 440ms in men or > 460ms in women, and associated with increased risk of torsades de pointes if > 500ms in any sex. QTc is abnormally short if < 350ms.
-
-#### Archetype dependencies
-- openEHR-EHR-OBSERVATION.pulse.v1 (openEHR CKM)
-- openEHR-EHR-OBSERVATION.ecg.v1 (openEHR CKM)
-
-#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/QTc_calculation.v1.dsv?token=5154635f63616c63756c6174696f6e2e7631:1492905600000:ec9d912f88f8bac3c96473de1b469704&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/QTc_calculation.v1.dsv?token=5154635f63616c63756c6174696f6e2e7631:1492905600000:ec9d912f88f8bac3c96473de1b469704&language=sv))
 ----------
 ### <b>TIMI Risk Index (TRI)</b>
 #### Description
