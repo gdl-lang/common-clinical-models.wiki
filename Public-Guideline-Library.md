@@ -194,7 +194,7 @@ _Select a medical specialty below to view the available apps._
 
 #### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/Hemorr2hages.v1.dsv?token=48656d6f72723268616765732e7631:1546300799000:61457e91c70746fb46408af84a7125a0&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/Hemorr2hages.v1.dsv?token=48656d6f72723268616765732e7631:1546300799000:61457e91c70746fb46408af84a7125a0&language=sv))
 ----------
-### <b>Mean Arterial Pressure (MAP)</b>
+### <b>Mean Arterial Pressure</b> (MAP)
 #### Description
 - For clinical situations that require adjustment based on MAP rather than systolic blood pressure, as well as for patients with acute conditions where there is a concern for appropriate organ perfusion.
 
