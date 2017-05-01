@@ -762,7 +762,7 @@ _Select a medical specialty below to view the available apps._
 - openEHR-EHR-OBSERVATION.lab_test-full_blood_count.v1 (openEHR CKM)
 - openEHR-EHR-EVALUATION.asthma_predictive_index.v1 (NEW)
 
-#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/API.v1.dsv?token=4150492e7631:1493337600000:8470e49f1bebe6d8e59d5dde4bb94549&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/API.v1.dsv?token=4150492e7631:1493337600000:8470e49f1bebe6d8e59d5dde4bb94549&language=sv))
+#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/API.v1.dsv?token=4150492e7631:1546214400000:05e598a789fdbd4c09aabca5389d071e&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/API.v1.dsv?token=4150492e7631:1546214400000:05e598a789fdbd4c09aabca5389d071e&language=sv))
 ----------
 ### <b>Behavioral Observational Pain Scale</b> (BOPS)
 #### Description
