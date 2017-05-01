@@ -90,7 +90,7 @@ _Select a medical specialty below to view the available apps._
 - openEHR-EHR-OBSERVATION.pulse.v1 (openEHR CKM)
 - openEHR-EHR-OBSERVATION.ecg.v1 (openEHR CKM)
 
-#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/QTc_calculation.v1.dsv?token=5154635f63616c63756c6174696f6e2e7631:1492905600000:ec9d912f88f8bac3c96473de1b469704&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/QTc_calculation.v1.dsv?token=5154635f63616c63756c6174696f6e2e7631:1492905600000:ec9d912f88f8bac3c96473de1b469704&language=sv))
+#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/QTc_calculation.v1.dsv?token=5154635f63616c63756c6174696f6e2e7631:1546214400000:2034f3f203aa213613b8080798c19084&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/QTc_calculation.v1.dsv?token=5154635f63616c63756c6174696f6e2e7631:1546214400000:2034f3f203aa213613b8080798c19084&language=sv))
 ----------
 ### <b>DASH Prediction Score for Recurrent VTE</b>
 #### Description
@@ -136,7 +136,7 @@ _Select a medical specialty below to view the available apps._
 - openEHR-EHR-OBSERVATION.lab_test-lipids.v1 (openEHR CKM)
 - openEHR-EHR-EVALUATION.framingham_chd_risk_score_assessment.v1 (NEW)
 
-#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/Framingham_CHD.v1.dsv?token=4672616d696e6768616d5f4348442e7631:1493337600000:cd491a051b4fcbd2a512544a09e71671&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/Framingham_CHD.v1.dsv?token=4672616d696e6768616d5f4348442e7631:1493337600000:cd491a051b4fcbd2a512544a09e71671&language=sv))
+#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/Framingham_CHD.v1.dsv?token=4672616d696e6768616d5f4348442e7631:1546214400000:fb7544bdf96baf219378f3373e769dd7&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/Framingham_CHD.v1.dsv?token=4672616d696e6768616d5f4348442e7631:1546214400000:fb7544bdf96baf219378f3373e769dd7&language=sv))
 ----------
 ### <b>Global Registry of Acute Coronary Events</b> (GRACE)
 #### Description
@@ -247,7 +247,7 @@ _Select a medical specialty below to view the available apps._
 - openEHR-EHR-OBSERVATION.timi_risk_ua_nstemi.v1 (NEW)
 - openEHR-EHR-EVALUATION.timi_risk_ua_nstemi_assessment.v1 (NEW)
 
-#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/TIMI_UA_NSTEMI.v1.dsv?token=54494d495f55415f4e5354454d492e7631:1492905600000:85baf60da435989673dc6a84a9c36aa9&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/TIMI_UA_NSTEMI.v1.dsv?token=54494d495f55415f4e5354454d492e7631:1492905600000:85baf60da435989673dc6a84a9c36aa9&language=sv))
+#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/TIMI_UA_NSTEMI.v1.dsv?token=54494d495f55415f4e5354454d492e7631:1546214400000:142a4ce616c8b67ccce23c5a85d1e56c&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/TIMI_UA_NSTEMI.v1.dsv?token=54494d495f55415f4e5354454d492e7631:1546214400000:142a4ce616c8b67ccce23c5a85d1e56c&language=sv))
 ----------
 ### <b>TIMI Score for STEMI</b>
 #### Description
@@ -304,7 +304,7 @@ _Select a medical specialty below to view the available apps._
 #### Archetype dependencies
 - openEHR-EHR-OBSERVATION.abbey_pain_scale_for_dementia_patients.v1 (NEW)
 
-#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/APS.v1.dsv?token=4150532e7631:1493337600000:50c084d216f8b89fdbe4ed33a8945e88&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/APS.v1.dsv?token=4150532e7631:1493337600000:50c084d216f8b89fdbe4ed33a8945e88&language=sv))
+#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/APS.v1.dsv?token=4150532e7631:1546214400000:6fbae25e6c9c3fd58878a8d6290a8cfa&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/APS.v1.dsv?token=4150532e7631:1546214400000:6fbae25e6c9c3fd58878a8d6290a8cfa&language=sv))
 ----------
 ### <b>Downton Fall Risk Index</b> (DFRI)
 #### Description
@@ -439,7 +439,7 @@ _Select a medical specialty below to view the available apps._
 - openEHR-EHR-OBSERVATION.pulse.v1 (openEHR CKM)
 - openEHR-EHR-OBSERVATION.respiration.v1 (openEHR)
 
-#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/PESI.v1.dsv?token=504553492e7631:1493337600000:c7be2b74a5276049a04620e3faf82732&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/PESI.v1.dsv?token=504553492e7631:1493337600000:c7be2b74a5276049a04620e3faf82732&language=sv))
+#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/PESI.v1.dsv?token=504553492e7631:1546214400000:df1d0b1265968fc16b16afb70e13c881&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/PESI.v1.dsv?token=504553492e7631:1546214400000:df1d0b1265968fc16b16afb70e13c881&language=sv))
 ----------
 ### <b>quick Sepsis Organ Failure Assessment</b> (qSOFA)
 #### Description
@@ -504,7 +504,7 @@ _Select a medical specialty below to view the available apps._
 - openEHR-EHR-OBSERVATION.wells_criteria_for_pulmonary_embolism.v1 (NEW)
 - openEHR-EHR-EVALUATION.wells_criteria_for_pe_assessment.v1 (NEW)
 
-#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/Wells_Criteria_PE.v1.dsv?token=57656c6c735f43726974657269615f50452e7631:1493337600000:338dba4bd9821cec2d9902fbf7d9ff4c&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/Wells_Criteria_PE.v1.dsv?token=57656c6c735f43726974657269615f50452e7631:1493337600000:338dba4bd9821cec2d9902fbf7d9ff4c&language=sv))
+#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/Wells_Criteria_PE.v1.dsv?token=57656c6c735f43726974657269615f50452e7631:1546214400000:f423c4f1e71ea3f8d0217200283ee4d8&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/Wells_Criteria_PE.v1.dsv?token=57656c6c735f43726974657269615f50452e7631:1546214400000:f423c4f1e71ea3f8d0217200283ee4d8&language=sv))
 ----------
 # Gastroenterology
 ### <b>Model For End-Stage Liver Disease Score</b> (MELD)
@@ -531,7 +531,7 @@ _Select a medical specialty below to view the available apps._
 - openEHR-EHR-OBSERVATION.height.v1 (openEHR CKM)
 - openEHR-EHR-OBSERVATION.lean_body_mass.v1 (NEW)
 
-#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/BMR_Calculation.v1.dsv?token=424d525f43616c63756c6174696f6e2e7631:1493337600000:c5ea26268acb7e62893fd34ee7dd2223&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/BMR_Calculation.v1.dsv?token=424d525f43616c63756c6174696f6e2e7631:1493337600000:c5ea26268acb7e62893fd34ee7dd2223&language=sv))
+#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/BMR_Calculation.v1.dsv?token=424d525f43616c63756c6174696f6e2e7631:1546214400000:9720103376327dcc55c118773b3468d0&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/BMR_Calculation.v1.dsv?token=424d525f43616c63756c6174696f6e2e7631:1546214400000:9720103376327dcc55c118773b3468d0&language=sv))
 ----------
 ### <b>Modified Early Warning Score</b> (MEWS)
 #### Description
@@ -749,7 +749,7 @@ _Select a medical specialty below to view the available apps._
 - openEHR-EHR-OBSERVATION.kocher_criteria.v1 (NEW)
 - openEHR-EHR-EVALUATION.kocher_criteria_assessment.v1 (NEW)
 
-#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/Kocher_Criteria.v1.dsv?token=4b6f636865725f43726974657269612e7631:1493337600000:2d53d4340ecbda97bca54a00fc95870e&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/Kocher_Criteria.v1.dsv?token=4b6f636865725f43726974657269612e7631:1493337600000:2d53d4340ecbda97bca54a00fc95870e&language=sv))
+#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/Kocher_Criteria.v1.dsv?token=4b6f636865725f43726974657269612e7631:1546214400000:07cf4356d857fe3efdc021ec3c198b06&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/Kocher_Criteria.v1.dsv?token=4b6f636865725f43726974657269612e7631:1546214400000:07cf4356d857fe3efdc021ec3c198b06&language=sv))
 ----------
 # Pediatrics
 ### <b>Asthma Predictive Index</b> (API)
@@ -772,7 +772,7 @@ _Select a medical specialty below to view the available apps._
 - openEHR-EHR-OBSERVATION.behavioral_observational_pain_scale_pediatric.v1 (NEW)
 - openEHR-EHR-EVALUATION.behavioral_observational_pain_scale_pediatric_assessment.v1 (NEW)
 
-#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/BOPS.v1.dsv?token=424f50532e7631:1493337600000:f28eb249f689e0aea4ede1ee1ec06553&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/BOPS.v1.dsv?token=424f50532e7631:1493337600000:f28eb249f689e0aea4ede1ee1ec06553&language=sv))
+#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/BOPS.v1.dsv?token=424f50532e7631:1546214400000:8539e690c81ab32231425335cd068f4d&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/BOPS.v1.dsv?token=424f50532e7631:1546214400000:8539e690c81ab32231425335cd068f4d&language=sv))
 ----------
 # Primary care
 ### <b>ASSIGN Score</b>
@@ -843,7 +843,7 @@ _Select a medical specialty below to view the available apps._
 - openEHR-EHR-EVALUATION.dutch_lipid_clinic_network_score.v1 (NEW)
 
 
-#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/DLCN.v1.dsv?token=444c434e2e7631:1493337600000:45009b11c092f535303cd47651f01f5e&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/DLCN.v1.dsv?token=444c434e2e7631:1493337600000:45009b11c092f535303cd47651f01f5e&language=sv))
+#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/DLCN.v1.dsv?token=444c434e2e7631:1546214400000:aa6a6de9664be5a3f1251ed978376fe3&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/DLCN.v1.dsv?token=444c434e2e7631:1546214400000:aa6a6de9664be5a3f1251ed978376fe3&language=sv))
 ----------
 ### <b>Epworth Sleepiness Scale</b>
 #### Description
@@ -864,7 +864,7 @@ _Select a medical specialty below to view the available apps._
 - openEHR-EHR-OBSERVATION.height.v1 (openEHR CKM)
 - openEHR-EHR-OBSERVATION.peak_expiratory_flow_estimated.v1 (NEW)
 
-#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/PEFR_estimated.v1.dsv?token=504546525f657374696d617465642e7631:1493337600000:fea1f17822fa48f07575209bd773790e&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/PEFR_estimated.v1.dsv?token=504546525f657374696d617465642e7631:1493337600000:fea1f17822fa48f07575209bd773790e&language=sv))
+#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/PEFR_estimated.v1.dsv?token=504546525f657374696d617465642e7631:1546214400000:9266ba35aa6f47617da242806bee4ca0&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/PEFR_estimated.v1.dsv?token=504546525f657374696d617465642e7631:1546214400000:9266ba35aa6f47617da242806bee4ca0&language=sv))
 ----------
 ### <b>Ideal Body Weight</b> (IBW)
 #### Description
@@ -968,7 +968,7 @@ _Select a medical specialty below to view the available apps._
 #### Archetype dependency
 - openEHR-EHR-OBSERVATION.cage.v1 (NEW)
 
-#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/CAGE.v1.dsv?token=434147452e7631:1493337600000:d524afe4eb26b5a7f0684b336e74fdab&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/CAGE.v1.dsv?token=434147452e7631:1493337600000:d524afe4eb26b5a7f0684b336e74fdab&language=sv))
+#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/CAGE.v1.dsv?token=434147452e7631:1546214400000:c048b1aa3f08cb9d7cfd421b8eeb8783&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/CAGE.v1.dsv?token=434147452e7631:1546214400000:c048b1aa3f08cb9d7cfd421b8eeb8783&language=sv))
 ----------
 ### <b>Clinical Institute Withdrawal Assessment for Alcohol scale - revised</b> (CIWA-Ar)
 #### Description
@@ -987,7 +987,7 @@ _Select a medical specialty below to view the available apps._
 - openEHR-EHR-OBSERVATION.cows_score_for_opiate_withdrawal.v1 (NEW)
 - openEHR-EHR-OBSERVATION.pulse (openEHR CKM)
 
-#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/COWS.v1.dsv?token=434f57532e7631:1493337600000:fdafdc3c390ec2b26a1d29e826c9faf6&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/COWS.v1.dsv?token=434f57532e7631:1493337600000:fdafdc3c390ec2b26a1d29e826c9faf6&language=sv))
+#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/COWS.v1.dsv?token=434f57532e7631:1546214400000:00f74514d96d28551c31602389aeeb24&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/COWS.v1.dsv?token=434f57532e7631:1546214400000:00f74514d96d28551c31602389aeeb24&language=sv))
 ----------
 ### <b>Drug Use Disorders Identification Test</b> (DUDIT)
 #### Description
@@ -1227,7 +1227,7 @@ ABC score was the simplest and the quickest, but least accurate (13.1%), in an e
 - openEHR-EHR-OBSERVATION.revised_trauma_score.v1 (NEW)
 - openEHR-EHR-EVALUATION.revised_trauma_score.v1 (NEW)
 
-#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/RTS.v1.dsv?token=5254532e7631:1493337600000:4c27f9185d851a343c8cb44a27a7fefc&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/RTS.v1.dsv?token=5254532e7631:1493337600000:4c27f9185d851a343c8cb44a27a7fefc&language=sv))
+#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/RTS.v1.dsv?token=5254532e7631:1546214400000:87554b77b06e336d7acc287892affa47&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/RTS.v1.dsv?token=5254532e7631:1546214400000:87554b77b06e336d7acc287892affa47&language=sv))
 ----------
 ### <b>Trauma Associated Severe Hemorrhage</b> (TASH)
 #### Description
