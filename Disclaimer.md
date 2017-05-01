@@ -1,1 +1,3 @@
-All apps have been published for **demonstration purposes** only and should **NOT** be used to make medical decisions in their current state. All information should be validated by the user prior to use, and the applications are not intended to replace clinical judgement. The User assumes sole responsibility for any decisions made or actions taken based on the information provided by the apps. Cambio Healthcare Systems assumes no liability of any kind.
+All apps have been published for **demonstration purposes** only and should **NOT** be used to make medical decisions in their current state. All information should be validated by the user prior to use, and the applications are not intended to replace clinical judgement. The User assumes sole responsibility for any decisions made or actions taken based on the information provided by the apps. 
+
+Cambio Healthcare Systems assumes no liability of any kind.
