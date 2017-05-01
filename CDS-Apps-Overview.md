@@ -225,7 +225,7 @@ _Select a medical specialty below to view the available apps._
 ### Pediatrics
 
 ----------
-[Asthma Predictive Index (API)](https://github.com/gdl-lang/common-clinical-models/wiki/Public-Guideline-Library#asthma-predictive-index-api) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/API.v1.dsv?token=4150492e7631:1493337600000:8470e49f1bebe6d8e59d5dde4bb94549&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/API.v1.dsv?token=4150492e7631:1493337600000:8470e49f1bebe6d8e59d5dde4bb94549&language=sv))
+[Asthma Predictive Index (API)](https://github.com/gdl-lang/common-clinical-models/wiki/Public-Guideline-Library#asthma-predictive-index-api) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/API.v1.dsv?token=4150492e7631:1546214400000:05e598a789fdbd4c09aabca5389d071e&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/API.v1.dsv?token=4150492e7631:1546214400000:05e598a789fdbd4c09aabca5389d071e&language=sv))
 
 [Behavioral Observational Pain Scale (BOPS)](https://github.com/gdl-lang/common-clinical-models/wiki/Public-Guideline-Library#behavioral-observational-pain-scale-bops) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/BOPS.v1.dsv?token=424f50532e7631:1493337600000:f28eb249f689e0aea4ede1ee1ec06553&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/BOPS.v1.dsv?token=424f50532e7631:1493337600000:f28eb249f689e0aea4ede1ee1ec06553&language=sv))
 
