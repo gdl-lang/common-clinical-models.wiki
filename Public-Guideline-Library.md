@@ -1025,6 +1025,15 @@ _Select a medical specialty below to view the available apps._
 
 #### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/HAD.v1.dsv?token=4841442e7631:1546300799000:c26d257cdf77254eef10e369c54e2a2c&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/HAD.v1.dsv?token=4841442e7631:1546300799000:c26d257cdf77254eef10e369c54e2a2c&language=sv))
 ----------
+### <b>Impact of Event Scale - Revised</b> (IES-R)
+#### Description
+- The revised Impact of Event Scale (IES-R) is a self-reported questionnaire for assessment of subjective stress caused by traumatic events. 
+
+#### Archetype dependencies
+- openEHR-EHR-OBSERVATION.impact_of_event_scale_revised.v1 (NEW)
+
+#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/IES-R.v1.dsv?token=4945532d522e7631:1546214400000:53443ea04e8afbca62f8a173be1ecc2d&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/IES-R.v1.dsv?token=4945532d522e7631:1546214400000:53443ea04e8afbca62f8a173be1ecc2d&language=sv))
+----------
 ### <b>Montgomery Åsberg Depression Rating Scale</b> (MADRS)
 #### Description
 - The purpose of the test is to give a detailed assessment of a patients current state of mind, that can be used as a tool to evaluate depression and suicidal tendencies. The rating should be based on a clinical interview moving from broadly phrased questions about symptoms to more detailed ones which allow a precise rating of severity. The interviewer must decide whether the rating lies on the defined scale steps (0, 2, 4, 6) or between them (1, 3, 5) and then report the appropriate number. The items should be rated with regards to how the patient has done over the past week.
