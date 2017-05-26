@@ -17,7 +17,7 @@ _Select a medical specialty below to view the available apps._
 
 [Gastroenterology](https://github.com/gdl-lang/common-clinical-models/wiki/Public-Guideline-Library#gastroenterology)
 
-[Geriatric Medicine](https://github.com/gdl-lang/common-clinical-models/wiki/Public-Guideline-Library#geriatric-medicine)
+[Geriatrics](https://github.com/gdl-lang/common-clinical-models/wiki/Public-Guideline-Library#geriatrics)
 
 [Intensive Care](https://github.com/gdl-lang/common-clinical-models/wiki/Public-Guideline-Library#intensive-care)
 
@@ -469,7 +469,7 @@ _Select a medical specialty below to view the available apps._
 
 #### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/MELD.v1.dsv?token=4d454c442e7631:1546300799000:fe4879610a670690b829250a44e41cfc&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/MELD.v1.dsv?token=4d454c442e7631:1546300799000:fe4879610a670690b829250a44e41cfc&language=sv))
 ----------
-# Geriatric Medicine
+# Geriatrics
 ### <b>Abbey Pain Scale</b> (APS)
 #### Description
 - The Abbey pain scale for dementia patients (APS) is a tool to help grade the severity of pain in patients with advanced dementia.
