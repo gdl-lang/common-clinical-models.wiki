@@ -16,11 +16,11 @@ _Select a medical specialty below to view the available apps._
 
 [Clinical Chemistry](https://github.com/gdl-lang/common-clinical-models/wiki/CDS-Apps-Overview#clinical-chemistry)
 
-[Elderly Care](https://github.com/gdl-lang/common-clinical-models/wiki/CDS-Apps-Overview#elderly-care)
-
 [Emergency Medicine](https://github.com/gdl-lang/common-clinical-models/wiki/CDS-Apps-Overview#emergency-medicine)
 
 [Gastroenterology](https://github.com/gdl-lang/common-clinical-models/wiki/CDS-Apps-Overview#gastroenterology)
+
+[Geriatric Medicine](https://github.com/gdl-lang/common-clinical-models/wiki/CDS-Apps-Overview#geriatric-medicine)
 
 [Intensive Care](https://github.com/gdl-lang/common-clinical-models/wiki/CDS-Apps-Overview#intensive-care)
 
@@ -99,21 +99,6 @@ _Select a medical specialty below to view the available apps._
 
 ----------
 
-### Elderly Care
-
-----------
-[Abbey Pain Scale (APS)](https://github.com/gdl-lang/common-clinical-models/wiki/Public-Guideline-Library#abbey-pain-scale-aps) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/APS.v1.dsv?token=4150532e7631:1546214400000:6fbae25e6c9c3fd58878a8d6290a8cfa&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/APS.v1.dsv?token=4150532e7631:1546214400000:6fbae25e6c9c3fd58878a8d6290a8cfa&language=sv))
-
-[Downton Fall Risk Index (DFRI)](https://github.com/gdl-lang/common-clinical-models/wiki/Public-guideline-library#downton-fall-risk-index-dfri) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/DFRI.v1.dsv?token=444652492e7631:1546300799000:1d7108e5135325ae75ac78a658210499&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/DFRI.v1.dsv?token=444652492e7631:1546300799000:1d7108e5135325ae75ac78a658210499&language=sv))
-
-[Modified Norton Scale (MNS)](https://github.com/gdl-lang/common-clinical-models/wiki/Public-guideline-library#modified-norton-scale-mns) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/MNS.v1.dsv?token=4d4e532e7631:1546300799000:80fbe9d0f75e231e8f6c99f59a752879&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/MNS.v1.dsv?token=4d4e532e7631:1546300799000:80fbe9d0f75e231e8f6c99f59a752879&language=sv))
-
-[Mini Nutritional Assessment (MNA)](https://github.com/gdl-lang/common-clinical-models/wiki/Public-guideline-library#mini-nutritional-assessment-mna) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/MNA.v1.dsv?token=4d4e412e7631:1546300799000:282684a5ba5df3f862bf759b18858364&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/MNA.v1.dsv?token=4d4e412e7631:1546300799000:282684a5ba5df3f862bf759b18858364&language=sv))
-
-[Risk Assessment Pressure Sore Scale (RAPS)](https://github.com/gdl-lang/common-clinical-models/wiki/Public-guideline-library#risk-assessment-pressure-sore-raps) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/RAPS.v1.dsv?token=524150532e7631:1546300799000:197c310251907fe2df3e539994d19606&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/RAPS.v1.dsv?token=524150532e7631:1546300799000:197c310251907fe2df3e539994d19606&language=sv))
-
-----------
-
 ### Emergency Medicine
 
 ----------
@@ -154,6 +139,22 @@ _Select a medical specialty below to view the available apps._
 [Model For End-Stage Liver Disease Score (MELD)](https://github.com/gdl-lang/common-clinical-models/wiki/Public-Guideline-Library#model-for-end-stage-liver-disease-score-meld) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/MELD.v1.dsv?token=4d454c442e7631:1546300799000:fe4879610a670690b829250a44e41cfc&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/MELD.v1.dsv?token=4d454c442e7631:1546300799000:fe4879610a670690b829250a44e41cfc&language=sv))
 
 ----------
+
+### Geriatric Medicine
+
+----------
+[Abbey Pain Scale (APS)](https://github.com/gdl-lang/common-clinical-models/wiki/Public-Guideline-Library#abbey-pain-scale-aps) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/APS.v1.dsv?token=4150532e7631:1546214400000:6fbae25e6c9c3fd58878a8d6290a8cfa&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/APS.v1.dsv?token=4150532e7631:1546214400000:6fbae25e6c9c3fd58878a8d6290a8cfa&language=sv))
+
+[Downton Fall Risk Index (DFRI)](https://github.com/gdl-lang/common-clinical-models/wiki/Public-guideline-library#downton-fall-risk-index-dfri) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/DFRI.v1.dsv?token=444652492e7631:1546300799000:1d7108e5135325ae75ac78a658210499&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/DFRI.v1.dsv?token=444652492e7631:1546300799000:1d7108e5135325ae75ac78a658210499&language=sv))
+
+[Modified Norton Scale (MNS)](https://github.com/gdl-lang/common-clinical-models/wiki/Public-guideline-library#modified-norton-scale-mns) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/MNS.v1.dsv?token=4d4e532e7631:1546300799000:80fbe9d0f75e231e8f6c99f59a752879&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/MNS.v1.dsv?token=4d4e532e7631:1546300799000:80fbe9d0f75e231e8f6c99f59a752879&language=sv))
+
+[Mini Nutritional Assessment (MNA)](https://github.com/gdl-lang/common-clinical-models/wiki/Public-guideline-library#mini-nutritional-assessment-mna) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/MNA.v1.dsv?token=4d4e412e7631:1546300799000:282684a5ba5df3f862bf759b18858364&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/MNA.v1.dsv?token=4d4e412e7631:1546300799000:282684a5ba5df3f862bf759b18858364&language=sv))
+
+[Risk Assessment Pressure Sore Scale (RAPS)](https://github.com/gdl-lang/common-clinical-models/wiki/Public-guideline-library#risk-assessment-pressure-sore-raps) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/RAPS.v1.dsv?token=524150532e7631:1546300799000:197c310251907fe2df3e539994d19606&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/RAPS.v1.dsv?token=524150532e7631:1546300799000:197c310251907fe2df3e539994d19606&language=sv))
+
+----------
+
 ### Intensive Care
 
 ----------
