@@ -20,7 +20,7 @@ _Select a medical specialty below to view the available apps._
 
 [Gastroenterology](https://github.com/gdl-lang/common-clinical-models/wiki/CDS-Apps-Overview#gastroenterology)
 
-[Geriatric Medicine](https://github.com/gdl-lang/common-clinical-models/wiki/CDS-Apps-Overview#geriatric-medicine)
+[Geriatrics](https://github.com/gdl-lang/common-clinical-models/wiki/CDS-Apps-Overview#geriatrics)
 
 [Intensive Care](https://github.com/gdl-lang/common-clinical-models/wiki/CDS-Apps-Overview#intensive-care)
 
@@ -140,7 +140,7 @@ _Select a medical specialty below to view the available apps._
 
 ----------
 
-### Geriatric Medicine
+### Geriatrics
 
 ----------
 [Abbey Pain Scale (APS)](https://github.com/gdl-lang/common-clinical-models/wiki/Public-Guideline-Library#abbey-pain-scale-aps) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/APS.v1.dsv?token=4150532e7631:1546214400000:6fbae25e6c9c3fd58878a8d6290a8cfa&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/APS.v1.dsv?token=4150532e7631:1546214400000:6fbae25e6c9c3fd58878a8d6290a8cfa&language=sv))
