@@ -13,11 +13,11 @@ _Select a medical specialty below to view the available apps._
 
 [Clinical Chemistry](https://github.com/gdl-lang/common-clinical-models/wiki/Public-Guideline-Library#clinical-chemistry)
 
-[Elderly Care](https://github.com/gdl-lang/common-clinical-models/wiki/Public-Guideline-Library#elderly-care)
-
 [Emergency Medicine](https://github.com/gdl-lang/common-clinical-models/wiki/Public-Guideline-Library#emergency-medicine)
 
 [Gastroenterology](https://github.com/gdl-lang/common-clinical-models/wiki/Public-Guideline-Library#gastroenterology)
+
+[Geriatric Medicine](https://github.com/gdl-lang/common-clinical-models/wiki/Public-Guideline-Library#geriatric-medicine)
 
 [Intensive Care](https://github.com/gdl-lang/common-clinical-models/wiki/Public-Guideline-Library#intensive-care)
 
@@ -296,56 +296,6 @@ _Select a medical specialty below to view the available apps._
 #### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/eAG.v1.dsv?token=6541472e7631:1546300799000:c3472ac935fa472ad7ec284e724c5cac&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/eAG.v1.dsv?token=6541472e7631:1546300799000:c3472ac935fa472ad7ec284e724c5cac&language=sv))
 
 ----------
-# Elderly Care
-### <b>Abbey Pain Scale</b> (APS)
-#### Description
-- The Abbey pain scale for dementia patients (APS) is a tool to help grade the severity of pain in patients with advanced dementia.
-
-#### Archetype dependencies
-- openEHR-EHR-OBSERVATION.abbey_pain_scale_for_dementia_patients.v1 (NEW)
-
-#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/APS.v1.dsv?token=4150532e7631:1546214400000:6fbae25e6c9c3fd58878a8d6290a8cfa&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/APS.v1.dsv?token=4150532e7631:1546214400000:6fbae25e6c9c3fd58878a8d6290a8cfa&language=sv))
-----------
-### <b>Downton Fall Risk Index</b> (DFRI)
-#### Description
-- Downton Fall Risk Index is an established instrument that has been used for a long time and in different types of care. It is important to not only focus on the total score. Points in different areas provide important information about risk areas where appropriate actions should be taken. The risk factors are added together for a total of 0-11, where three or more points indicate a high risk of falling.
-
-#### Archetype dependencies
-- openEHR-EHR-OBSERVATION.downton_fall_risk_index.v1 (NEW)
-
-#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/DFRI.v1.dsv?token=444652492e7631:1546300799000:1d7108e5135325ae75ac78a658210499&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/DFRI.v1.dsv?token=444652492e7631:1546300799000:1d7108e5135325ae75ac78a658210499&language=sv))
-----------
-### <b>Modified Norton Scale</b> (MNS)
-#### Description
-- The Norton scale was devised in 1960 as an additive scale to facilitate the prediction and prevention of pressure sore development.
-
-#### Archetype dependencies
-- openEHR-EHR-OBSERVATION.modified_norton_scale.v1 (NEW)
-
-#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/MNS.v1.dsv?token=4d4e532e7631:1546300799000:80fbe9d0f75e231e8f6c99f59a752879&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/MNS.v1.dsv?token=4d4e532e7631:1546300799000:80fbe9d0f75e231e8f6c99f59a752879&language=sv))
-----------
-### <b>Mini Nutritional Assessment</b> (MNA) 
-#### Description
-- The Mini Nutritional Assessment (MNA) is a risk assessment tool for malnutrition. The tool is validated to help detect geriatric patients age 65 and above who are malnourished or at risk of developing malnutrition.
-
-#### Archetype dependencies
-- openEHR-EHR-OBSERVATION.body_mass_index.v1 (OpenEHR CKM)
-- openEHR-EHR-OBSERVATION.body_weight.v1 (OpenEHR CKM)
-- openEHR-EHR-OBSERVATION.height.v1 (OpenEHR CKM)
-- openEHR-EHR-OBSERVATION.mini_nutritional_assessment.v1 (NEW)
-
-#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/MNA.v1.dsv?token=4d4e412e7631:1546300799000:282684a5ba5df3f862bf759b18858364&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/MNA.v1.dsv?token=4d4e412e7631:1546300799000:282684a5ba5df3f862bf759b18858364&language=sv))
-----------
-### <b>Risk Assessment Pressure Sore</b> (RAPS)
-#### Description
-- The RAPS scale is a risk assessment scale for predicting pressure sore development. The RAPS scale may be useful in clinical practice for patients undergoing treatment in medical wards and wards for infectious diseases.
-
-#### Archetype dependencies
-- openEHR-EHR-OBSERVATION.raps_scale.v1 (NEW)
-- openEHR-EHR-EVALUATION.raps_scale_assessment.v1 (NEW)
-
-#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/RAPS.v1.dsv?token=524150532e7631:1546300799000:197c310251907fe2df3e539994d19606&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/RAPS.v1.dsv?token=524150532e7631:1546300799000:197c310251907fe2df3e539994d19606&language=sv))
-----------
 # Emergency Medicine
 ### <b>Alvarado Score</b>
 #### Description
@@ -518,6 +468,56 @@ _Select a medical specialty below to view the available apps._
 - openEHR-EHR-OBSERVATION.meld_score.v1
 
 #### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/MELD.v1.dsv?token=4d454c442e7631:1546300799000:fe4879610a670690b829250a44e41cfc&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/MELD.v1.dsv?token=4d454c442e7631:1546300799000:fe4879610a670690b829250a44e41cfc&language=sv))
+----------
+# Geriatric Medicine
+### <b>Abbey Pain Scale</b> (APS)
+#### Description
+- The Abbey pain scale for dementia patients (APS) is a tool to help grade the severity of pain in patients with advanced dementia.
+
+#### Archetype dependencies
+- openEHR-EHR-OBSERVATION.abbey_pain_scale_for_dementia_patients.v1 (NEW)
+
+#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/APS.v1.dsv?token=4150532e7631:1546214400000:6fbae25e6c9c3fd58878a8d6290a8cfa&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/APS.v1.dsv?token=4150532e7631:1546214400000:6fbae25e6c9c3fd58878a8d6290a8cfa&language=sv))
+----------
+### <b>Downton Fall Risk Index</b> (DFRI)
+#### Description
+- Downton Fall Risk Index is an established instrument that has been used for a long time and in different types of care. It is important to not only focus on the total score. Points in different areas provide important information about risk areas where appropriate actions should be taken. The risk factors are added together for a total of 0-11, where three or more points indicate a high risk of falling.
+
+#### Archetype dependencies
+- openEHR-EHR-OBSERVATION.downton_fall_risk_index.v1 (NEW)
+
+#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/DFRI.v1.dsv?token=444652492e7631:1546300799000:1d7108e5135325ae75ac78a658210499&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/DFRI.v1.dsv?token=444652492e7631:1546300799000:1d7108e5135325ae75ac78a658210499&language=sv))
+----------
+### <b>Modified Norton Scale</b> (MNS)
+#### Description
+- The Norton scale was devised in 1960 as an additive scale to facilitate the prediction and prevention of pressure sore development.
+
+#### Archetype dependencies
+- openEHR-EHR-OBSERVATION.modified_norton_scale.v1 (NEW)
+
+#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/MNS.v1.dsv?token=4d4e532e7631:1546300799000:80fbe9d0f75e231e8f6c99f59a752879&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/MNS.v1.dsv?token=4d4e532e7631:1546300799000:80fbe9d0f75e231e8f6c99f59a752879&language=sv))
+----------
+### <b>Mini Nutritional Assessment</b> (MNA) 
+#### Description
+- The Mini Nutritional Assessment (MNA) is a risk assessment tool for malnutrition. The tool is validated to help detect geriatric patients age 65 and above who are malnourished or at risk of developing malnutrition.
+
+#### Archetype dependencies
+- openEHR-EHR-OBSERVATION.body_mass_index.v1 (OpenEHR CKM)
+- openEHR-EHR-OBSERVATION.body_weight.v1 (OpenEHR CKM)
+- openEHR-EHR-OBSERVATION.height.v1 (OpenEHR CKM)
+- openEHR-EHR-OBSERVATION.mini_nutritional_assessment.v1 (NEW)
+
+#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/MNA.v1.dsv?token=4d4e412e7631:1546300799000:282684a5ba5df3f862bf759b18858364&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/MNA.v1.dsv?token=4d4e412e7631:1546300799000:282684a5ba5df3f862bf759b18858364&language=sv))
+----------
+### <b>Risk Assessment Pressure Sore</b> (RAPS)
+#### Description
+- The RAPS scale is a risk assessment scale for predicting pressure sore development. The RAPS scale may be useful in clinical practice for patients undergoing treatment in medical wards and wards for infectious diseases.
+
+#### Archetype dependencies
+- openEHR-EHR-OBSERVATION.raps_scale.v1 (NEW)
+- openEHR-EHR-EVALUATION.raps_scale_assessment.v1 (NEW)
+
+#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/RAPS.v1.dsv?token=524150532e7631:1546300799000:197c310251907fe2df3e539994d19606&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/RAPS.v1.dsv?token=524150532e7631:1546300799000:197c310251907fe2df3e539994d19606&language=sv))
 ----------
 # Intensive Care
 ### <b>Basal Metabolic Rate Calculator</b> (BMR)
