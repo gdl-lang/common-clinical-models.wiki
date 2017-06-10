@@ -201,7 +201,7 @@ _Select a medical specialty below to view the available apps._
 #### Archetype dependencies
 - openEHR-EHR-OBSERVATION.blood.pressure.v1 (openEHR CKM)
 
-#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/MAP.v1.dsv?token=4d41502e7631:1493942400000:e2060793ac7deaeecfa0fbae8f51b7ca&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/MAP.v1.dsv?token=4d41502e7631:1493942400000:e2060793ac7deaeecfa0fbae8f51b7ca&language=sv))
+#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/MAP.v1.dsv?token=4d41502e7631:1546214400000:84dd4801113431004fcb2983ea1d4f31&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/MAP.v1.dsv?token=4d41502e7631:1546214400000:84dd4801113431004fcb2983ea1d4f31&language=sv))
 ----------
 ### <b>New York Heart Association Functional Classification</b> (NYHA)
 #### Description
@@ -1101,7 +1101,7 @@ _Select a medical specialty below to view the available apps._
 - openEHR-EHR-OBSERVATION.raads_14_questionnaire.v1 (NEW)
 - openEHR-EHR-OBSERVATION.raads_14_assessment.v1 (NEW)
 
-#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/RAADS-14.v1.dsv?token=52414144532d31342e7631:1493942400000:65863197f02ab3359955b62da6afd0f7&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/RAADS-14.v1.dsv?token=52414144532d31342e7631:1493942400000:65863197f02ab3359955b62da6afd0f7&language=sv))
+#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/RAADS-14.v1.dsv?token=52414144532d31342e7631:1546214400000:1a20c0ba7125d1750fcc6f33093ccbe6&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/RAADS-14.v1.dsv?token=52414144532d31342e7631:1546214400000:1a20c0ba7125d1750fcc6f33093ccbe6&language=sv))
 ----------
 ### <b>Social Phobia Inventory</b> (SPIN)
 #### Description
