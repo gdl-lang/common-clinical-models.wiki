@@ -1042,6 +1042,17 @@ _Select a medical specialty below to view the available apps._
 - openEHR-EHR-OBSERVATION.impact_of_event_scale_revised.v1 (NEW)
 
 #### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/IES-R.v1.dsv?token=4945532d522e7631:1546214400000:53443ea04e8afbca62f8a173be1ecc2d&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/IES-R.v1.dsv?token=4945532d522e7631:1546214400000:53443ea04e8afbca62f8a173be1ecc2d&language=sv))
+
+----------
+### <b>Medical Outcomes Study - Social Support Survey</b> (MOS-SSS)
+#### Description
+- The Medical Outcomes Study - Social Support Survey was developed for patients with chronic conditions in order to evaluate the dimensionality of their current social support, as this was shown to have substantial impact of ones susceptibility to negative consequences of major illness as well as being a positive contributor to emotional well-being and general health. It consists of eighteen questions divided into four subscales, permitting evaluation of several dimensions of social support.
+
+#### Archetype dependencies
+- openEHR-EHR-OBSERVATION.medical_outcomes_study_social_support_survey.v1 (NEW)
+
+#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/MOS-SSS.v1.dsv?token=4d4f532d5353532e7631:1546214400000:2afdf3b1c98ccc43448ac5633a44bf8e&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/MOS-SSS.v1.dsv?token=4d4f532d5353532e7631:1546214400000:2afdf3b1c98ccc43448ac5633a44bf8e&language=sv))
+
 ----------
 ### <b>Montgomery Åsberg Depression Rating Scale</b> (MADRS)
 #### Description
