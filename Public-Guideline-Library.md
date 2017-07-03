@@ -19,7 +19,7 @@ _Select a medical specialty below to view the available apps._
 
 [Geriatrics](https://github.com/gdl-lang/common-clinical-models/wiki/Public-Guideline-Library#geriatrics)
 
-[Hematology](
+[Hematology](https://github.com/gdl-lang/common-clinical-models/wiki/Public-Guideline-Library#hematology)
 
 [Intensive Care](https://github.com/gdl-lang/common-clinical-models/wiki/Public-Guideline-Library#intensive-care)
 
@@ -30,6 +30,8 @@ _Select a medical specialty below to view the available apps._
 [Neurology](https://github.com/gdl-lang/common-clinical-models/wiki/Public-Guideline-Library#neurology)
 
 [Obstetrics](https://github.com/gdl-lang/common-clinical-models/wiki/Public-Guideline-Library#obstetrics)
+
+[Oncology](
 
 [Orthopedic surgery](https://github.com/gdl-lang/common-clinical-models/wiki/Public-Guideline-Library#orthopedic-surgery)
 
@@ -742,6 +744,8 @@ _Select a medical specialty below to view the available apps._
 - openEHR-EHR-EVALUATION.bishop_score_assessment.v1 (NEW)
 
 #### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/Bishop.v1.dsv?token=426973686f702e7631:1546300799000:18109583a6a7953c861d8ed2aabb7ed4&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/Bishop.v1.dsv?token=426973686f702e7631:1546300799000:18109583a6a7953c861d8ed2aabb7ed4&language=sv))
+----------
+# Oncology
 ----------
 # Orthopedic surgery
 ### <b>Kocher Criteria</b>
