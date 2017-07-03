@@ -22,7 +22,7 @@ _Select a medical specialty below to view the available apps._
 
 [Geriatrics](https://github.com/gdl-lang/common-clinical-models/wiki/CDS-Apps-Overview#geriatrics)
 
-[Hematology](
+[Hematology](https://github.com/gdl-lang/common-clinical-models/wiki/CDS-Apps-Overview#hematology)
 
 [Intensive Care](https://github.com/gdl-lang/common-clinical-models/wiki/CDS-Apps-Overview#intensive-care)
 
