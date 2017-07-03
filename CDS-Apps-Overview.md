@@ -34,6 +34,8 @@ _Select a medical specialty below to view the available apps._
 
 [Obstetrics](https://github.com/gdl-lang/common-clinical-models/wiki/CDS-Apps-Overview#obstetrics)
 
+[Oncology](https://github.com/gdl-lang/common-clinical-models/wiki/Public-Guideline-Library#oncology)
+
 [Orthopedic Surgery](https://github.com/gdl-lang/common-clinical-models/wiki/CDS-Apps-Overview#orthopedic-surgery)
 
 [Pediatrics](https://github.com/gdl-lang/common-clinical-models/wiki/CDS-Apps-Overview#pediatrics) 
@@ -160,6 +162,8 @@ _Select a medical specialty below to view the available apps._
 ### Hematology
 
 ----------
+[4Ts for Heparin Induced Thrombocytopenia (4Ts for HIT)](https://github.com/gdl-lang/common-clinical-models/wiki/Public-Guideline-Library#4-ts-for-heparin-inducerad-thrombocytopenia-4ts-for-hit) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/4Ts_HIT.v1.dsv?token=3454735f4849542e7631:1546214400000:db06f312e51d51b8c29bb23bcc2d43a3&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/4Ts_HIT.v1.dsv?token=3454735f4849542e7631:1546214400000:db06f312e51d51b8c29bb23bcc2d43a3&language=sv))
+----------
 
 ### Intensive Care
 
@@ -219,6 +223,20 @@ _Select a medical specialty below to view the available apps._
 
 ----------
 [Bishop Score](https://github.com/gdl-lang/common-clinical-models/wiki/Public-Guideline-Library#bishop-score) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/Bishop.v1.dsv?token=426973686f702e7631:1546300799000:18109583a6a7953c861d8ed2aabb7ed4&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/Bishop.v1.dsv?token=426973686f702e7631:1546300799000:18109583a6a7953c861d8ed2aabb7ed4&language=sv))
+
+[VBAC Risk Score for Successful Vaginal Delivery (VBAC)](https://github.com/gdl-lang/common-clinical-models/wiki/Public-Guideline-Library#vbac-risk-score-for-successful-vaginal-delivery-vbac) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/VBAC.v1.dsv?token=564241432e7631:1546214400000:3fd443beaf253358af0b393e20d714ba&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/VBAC.v1.dsv?token=564241432e7631:1546214400000:3fd443beaf253358af0b393e20d714ba&language=sv))
+----------
+
+### Oncology
+
+----------
+[ECOG Performance Status](https://github.com/gdl-lang/common-clinical-models/wiki/Public-Guideline-Library#ecog-performance-status) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/ECOG_performance_status.v1.dsv?token=45434f475f706572666f726d616e63655f7374617475732e7631:1546214400000:bfbd0ac863c760bb7bbeb2e06d771bbb&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/ECOG_performance_status.v1.dsv?token=45434f475f706572666f726d616e63655f7374617475732e7631:1546214400000:bfbd0ac863c760bb7bbeb2e06d771bbb&language=sv))
+
+[TNM for Breast Cancer](https://github.com/gdl-lang/common-clinical-models/wiki/Public-Guideline-Library#tnm-for-breast-cancer) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/TNM_breast_cancer.v1.dsv?token=544e4d5f6272656173745f63616e6365722e7631:1546214400000:4edda3514d2951adb55d3fe4506e46d0&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/TNM_breast_cancer.v1.dsv?token=544e4d5f6272656173745f63616e6365722e7631:1546214400000:4edda3514d2951adb55d3fe4506e46d0&language=sv))
+
+[TNM for Pancreatic Cancer](https://github.com/gdl-lang/common-clinical-models/wiki/Public-Guideline-Library#tnm-for-pancreatic-cancer) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/TNM_pancreas.v1.dsv?token=544e4d5f70616e63726561732e7631:1546214400000:b06d9a2fb64e6f22035b99a53d9c6ebe&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/TNM_pancreas.v1.dsv?token=544e4d5f70616e63726561732e7631:1546214400000:b06d9a2fb64e6f22035b99a53d9c6ebe&language=sv))
+
+[TNM for Renal Cell Carcinoma](https://github.com/gdl-lang/common-clinical-models/wiki/Public-Guideline-Library#tnm-for-renal-cell-carcinoma) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/TNM_renal.v1.dsv?token=544e4d5f72656e616c2e7631:1546214400000:cb6d83d6901e516624520cfd139c05c6&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/TNM_renal.v1.dsv?token=544e4d5f72656e616c2e7631:1546214400000:cb6d83d6901e516624520cfd139c05c6&language=sv))
 
 ----------
 
