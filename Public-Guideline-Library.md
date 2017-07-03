@@ -524,7 +524,14 @@ _Select a medical specialty below to view the available apps._
 #### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/RAPS.v1.dsv?token=524150532e7631:1546300799000:197c310251907fe2df3e539994d19606&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/RAPS.v1.dsv?token=524150532e7631:1546300799000:197c310251907fe2df3e539994d19606&language=sv))
 ----------
 # Hematology
+### <b>4 Ts for Heparin Inducerad Thrombocytopenia</b> (4Ts for HIT)
+#### Description
+- 4 Ts score for heparin induced thrombocytopenia (HIT). Differentiates patients with HIT from those with other causes of thrombocytopenia.
 
+#### Archetype dependencies
+- openEHR-EHR-OBSERVATION.four_ts_heparin_induced_thrombocytopenia.v1 (NEW)
+
+#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/4Ts_HIT.v1.dsv?token=3454735f4849542e7631:1546214400000:db06f312e51d51b8c29bb23bcc2d43a3&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/4Ts_HIT.v1.dsv?token=3454735f4849542e7631:1546214400000:db06f312e51d51b8c29bb23bcc2d43a3&language=sv))
 ----------
 # Intensive Care
 ### <b>Basal Metabolic Rate Calculator</b> (BMR)
@@ -745,7 +752,56 @@ _Select a medical specialty below to view the available apps._
 
 #### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/Bishop.v1.dsv?token=426973686f702e7631:1546300799000:18109583a6a7953c861d8ed2aabb7ed4&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/Bishop.v1.dsv?token=426973686f702e7631:1546300799000:18109583a6a7953c861d8ed2aabb7ed4&language=sv))
 ----------
+### <b>VBAC Risk Score for Successful Vaginal Delivery</b> (VBAC)
+#### Description
+- VBAC Risk Score for Successful Vaginal Delivery (Flamm Model) is used to assess women in labor with history of caesarean section delivery for the likelihood of a successful vaginal delivery.
+
+#### Archetype dependencies
+- openEHR-EHR-OBSERVATION.basic_demographic.v1 (NEW)
+- openEHR-EHR-OBSERVATION.vbac.v1 (NEW)
+- openEHR-EHR-EVALUATION.vbac_risk_assessment.v1 (NEW)
+
+#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/VBAC.v1.dsv?token=564241432e7631:1546214400000:3fd443beaf253358af0b393e20d714ba&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/VBAC.v1.dsv?token=564241432e7631:1546214400000:3fd443beaf253358af0b393e20d714ba&language=sv))
+----------
 # Oncology
+### <b>ECOG Performance Status</b>
+#### Description
+- The Eastern Cooperative Oncology Group (ECOG) Scale of Performance Status is an ordinal assessment scale for measuring how cancer impacts a patient’s ability to perform activities of daily living - ability to care for themself, daily activity, and physical ability. Graded from zero (0 = fully active and able to carry on all pre-disease performance without restriction) to five (5 = dead), it provides a standardized way for clinicians and researchers to classify patients according to their level of functioning, for comparing effectiveness/appropriateness of therapies, assessing disease progression and assessing patient prognosis.
+
+#### Archetype dependencies
+- openEHR-EHR-OBSERVATION.ecog_performance_status.v1 (NEW)
+
+#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/ECOG_performance_status.v1.dsv?token=45434f475f706572666f726d616e63655f7374617475732e7631:1546214400000:bfbd0ac863c760bb7bbeb2e06d771bbb&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/ECOG_performance_status.v1.dsv?token=45434f475f706572666f726d616e63655f7374617475732e7631:1546214400000:bfbd0ac863c760bb7bbeb2e06d771bbb&language=sv))
+----------
+### <b>TNM for Breast Cancer</b>
+#### Description
+- The American Joint Committee on Cancer (AJCC) TNM staging system reports on the severity of breast cancer based on tumor, lymph node and metastasis characteristics.
+
+#### Archetype dependencies
+- openEHR-EHR-OBSERVATION.tnm_breast_cancer_staging.v1 (NEW)
+- openEHR-EHR-EVALUATION.tnm_breast_cancer_assessment.v1 (NEW)
+
+#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/TNM_breast_cancer.v1.dsv?token=544e4d5f6272656173745f63616e6365722e7631:1546214400000:4edda3514d2951adb55d3fe4506e46d0&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/TNM_breast_cancer.v1.dsv?token=544e4d5f6272656173745f63616e6365722e7631:1546214400000:4edda3514d2951adb55d3fe4506e46d0&language=sv))
+----------
+### <b>TNM for Pancreatic Cancer</b>
+#### Description
+- The American Joint Committee on Cancer (AJCC) TNM staging system reports on the severity of pancreatic cancer based on tumor, lymph node and metastasis characteristics.
+
+#### Archetype dependencies
+- openEHR-EHR-OBSERVATION.tnm_pancreas_staging.v1 (NEW)
+- openEHR-EHR-EVALUATION.tnm_pancreas_assessment.v1 (NEW)
+
+#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/TNM_pancreas.v1.dsv?token=544e4d5f70616e63726561732e7631:1546214400000:b06d9a2fb64e6f22035b99a53d9c6ebe&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/TNM_pancreas.v1.dsv?token=544e4d5f70616e63726561732e7631:1546214400000:b06d9a2fb64e6f22035b99a53d9c6ebe&language=sv))
+----------
+### <b>TNM for Renal Cell Carcinoma</b>
+#### Description
+- The American Joint Committee on Cancer (AJCC) TNM staging system reports on the severity of renal cell cancer based on tumor, lymph node and metastasis characteristics.
+
+#### Archetype dependencies
+- openEHR-EHR-OBSERVATION.tnm_renal_cell_carcinoma_staging.v1 (NEW)
+- openEHR-EHR-EVALUATION.tnm_rcc_assessment.v1 (NEW)
+
+#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/TNM_renal.v1.dsv?token=544e4d5f72656e616c2e7631:1546214400000:cb6d83d6901e516624520cfd139c05c6&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/TNM_renal.v1.dsv?token=544e4d5f72656e616c2e7631:1546214400000:cb6d83d6901e516624520cfd139c05c6&language=sv))
 ----------
 # Orthopedic surgery
 ### <b>Kocher Criteria</b>
