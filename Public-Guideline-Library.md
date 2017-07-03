@@ -31,7 +31,7 @@ _Select a medical specialty below to view the available apps._
 
 [Obstetrics](https://github.com/gdl-lang/common-clinical-models/wiki/Public-Guideline-Library#obstetrics)
 
-[Oncology](
+[Oncology](https://github.com/gdl-lang/common-clinical-models/wiki/Public-Guideline-Library#oncology)
 
 [Orthopedic surgery](https://github.com/gdl-lang/common-clinical-models/wiki/Public-Guideline-Library#orthopedic-surgery)
 
