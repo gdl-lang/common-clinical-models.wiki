@@ -1102,7 +1102,7 @@ _Select a medical specialty below to view the available apps._
 ----------
 ### <b>Medical Outcomes Study - Social Support Survey</b> (MOS-SSS)
 #### Description
-- The Medical Outcomes Study - Social Support Survey was developed for patients with chronic conditions in order to evaluate the dimensionality of their current social support, as this was shown to have substantial impact of ones susceptibility to negative consequences of major illness as well as being a positive contributor to emotional well-being and general health. It consists of eighteen questions divided into four subscales, permitting evaluation of several dimensions of social support.
+- The Medical Outcomes Study - Social Support Survey was developed for patients with chronic conditions in order to evaluate the dimensionality of their current social support, as this was shown to have substantial impact on ones susceptibility to negative consequences of major illness as well as being a positive contributor to emotional well-being and general health. It consists of eighteen questions divided into four subscales, permitting evaluation of several dimensions of social support.
 
 #### Archetype dependencies
 - openEHR-EHR-OBSERVATION.medical_outcomes_study_social_support_survey.v1 (NEW)
