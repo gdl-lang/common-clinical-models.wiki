@@ -6,7 +6,7 @@ We've gathered all of the available applications in one place and organized them
 
 If you would like to test an app, simply click on "ENG" to access the English version, and "SWE" for the Swedish version. To view a detailed description of the app and its components, click on the application name.
 
-### *Published Apps: 116*
+### *Published Apps: 117*
 ----------
 ### Categories by specialty
 
@@ -256,6 +256,8 @@ _Select a medical specialty below to view the available apps._
 [Asthma Predictive Index (API)](https://github.com/gdl-lang/common-clinical-models/wiki/Public-Guideline-Library#asthma-predictive-index-api) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/API.v1.dsv?token=4150492e7631:1546214400000:05e598a789fdbd4c09aabca5389d071e&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/API.v1.dsv?token=4150492e7631:1546214400000:05e598a789fdbd4c09aabca5389d071e&language=sv))
 
 [Behavioral Observational Pain Scale (BOPS)](https://github.com/gdl-lang/common-clinical-models/wiki/Public-Guideline-Library#behavioral-observational-pain-scale-bops) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/BOPS.v1.dsv?token=424f50532e7631:1546214400000:8539e690c81ab32231425335cd068f4d&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/BOPS.v1.dsv?token=424f50532e7631:1546214400000:8539e690c81ab32231425335cd068f4d&language=sv))
+
+[STRONGkids Nutritional Risk Screening](https://github.com/gdl-lang/common-clinical-models/wiki/Public-Guideline-Library#strongkids-nutritional-risk-screening) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/STRONGkids.v1.dsv?token=5354524f4e476b6964732e7631:1546214400000:10b69bfff0b6fc85d7b4a3c4f6120fc3&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/STRONGkids.v1.dsv?token=5354524f4e476b6964732e7631:1546214400000:10b69bfff0b6fc85d7b4a3c4f6120fc3&language=sv))
 
 ----------
 
