@@ -839,6 +839,17 @@ _Select a medical specialty below to view the available apps._
 
 #### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/BOPS.v1.dsv?token=424f50532e7631:1546214400000:8539e690c81ab32231425335cd068f4d&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/BOPS.v1.dsv?token=424f50532e7631:1546214400000:8539e690c81ab32231425335cd068f4d&language=sv))
 ----------
+### <b>Height Potential</b> 
+#### Description
+- Height Potential Prediction by Mid-parental Height is based on adjusting the calculation of the potential height of a child for their gender and the height of the mother and father.
+
+#### Archetype dependencies
+- openEHR-EHR-OBSERVATION.basic_demographic.v1 (NEW)
+- openEHR-EHR-OBSERVATION.height.v1 (NEW)
+- openEHR-EHR-OBSERVATION.parental_demographics.v1 (NEW)
+
+#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/Height_potential.v1.dsv?4865696768745f706f74656e7469616c2e7631:1546214400000:413bc1fc35aa5d6530dd61022356f66a&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/Height_potential.v1.dsv?4865696768745f706f74656e7469616c2e7631:1546214400000:413bc1fc35aa5d6530dd61022356f66a&language=sv))
+----------
 ### <b>STRONGkids Nutritional Risk Screening</b>
 #### Description
 - The STRONGkids form is a nutritional screening tool for hospitalized children, designed to find children in need of nutrition support. This simple form generates a total score, along with an assessment of risk and recommendations on intervention and follow-up.
@@ -940,6 +951,16 @@ _Select a medical specialty below to view the available apps._
 - openEHR-EHR-OBSERVATION.peak_expiratory_flow_estimated.v1 (NEW)
 
 #### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/PEFR_estimated.v1.dsv?token=504546525f657374696d617465642e7631:1546214400000:9266ba35aa6f47617da242806bee4ca0&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/PEFR_estimated.v1.dsv?token=504546525f657374696d617465642e7631:1546214400000:9266ba35aa6f47617da242806bee4ca0&language=sv))
+----------
+### <b>FeverPAIN</b>
+#### Description
+- Predicts likelihood of strep throat.
+
+#### Archetype dependency
+- openEHR-EHR-OBSERVATION.feverpain_for_strep_throat.v1 (NEW)
+- openEHR-EHR-EVALUATION.feverpain_strep_assessment.v1 (NEW)
+
+#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/FeverPAIN.v1.dsv?token=46657665725041494e2e7631:1546214400000:371c188d0e99ea1fe8622aeaf415f6df&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/FeverPAIN.v1.dsv?token=46657665725041494e2e7631:1546214400000:371c188d0e99ea1fe8622aeaf415f6df&language=sv))
 ----------
 ### <b>Ideal Body Weight</b> (IBW)
 #### Description
@@ -1323,6 +1344,16 @@ ABC score was the simplest and the quickest, but least accurate (13.1%), in an e
 - openEHR-EHR-EVALUATION.revised_trauma_score.v1 (NEW)
 
 #### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/RTS.v1.dsv?token=5254532e7631:1546214400000:87554b77b06e336d7acc287892affa47&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/RTS.v1.dsv?token=5254532e7631:1546214400000:87554b77b06e336d7acc287892affa47&language=sv))
+----------
+### <b>Simplified Motor Score</b> (SMS)
+#### Description
+- The Simplified Motor Score provides a basic assessment of head trauma patients compared to the GCS (Glasgow Coma Scale).
+
+#### Archetype dependencies
+- openEHR-EHR-OBSERVATION.simplified_motor_score.v1 (NEW)
+- openEHR-EHR-EVALUATION.simplified_motor_score_assessment.v1 (NEW)
+
+#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/SMS.v1.dsv?token=534d532e7631:1546214400000:a094d021f1546ab1d64e481601c44eaf&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/SMS.v1.dsv?token=534d532e7631:1546214400000:a094d021f1546ab1d64e481601c44eaf&language=sv))
 ----------
 ### <b>Trauma Associated Severe Hemorrhage</b> (TASH)
 #### Description
