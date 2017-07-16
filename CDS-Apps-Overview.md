@@ -6,7 +6,7 @@ We've gathered all of the available applications in one place and organized them
 
 If you would like to test an app, simply click on "ENG" to access the English version, and "SWE" for the Swedish version. To view a detailed description of the app and its components, click on the application name.
 
-### *Published Apps: 117*
+### *Published Apps: 120*
 ----------
 ### Categories by specialty
 
@@ -257,6 +257,8 @@ _Select a medical specialty below to view the available apps._
 
 [Behavioral Observational Pain Scale (BOPS)](https://github.com/gdl-lang/common-clinical-models/wiki/Public-Guideline-Library#behavioral-observational-pain-scale-bops) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/BOPS.v1.dsv?token=424f50532e7631:1546214400000:8539e690c81ab32231425335cd068f4d&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/BOPS.v1.dsv?token=424f50532e7631:1546214400000:8539e690c81ab32231425335cd068f4d&language=sv))
 
+[Height Potential](https://github.com/gdl-lang/common-clinical-models/wiki/Public-Guideline-Library#height-potential) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/Height_potential.v1.dsv?4865696768745f706f74656e7469616c2e7631:1546214400000:413bc1fc35aa5d6530dd61022356f66a&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/Height_potential.v1.dsv?4865696768745f706f74656e7469616c2e7631:1546214400000:413bc1fc35aa5d6530dd61022356f66a&language=sv))
+
 [STRONGkids Nutritional Risk Screening](https://github.com/gdl-lang/common-clinical-models/wiki/Public-Guideline-Library#strongkids-nutritional-risk-screening) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/STRONGkids.v1.dsv?token=5354524f4e476b6964732e7631:1546214400000:10b69bfff0b6fc85d7b4a3c4f6120fc3&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/STRONGkids.v1.dsv?token=5354524f4e476b6964732e7631:1546214400000:10b69bfff0b6fc85d7b4a3c4f6120fc3&language=sv))
 
 ----------
@@ -279,6 +281,8 @@ _Select a medical specialty below to view the available apps._
 [Epworth Sleepiness Scale](https://github.com/gdl-lang/common-clinical-models/wiki/Public-Guideline-Library#epworth-sleepiness-scale) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/ESS.v1.dsv?token=4553532e7631:1546300799000:c9a859d9cbb453b5d54dfcdca9b4a0b4&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/ESS.v1.dsv?token=4553532e7631:1546300799000:c9a859d9cbb453b5d54dfcdca9b4a0b4&language=sv))
 
 [Estimated PEF-value](https://github.com/gdl-lang/common-clinical-models/wiki/Public-Guideline-Library#estimated-pef-value) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/PEFR_estimated.v1.dsv?token=504546525f657374696d617465642e7631:1546214400000:9266ba35aa6f47617da242806bee4ca0&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/PEFR_estimated.v1.dsv?token=504546525f657374696d617465642e7631:1546214400000:9266ba35aa6f47617da242806bee4ca0&language=sv))
+
+[FeverPAIN](https://github.com/gdl-lang/common-clinical-models/wiki/Public-Guideline-Library#feverpain) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/FeverPAIN.v1.dsv?token=46657665725041494e2e7631:1546214400000:371c188d0e99ea1fe8622aeaf415f6df&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/FeverPAIN.v1.dsv?token=46657665725041494e2e7631:1546214400000:371c188d0e99ea1fe8622aeaf415f6df&language=sv))
 
 [Ideal Body Weight (IBW)](https://github.com/gdl-lang/common-clinical-models/wiki/Public-guideline-library#ideal-body-weight-ibw) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/IBW.v1.dsv?token=4942572e7631:1546300799000:9546ca74e9e710d599008c55763d8ef9&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/IBW.v1.dsv?token=4942572e7631:1546300799000:9546ca74e9e710d599008c55763d8ef9&language=sv))
 
@@ -370,6 +374,8 @@ _Select a medical specialty below to view the available apps._
 [Injury Severity Score (ISS)](https://github.com/gdl-lang/common-clinical-models/wiki/Public-guideline-library#injury-severity-score-iss) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/ISS.v1.dsv?token=4953532e7631:1546300799000:2c055844543615831795d634d86099ed&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/ISS.v1.dsv?token=4953532e7631:1546300799000:2c055844543615831795d634d86099ed&language=sv))
 
 [Revised Trauma Score (RTS)](https://github.com/gdl-lang/common-clinical-models/wiki/Public-Guideline-Library#revised-trauma-score-rts) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/RTS.v1.dsv?token=5254532e7631:1546214400000:87554b77b06e336d7acc287892affa47&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/RTS.v1.dsv?token=5254532e7631:1546214400000:87554b77b06e336d7acc287892affa47&language=sv))
+
+[Simplified Motor Score (SMS)](https://github.com/gdl-lang/common-clinical-models/wiki/Public-Guideline-Library#simplified-motor-score-sms) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/SMS.v1.dsv?token=534d532e7631:1546214400000:a094d021f1546ab1d64e481601c44eaf&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/SMS.v1.dsv?token=534d532e7631:1546214400000:a094d021f1546ab1d64e481601c44eaf&language=sv))
 
 [Trauma Associated Severe Hemorrhage (TASH)](https://github.com/gdl-lang/common-clinical-models/wiki/Public-Guideline-Library#trauma-associated-severe-hemorrhage-tash) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/TASH.v1.dsv?token=544153482e7631:1546300799000:562a198b04b4d001211cf50c145b2fe3&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/TASH.v1.dsv?token=544153482e7631:1546300799000:562a198b04b4d001211cf50c145b2fe3&language=sv))
 
