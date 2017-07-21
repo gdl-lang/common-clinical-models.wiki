@@ -4,7 +4,7 @@ This page contains detailed information about the clinical decision support (CDS
 
 Please note that the apps have been published for **demonstration purposes** only and should **NOT** be used to make medical decisions in their current state. 
 
-### *Published Apps: 120*
+### *Published Apps: 122*
 ----------
 ### <b>Categories by specialty</b>
 _Select a medical specialty below to view the available apps._
@@ -861,6 +861,16 @@ _Select a medical specialty below to view the available apps._
 #### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/STRONGkids.v1.dsv?token=5354524f4e476b6964732e7631:1546214400000:10b69bfff0b6fc85d7b4a3c4f6120fc3&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/STRONGkids.v1.dsv?token=5354524f4e476b6964732e7631:1546214400000:10b69bfff0b6fc85d7b4a3c4f6120fc3&language=sv))
 ----------
 # Primary care
+### <b>ACR EULAR Gout</b>
+#### Description
+- The ACR EULAR Gout Classification Criteria provides a formal diagnostic criteria for gout.
+
+#### Archetype dependencies
+- openEHR-EHR-OBSERVATION.acr_eular_gout_classification.v1 (NEW)
+- openEHR-EHR-EVALUATION.acr_eular_gout_assessment.v1 (NEW)
+
+#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/ACR_EULAR_Gout.v1.dsv?token=4143525f45554c41525f476f75742e7631:1546214400000:289da41d3ef45ac6d5b1c2cbd9525942&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/ACR_EULAR_Gout.v1.dsv?token=4143525f45554c41525f476f75742e7631:1546214400000:289da41d3ef45ac6d5b1c2cbd9525942&language=sv))
+----------
 ### <b>ASSIGN Score</b>
 #### Description
 - The ASSIGN score was developed in 2006 at the University of Dundee, Scotland based on the SIGN (Scottish Intercollegiate Guidelines Network) method of ascertaining cardiovascular risk estimation. The term ASSIGN is derived from "ASSessing cardiovascular risk using SIGN" guidelines.
@@ -1322,6 +1332,16 @@ ABC score was the simplest and the quickest, but least accurate (13.1%), in an e
 - openEHR-EHR-OBSERVATION.pulse.v1 (openEHR CKM)
 
 #### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/ABC_massive_transfusion.v1.dsv?token=4142435f6d6173736976655f7472616e73667573696f6e2e7631:1546300799000:f116ac3223887878f943dbf44215e021&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/ABC_massive_transfusion.v1.dsv?token=4142435f6d6173736976655f7472616e73667573696f6e2e7631:1546300799000:f116ac3223887878f943dbf44215e021&language=sv))
+----------
+### <b>Canadian C-Spine Rule</b> (CCR)
+#### Description
+- The Canadian C-spine Rule (CCR) helps to safely rule out CSI (Cervical spine injury) in trauma patients who are in a stable and alert condition without needing to resort to taking radiographic images.
+
+#### Archetype dependency
+- openEHR-EHR-OBSERVATION.canadian_c_spine_rule.v1 (NEW)
+- openEHR-EHR-EVALUATION.canadian_c_spine_assessment.v1 (NEW)
+
+#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/CCR.v1.dsv?token=4343522e7631:1546214400000:c33b42d0ee6ed44e3fa721456777c20a&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/CCR.v1.dsv?token=4343522e7631:1546214400000:c33b42d0ee6ed44e3fa721456777c20a&language=sv))
 ----------
 ### <b>Injury Severity Score</b> (ISS)
 #### Description
