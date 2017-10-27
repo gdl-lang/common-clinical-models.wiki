@@ -4,7 +4,7 @@ This page contains detailed information about the clinical decision support (CDS
 
 Please note that the apps have been published for **demonstration purposes** only and should **NOT** be used to make medical decisions in their current state. 
 
-### *Published Apps: 122*
+### *Published Apps: 129*
 ----------
 ### <b>Categories by specialty</b>
 _Select a medical specialty below to view the available apps._
@@ -129,7 +129,7 @@ _Select a medical specialty below to view the available apps._
 
 #### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/EHMRG.v1.dsv?token=45484d52472e7631:1546300799000:65f74b004f33f0dab7df793de414ac1f&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/EHMRG.v1.dsv?token=45484d52472e7631:1546300799000:65f74b004f33f0dab7df793de414ac1f&language=sv))
 ----------
-### <b>Emergency Department Assessment of Chest Pain Score (EDACS-ADP)</b>
+### <b>Emergency Department Assessment of Chest Pain Score</b> (EDACS-ADP)
 #### Description
 - Emergency Department Assessment of Chest Pain Score (EDACS) provides a method to identify patients with a low risk of a major cardiac adverse event.
 
@@ -902,7 +902,7 @@ _Select a medical specialty below to view the available apps._
 
 #### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/Lansky_play_performance.v1.dsv?token=4c616e736b795f706c61795f706572666f726d616e63652e7631:1509667200000:920d209b536f3f4b7d25aff952a1e8bf&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/Lansky_play_performance.v1.dsv?token=4c616e736b795f706c61795f706572666f726d616e63652e7631:1509667200000:920d209b536f3f4b7d25aff952a1e8bf&language=sv))
 ----------
-### <b>Pediatric Crohn's Disease Activity Index (PCDAI)</b> 
+### <b>Pediatric Crohn's Disease Activity Index</b> (PCDAI)
 #### Description
 - The Pediatric Crohn's Disease Activity Index helps to assess the severity of Crohn’s disease in pediatric patients.
 
