@@ -115,6 +115,16 @@ _Select a medical specialty below to view the available apps._
 
 #### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/Duke_Criteria.v1.dsv?token=44756b655f43726974657269612e7631:1546300799000:7638e586b6b57e5eae6b321ff41ee0cc&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/Duke_Criteria.v1.dsv?token=44756b655f43726974657269612e7631:1546300799000:7638e586b6b57e5eae6b321ff41ee0cc&language=sv))
 ----------
+### <b>Emergency Department Assessment of Chest Pain Score</b> (EDACS-ADP)
+#### Description
+- Emergency Department Assessment of Chest Pain Score (EDACS) provides a method to identify patients with a low risk of a major cardiac adverse event.
+
+#### Archetype dependencies
+- openEHR-EHR-OBSERVATION.emergency_department_assessment_of_chest_pain_score.v1 (NEW)
+- openEHR-EHR-EVALUATION.edacs_adp_evaluation.v1 (NEW)
+
+#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/EDACS-ADP.v1.dsv?token=45444143532d4144502e7631:1509667200000:23a1ba43a521067b49a15ae2cc98adcc&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/EDACS-ADP.v1.dsv?token=45444143532d4144502e7631:1509667200000:23a1ba43a521067b49a15ae2cc98adcc&language=sv))
+----------
 ### <b>Emergency Heart Failure Mortality Risk Grade</b> (EHMRG)
 #### Description
 - The Emergency Heart Failure Mortality Risk Grade (EHMRG) provides a 7 day estimate of mortality among emergency CHF (Congestive Heart Failure) patients.
@@ -128,16 +138,6 @@ _Select a medical specialty below to view the available apps._
 - openEHR-EHR-OBSERVATION.pulse.v1 (openEHR CKM)
 
 #### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/EHMRG.v1.dsv?token=45484d52472e7631:1546300799000:65f74b004f33f0dab7df793de414ac1f&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/EHMRG.v1.dsv?token=45484d52472e7631:1546300799000:65f74b004f33f0dab7df793de414ac1f&language=sv))
-----------
-### <b>Emergency Department Assessment of Chest Pain Score</b> (EDACS-ADP)
-#### Description
-- Emergency Department Assessment of Chest Pain Score (EDACS) provides a method to identify patients with a low risk of a major cardiac adverse event.
-
-#### Archetype dependencies
-- openEHR-EHR-OBSERVATION.emergency_department_assessment_of_chest_pain_score.v1 (NEW)
-- openEHR-EHR-EVALUATION.edacs_adp_evaluation.v1 (NEW)
-
-#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/EDACS-ADP.v1.dsv?token=45444143532d4144502e7631:1509667200000:23a1ba43a521067b49a15ae2cc98adcc&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/EDACS-ADP.v1.dsv?token=45444143532d4144502e7631:1509667200000:23a1ba43a521067b49a15ae2cc98adcc&language=sv))
 ----------
 ### <b>Framingham CHD Risk Score</b>
 #### Description
