@@ -152,19 +152,6 @@ _Select a medical specialty below to view the available apps._
 
 #### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/Framingham_CHD.v1.dsv?token=4672616d696e6768616d5f4348442e7631:1546214400000:fb7544bdf96baf219378f3373e769dd7&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/Framingham_CHD.v1.dsv?token=4672616d696e6768616d5f4348442e7631:1546214400000:fb7544bdf96baf219378f3373e769dd7&language=sv))
 ----------
-### <b>Global Registry of Acute Coronary Events</b> (GRACE)
-#### Description
-- GRACE [Global Registry of Acute Coronary Events] acute coronary syndrome (ACS) risk estimates admission-6-month mortality for patients with ACS.
-
-#### Archetype dependencies
-- openEHR-EHR-OBSERVATION.basic_demographic.v1 (openEHR CKM)
-- openEHR-EHR-OBSERVATION.blood_pressure.v1 (openEHR CKM)
-- openEHR-EHR-OBSERVATION.grace_acs_risk.v1 (NEW)
-- openEHR-EHR-OBSERVATION.lab_test-urea_and_electrolytes.v1 (openEHR CKM)
-- openEHR-EHR-OBSERVATION.pulse.v1 (openEHR CKM)
-
-#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/GRACE_ACS.v1.dsv?token=47524143455f4143532e7631:1546300799000:ebbb03ddc8cbd8e5d171b5b44b969647&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/GRACE_ACS.v1.dsv?token=47524143455f4143532e7631:1546300799000:ebbb03ddc8cbd8e5d171b5b44b969647&language=sv))
-----------
 ### <b>Get With The Guidelines in Heart Failure Risk Score</b> (GWTG-HF)
 #### Description
 - The GWTG-HF (Get With The Guidelines in Heart failure) Risk Score estimates risk among heart failure patients using routinely collected clinical data.
@@ -177,6 +164,19 @@ _Select a medical specialty below to view the available apps._
 - openEHR-EHR-OBSERVATION.pulse.v1 (openEHR CKM)
 
 #### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/GWTG_HF.v1.dsv?token=475754475f48462e7631:1546300799000:fe09135a1fed361f1d841bc9dbead57d&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/GWTG_HF.v1.dsv?token=475754475f48462e7631:1546300799000:fe09135a1fed361f1d841bc9dbead57d&language=sv))
+----------
+### <b>Global Registry of Acute Coronary Events</b> (GRACE)
+#### Description
+- GRACE [Global Registry of Acute Coronary Events] acute coronary syndrome (ACS) risk estimates admission-6-month mortality for patients with ACS.
+
+#### Archetype dependencies
+- openEHR-EHR-OBSERVATION.basic_demographic.v1 (openEHR CKM)
+- openEHR-EHR-OBSERVATION.blood_pressure.v1 (openEHR CKM)
+- openEHR-EHR-OBSERVATION.grace_acs_risk.v1 (NEW)
+- openEHR-EHR-OBSERVATION.lab_test-urea_and_electrolytes.v1 (openEHR CKM)
+- openEHR-EHR-OBSERVATION.pulse.v1 (openEHR CKM)
+
+#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/GRACE_ACS.v1.dsv?token=47524143455f4143532e7631:1546300799000:ebbb03ddc8cbd8e5d171b5b44b969647&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/GRACE_ACS.v1.dsv?token=47524143455f4143532e7631:1546300799000:ebbb03ddc8cbd8e5d171b5b44b969647&language=sv))
 ----------
 ### <b>HAS-BLED Bleeding Risk Score</b> (HAS-BLED)
 #### Description
