@@ -129,6 +129,16 @@ _Select a medical specialty below to view the available apps._
 
 #### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/EHMRG.v1.dsv?token=45484d52472e7631:1546300799000:65f74b004f33f0dab7df793de414ac1f&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/EHMRG.v1.dsv?token=45484d52472e7631:1546300799000:65f74b004f33f0dab7df793de414ac1f&language=sv))
 ----------
+### <b>Emergency Department Assessment of Chest Pain Score (EDACS-ADP)</b>
+#### Description
+- Emergency Department Assessment of Chest Pain Score (EDACS) provides a method to identify patients with a low risk of a major cardiac adverse event.
+
+#### Archetype dependencies
+- openEHR-EHR-OBSERVATION.emergency_department_assessment_of_chest_pain_score.v1 (NEW)
+- openEHR-EHR-EVALUATION.edacs_adp_evaluation.v1 (NEW)
+
+#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/EDACS-ADP.v1.dsv?token=45444143532d4144502e7631:1509667200000:23a1ba43a521067b49a15ae2cc98adcc&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/EDACS-ADP.v1.dsv?token=45444143532d4144502e7631:1509667200000:23a1ba43a521067b49a15ae2cc98adcc&language=sv))
+----------
 ### <b>Framingham CHD Risk Score</b>
 #### Description
 - The Framingham CHD (Coronary Artery Disease)  Risk Score estimates the risk of heart attack in 10 years.
@@ -882,6 +892,29 @@ _Select a medical specialty below to view the available apps._
 
 #### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/Height_potential.v1.dsv?4865696768745f706f74656e7469616c2e7631:1546214400000:413bc1fc35aa5d6530dd61022356f66a&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/Height_potential.v1.dsv?4865696768745f706f74656e7469616c2e7631:1546214400000:413bc1fc35aa5d6530dd61022356f66a&language=sv))
 ----------
+### <b>Lansky Play-Performance Scale</b> 
+#### Description
+- The Lansky Play-Performance Scale for Pediatric Functional Status captures a parental assessment of their child's ability and response to treatment.
+
+#### Archetype dependencies
+- openEHR-EHR-OBSERVATION.pediatric_functional_status_lansky_play_performance.v1 (NEW)
+- openEHR-EHR-EVALUATION.lansky_play_performance_scale_assessment.v1 (NEW)
+
+#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/Lansky_play_performance.v1.dsv?token=4c616e736b795f706c61795f706572666f726d616e63652e7631:1509667200000:920d209b536f3f4b7d25aff952a1e8bf&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/Lansky_play_performance.v1.dsv?token=4c616e736b795f706c61795f706572666f726d616e63652e7631:1509667200000:920d209b536f3f4b7d25aff952a1e8bf&language=sv))
+----------
+### <b>Pediatric Crohn's Disease Activity Index (PCDAI)</b> 
+#### Description
+- The Pediatric Crohn's Disease Activity Index helps to assess the severity of Crohn’s disease in pediatric patients.
+
+#### Archetype dependencies
+- openEHR-EHR-OBSERVATION.basic_demographic.v1 (NEW)
+- openEHR-EHR-OBSERVATION.lab_test-full_blood_count.v1 (openEHR)
+- openEHR-EHR-OBSERVATION.lab_test-serum_albumin.v1 (openEHR)
+- openEHR-EHR-OBSERVATION.pediatric_crohns_activity_index_score.v1 (NEW)
+- openEHR-EHR-EVALUATION.pcdai_assessment.v1 (NEW)
+
+#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/PCDAI.v1.dsv?token=50434441492e7631:1509667200000:cb906cf442ba2f61910fbd7868dbbad4&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/PCDAI.v1.dsv?token=50434441492e7631:1509667200000:cb906cf442ba2f61910fbd7868dbbad4&language=sv))
+----------
 ### <b>STRONGkids Nutritional Risk Screening</b>
 #### Description
 - The STRONGkids form is a nutritional screening tool for hospitalized children, designed to find children in need of nutrition support. This simple form generates a total score, along with an assessment of risk and recommendations on intervention and follow-up.
@@ -972,6 +1005,16 @@ _Select a medical specialty below to view the available apps._
 
 
 #### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/DLCN.v1.dsv?token=444c434e2e7631:1546214400000:aa6a6de9664be5a3f1251ed978376fe3&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/DLCN.v1.dsv?token=444c434e2e7631:1546214400000:aa6a6de9664be5a3f1251ed978376fe3&language=sv))
+----------
+### <b>Electronic Frailty Index (eFI)</b>
+#### Description
+- The Electronic Frailty Index: (eFI) helps to provide a prediction of adverse outcomes for older patients within a primary care setting helping to plan management.
+
+#### Archetype dependency
+- openEHR-EHR-OBSERVATION.electronic_frailty_index.v1 (NEW)
+- openEHR-EHR-EVALUATION.electronic_frailty_index_assessment.v1 (NEW)
+
+#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/Electronic_Frailty_Index.v1.dsv?token=456c656374726f6e69635f467261696c74795f496e6465782e7631:1509667200000:f6f286e96c4b4d225501fa0dc0d9a545&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/Electronic_Frailty_Index.v1.dsv?token=456c656374726f6e69635f467261696c74795f496e6465782e7631:1509667200000:f6f286e96c4b4d225501fa0dc0d9a545&language=sv))
 ----------
 ### <b>Epworth Sleepiness Scale</b>
 #### Description
