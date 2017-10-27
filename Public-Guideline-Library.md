@@ -773,6 +773,38 @@ _Select a medical specialty below to view the available apps._
 
 #### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/ECOG_performance_status.v1.dsv?token=45434f475f706572666f726d616e63655f7374617475732e7631:1546214400000:bfbd0ac863c760bb7bbeb2e06d771bbb&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/ECOG_performance_status.v1.dsv?token=45434f475f706572666f726d616e63655f7374617475732e7631:1546214400000:bfbd0ac863c760bb7bbeb2e06d771bbb&language=sv))
 ----------
+### <b>Fuhrman Nuclear Grade for Clear Cell Renal Cell Carcinoma</b>
+#### Description
+- The Fuhrman Nuclear Grade for Clear Cell Renal Cell Carcinoma (ccRCC) tool uses the physical appearance of cells in renal tissue to provide a prognostic assessment of tumour cells.
+
+#### Archetype dependencies
+- openEHR-EHR-OBSERVATION.fuhrman_nuclear_grade_for_cc_renal_cell_carcinoma.v1 (NEW)
+- openEHR-EHR-EVALUATION.fuhrman_nuclear_grade_ccrcc_assessment.v1 (NEW)
+
+#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/Fuhrman_Nuclear_Grade_ccRCC.v1.dsv?token=467568726d616e5f4e75636c6561725f47726164655f63635243432e7631:1509667200000:e75abe9a64d9b7fea25252e516699b33&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/Fuhrman_Nuclear_Grade_ccRCC.v1.dsv?token=467568726d616e5f4e75636c6561725f47726164655f63635243432e7631:1509667200000:e75abe9a64d9b7fea25252e516699b33&language=sv))
+----------
+### <b>Gleason Score</b>
+#### Description
+- Provides prognostic information on prostate cancer based on microscopic tumor appearance.
+
+#### Archetype dependencies
+- openEHR-EHR-OBSERVATION.gleason_score_for_prostate_cancer.v1 (NEW)
+- openEHR-EHR-EVALUATION.gleason_assessment.v1 (NEW)
+
+#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/Gleason_score.v1.dsv?token=476c6561736f6e5f73636f72652e7631:1509667200000:a9e17b4794a8cb3eb7fe645042519a0f&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/Gleason_score.v1.dsv?token=476c6561736f6e5f73636f72652e7631:1509667200000:a9e17b4794a8cb3eb7fe645042519a0f&language=sv))
+----------
+### <b>SSIGN Score for Clear Cell Renal Cell Carcinoma</b>
+#### Description
+- The SSIGN score provides a prediction of the progression of clear cell renal cell carcinoma after radical nephrectomy.
+
+#### Archetype dependencies
+- openEHR-EHR-OBSERVATION.fuhrman_nuclear_grade_for_cc_renal_cell_carcinoma.v1 (NEW)
+- openEHR-EHR-OBSERVATION.ssign_cc_renal_cell_carcinoma.v1 (NEW)
+- openEHR-EHR-OBSERVATION.tnm_renal_cell_carcinoma_staging.v1 (NEW)
+- openEHR-EHR-EVALUATION.ssign_ccrcc_assessment.v1 (NEW)
+
+#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/SSIGN_ccRCC.v1.dsv?token=535349474e5f63635243432e7631:1509667200000:e42f3024fb3c81f8e3d12e8d6965500f&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/SSIGN_ccRCC.v1.dsv?token=535349474e5f63635243432e7631:1509667200000:e42f3024fb3c81f8e3d12e8d6965500f&language=sv))
+----------
 ### <b>TNM for Breast Cancer</b>
 #### Description
 - The American Joint Committee on Cancer (AJCC) TNM staging system reports on the severity of breast cancer based on tumor, lymph node and metastasis characteristics.
