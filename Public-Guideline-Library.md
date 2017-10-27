@@ -1012,6 +1012,16 @@ _Select a medical specialty below to view the available apps._
 
 #### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/ORT.v1.dsv?token=4f52542e7631:1546300799000:b6df2f8497823c7f0f3e658fbe736646&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/ORT.v1.dsv?token=4f52542e7631:1546300799000:b6df2f8497823c7f0f3e658fbe736646&language=sv))
 ----------
+### <b>ROME III for IBS</b> 
+#### Description
+- ROME III Diagnostic Criteria for Irritable Bowel Syndrome (IBS) is a tool that assesses criteria for the diagnosis of irritable bowel syndrome (IBS) within a 12 week period
+
+#### Archetype dependencies
+- openEHR-EHR-OBSERVATION.rome_iii_for_ibs.v1 (NEW)
+- openEHR-EHR-EVALUATION.rome_iii_for_ibs_assessment.v1 (NEW)
+
+#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/Rome_III_IBS.v1.dsv?token=526f6d655f4949495f4942532e7631:1509667200000:4a0ba72d1adafda930352668c02da01b&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/Rome_III_IBS.v1.dsv?token=526f6d655f4949495f4942532e7631:1509667200000:4a0ba72d1adafda930352668c02da01b&language=sv))
+----------
 ### <b>Stress and Crisis Inventory 93</b> (SCI-93)
 #### Description
 - The Stress and Crisis Inventory is used to measure symptoms related to autonomic dysfunction. The current assessments used in the model are only brief summaries - for full information, please review the references.
