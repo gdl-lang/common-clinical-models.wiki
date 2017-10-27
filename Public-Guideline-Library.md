@@ -365,15 +365,6 @@ _Select a medical specialty below to view the available apps._
 
 #### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/ETS.v1.dsv?token=4554532e7631:1546300799000:2e4d9699c5e3065ca65c8281b776341d&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/ETS.v1.dsv?token=4554532e7631:1546300799000:2e4d9699c5e3065ca65c8281b776341d&language=sv))
 ----------
-### <b>Glasgow Coma Scale</b> (GCS)
-#### Description
-- Fifteen point scale used to assess impairment of consciousness in response to defined stimuli.
-
-#### Archetype dependency
-- openEHR-EHR-OBSERVATION.glasgow_coma_scale.v1 (openEHR CKM)
-
-#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/GCS.v1.dsv?token=4743532e7631:1546300799000:a13f234ff0cce0b9b3bd2b619fd380f3&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/GCS.v1.dsv?token=4743532e7631:1546300799000:a13f234ff0cce0b9b3bd2b619fd380f3&language=sv))
-----------
 ### <b>Glasgow-Blatchford Bleeding Score</b> 
 #### Description
 - A risk-stratification system for patients with acute upper-gastrointestinal bleeding (UGIB), to discriminate between patients at high or low risk of dying or rebleeding. The score is calculated based on clinical and laboratory variables only. A score above 0 (zero) implies the patient is at high risk of needing clinical intervention (transfusion, endoscopy or surgery), and correlates well with length of hospital stay and number of units of blood transfused. GBS is more sensitive than clinical and complete Rockall scores for identifying high-risk patients with acute UGIB.
@@ -388,6 +379,15 @@ _Select a medical specialty below to view the available apps._
 - openEHR-EHR-OBSERVATION.pulse.v1 (openEHR CKM)
 
 #### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/Glasgow-Blatchford.v1.dsv?token=476c6173676f772d426c61746368666f72642e7631:1546300799000:98747d0da168fac52c59d913eee1aed2&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/Glasgow-Blatchford.v1.dsv?token=476c6173676f772d426c61746368666f72642e7631:1546300799000:98747d0da168fac52c59d913eee1aed2&language=sv))
+----------
+### <b>Glasgow Coma Scale</b> (GCS)
+#### Description
+- Fifteen point scale used to assess impairment of consciousness in response to defined stimuli.
+
+#### Archetype dependency
+- openEHR-EHR-OBSERVATION.glasgow_coma_scale.v1 (openEHR CKM)
+
+#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/GCS.v1.dsv?token=4743532e7631:1546300799000:a13f234ff0cce0b9b3bd2b619fd380f3&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/GCS.v1.dsv?token=4743532e7631:1546300799000:a13f234ff0cce0b9b3bd2b619fd380f3&language=sv))
 ----------
 ### <b>Pulmonary Embolism Severity Index</b> (PESI)
 #### Description
