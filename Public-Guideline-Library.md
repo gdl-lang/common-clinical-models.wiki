@@ -123,7 +123,7 @@ _Select a medical specialty below to view the available apps._
 - openEHR-EHR-OBSERVATION.emergency_department_assessment_of_chest_pain_score.v1 (NEW)
 - openEHR-EHR-EVALUATION.edacs_adp_evaluation.v1 (NEW)
 
-#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/EDACS-ADP.v1.dsv?token=45444143532d4144502e7631:1509667200000:23a1ba43a521067b49a15ae2cc98adcc&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/EDACS-ADP.v1.dsv?token=45444143532d4144502e7631:1509667200000:23a1ba43a521067b49a15ae2cc98adcc&language=sv))
+#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/EDACS-ADP.v1.dsv?token=45444143532d4144502e7631:1546214400000:85d545f3cc553e545770b065c06a3b91&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/EDACS-ADP.v1.dsv?token=45444143532d4144502e7631:1546214400000:85d545f3cc553e545770b065c06a3b91&language=sv))
 ----------
 ### <b>Emergency Heart Failure Mortality Risk Grade</b> (EHMRG)
 #### Description
@@ -791,7 +791,7 @@ _Select a medical specialty below to view the available apps._
 - openEHR-EHR-OBSERVATION.fuhrman_nuclear_grade_for_cc_renal_cell_carcinoma.v1 (NEW)
 - openEHR-EHR-EVALUATION.fuhrman_nuclear_grade_ccrcc_assessment.v1 (NEW)
 
-#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/Fuhrman_Nuclear_Grade_ccRCC.v1.dsv?token=467568726d616e5f4e75636c6561725f47726164655f63635243432e7631:1509667200000:e75abe9a64d9b7fea25252e516699b33&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/Fuhrman_Nuclear_Grade_ccRCC.v1.dsv?token=467568726d616e5f4e75636c6561725f47726164655f63635243432e7631:1509667200000:e75abe9a64d9b7fea25252e516699b33&language=sv))
+#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/Fuhrman_Nuclear_Grade_ccRCC.v1.dsv?token=467568726d616e5f4e75636c6561725f47726164655f63635243432e7631:1546214400000:0d6068133e09fb9b8f926a66d7eb103a&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/Fuhrman_Nuclear_Grade_ccRCC.v1.dsv?token=467568726d616e5f4e75636c6561725f47726164655f63635243432e7631:1546214400000:0d6068133e09fb9b8f926a66d7eb103a&language=sv))
 ----------
 ### <b>Gleason Score</b>
 #### Description
@@ -801,7 +801,7 @@ _Select a medical specialty below to view the available apps._
 - openEHR-EHR-OBSERVATION.gleason_score_for_prostate_cancer.v1 (NEW)
 - openEHR-EHR-EVALUATION.gleason_assessment.v1 (NEW)
 
-#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/Gleason_score.v1.dsv?token=476c6561736f6e5f73636f72652e7631:1509667200000:a9e17b4794a8cb3eb7fe645042519a0f&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/Gleason_score.v1.dsv?token=476c6561736f6e5f73636f72652e7631:1509667200000:a9e17b4794a8cb3eb7fe645042519a0f&language=sv))
+#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/Gleason_score.v1.dsv?token=476c6561736f6e5f73636f72652e7631:1546214400000:fa1179e548a277a24329aa838e3c3ab6&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/Gleason_score.v1.dsv?token=476c6561736f6e5f73636f72652e7631:1546214400000:fa1179e548a277a24329aa838e3c3ab6&language=sv))
 ----------
 ### <b>SSIGN Score for Clear Cell Renal Cell Carcinoma</b>
 #### Description
@@ -813,7 +813,7 @@ _Select a medical specialty below to view the available apps._
 - openEHR-EHR-OBSERVATION.tnm_renal_cell_carcinoma_staging.v1 (NEW)
 - openEHR-EHR-EVALUATION.ssign_ccrcc_assessment.v1 (NEW)
 
-#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/SSIGN_ccRCC.v1.dsv?token=535349474e5f63635243432e7631:1509667200000:e42f3024fb3c81f8e3d12e8d6965500f&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/SSIGN_ccRCC.v1.dsv?token=535349474e5f63635243432e7631:1509667200000:e42f3024fb3c81f8e3d12e8d6965500f&language=sv))
+#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/SSIGN_ccRCC.v1.dsv?token=535349474e5f63635243432e7631:1546214400000:f261885cf4310ac0e7666f38334047f0&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/SSIGN_ccRCC.v1.dsv?token=535349474e5f63635243432e7631:1546214400000:f261885cf4310ac0e7666f38334047f0&language=sv))
 ----------
 ### <b>TNM for Breast Cancer</b>
 #### Description
@@ -900,7 +900,7 @@ _Select a medical specialty below to view the available apps._
 - openEHR-EHR-OBSERVATION.pediatric_functional_status_lansky_play_performance.v1 (NEW)
 - openEHR-EHR-EVALUATION.lansky_play_performance_scale_assessment.v1 (NEW)
 
-#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/Lansky_play_performance.v1.dsv?token=4c616e736b795f706c61795f706572666f726d616e63652e7631:1509667200000:920d209b536f3f4b7d25aff952a1e8bf&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/Lansky_play_performance.v1.dsv?token=4c616e736b795f706c61795f706572666f726d616e63652e7631:1509667200000:920d209b536f3f4b7d25aff952a1e8bf&language=sv))
+#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/Lansky_play_performance.v1.dsv?token=4c616e736b795f706c61795f706572666f726d616e63652e7631:1546214400000:21f5079b4cbca702c79e33216f136108&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/Lansky_play_performance.v1.dsv?token=4c616e736b795f706c61795f706572666f726d616e63652e7631:1546214400000:21f5079b4cbca702c79e33216f136108&language=sv))
 ----------
 ### <b>Pediatric Crohn's Disease Activity Index</b> (PCDAI)
 #### Description
@@ -913,7 +913,7 @@ _Select a medical specialty below to view the available apps._
 - openEHR-EHR-OBSERVATION.pediatric_crohns_activity_index_score.v1 (NEW)
 - openEHR-EHR-EVALUATION.pcdai_assessment.v1 (NEW)
 
-#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/PCDAI.v1.dsv?token=50434441492e7631:1509667200000:cb906cf442ba2f61910fbd7868dbbad4&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/PCDAI.v1.dsv?token=50434441492e7631:1509667200000:cb906cf442ba2f61910fbd7868dbbad4&language=sv))
+#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/PCDAI.v1.dsv?token=50434441492e7631:1546214400000:4939eb558a4f03490cc8504024e43287&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/PCDAI.v1.dsv?token=50434441492e7631:1546214400000:4939eb558a4f03490cc8504024e43287&language=sv))
 ----------
 ### <b>STRONGkids Nutritional Risk Screening</b>
 #### Description
@@ -1014,7 +1014,7 @@ _Select a medical specialty below to view the available apps._
 - openEHR-EHR-OBSERVATION.electronic_frailty_index.v1 (NEW)
 - openEHR-EHR-EVALUATION.electronic_frailty_index_assessment.v1 (NEW)
 
-#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/Electronic_Frailty_Index.v1.dsv?token=456c656374726f6e69635f467261696c74795f496e6465782e7631:1509667200000:f6f286e96c4b4d225501fa0dc0d9a545&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/Electronic_Frailty_Index.v1.dsv?token=456c656374726f6e69635f467261696c74795f496e6465782e7631:1509667200000:f6f286e96c4b4d225501fa0dc0d9a545&language=sv))
+#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/Electronic_Frailty_Index.v1.dsv?token=456c656374726f6e69635f467261696c74795f496e6465782e7631:1510704000000:f40ecc698e421e10956468fa62bdfe23&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/Electronic_Frailty_Index.v1.dsv?token=456c656374726f6e69635f467261696c74795f496e6465782e7631:1510704000000:f40ecc698e421e10956468fa62bdfe23&language=sv))
 ----------
 ### <b>Epworth Sleepiness Scale</b>
 #### Description
@@ -1095,7 +1095,7 @@ _Select a medical specialty below to view the available apps._
 - openEHR-EHR-OBSERVATION.rome_iii_for_ibs.v1 (NEW)
 - openEHR-EHR-EVALUATION.rome_iii_for_ibs_assessment.v1 (NEW)
 
-#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/Rome_III_IBS.v1.dsv?token=526f6d655f4949495f4942532e7631:1509667200000:4a0ba72d1adafda930352668c02da01b&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/Rome_III_IBS.v1.dsv?token=526f6d655f4949495f4942532e7631:1509667200000:4a0ba72d1adafda930352668c02da01b&language=sv))
+#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/Rome_III_IBS.v1.dsv?token=526f6d655f4949495f4942532e7631:1546214400000:c4889eccdfed3cfad96c840a7589d159&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/Rome_III_IBS.v1.dsv?token=526f6d655f4949495f4942532e7631:1546214400000:c4889eccdfed3cfad96c840a7589d159&language=sv))
 ----------
 ### <b>Stress and Crisis Inventory 93</b> (SCI-93)
 #### Description
