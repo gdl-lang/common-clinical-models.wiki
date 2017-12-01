@@ -1014,7 +1014,7 @@ _Select a medical specialty below to view the available apps._
 - openEHR-EHR-OBSERVATION.electronic_frailty_index.v1 (NEW)
 - openEHR-EHR-EVALUATION.electronic_frailty_index_assessment.v1 (NEW)
 
-#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/Electronic_Frailty_Index.v1.dsv?token=456c656374726f6e69635f467261696c74795f496e6465782e7631:1510704000000:f40ecc698e421e10956468fa62bdfe23&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/Electronic_Frailty_Index.v1.dsv?token=456c656374726f6e69635f467261696c74795f496e6465782e7631:1510704000000:f40ecc698e421e10956468fa62bdfe23&language=sv))
+#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/Electronic_Frailty_Index.v1.dsv?token=456c656374726f6e69635f467261696c74795f496e6465782e7631:1512691200000:571c147373440b2b13965b2fb63654b5&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/Electronic_Frailty_Index.v1.dsv?token=456c656374726f6e69635f467261696c74795f496e6465782e7631:1512691200000:571c147373440b2b13965b2fb63654b5&language=sv))
 ----------
 ### <b>Epworth Sleepiness Scale</b>
 #### Description
