@@ -1303,7 +1303,7 @@ _Select a medical specialty below to view the available apps._
 - openEHR-EHR-OBSERVATION.raads_14_questionnaire.v1 (NEW)
 - openEHR-EHR-OBSERVATION.raads_14_assessment.v1 (NEW)
 
-#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/RAADS-14.v1.dsv?token=52414144532d31342e7631:1546214400000:1a20c0ba7125d1750fcc6f33093ccbe6&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/RAADS-14.v1.dsv?token=52414144532d31342e7631:1546214400000:1a20c0ba7125d1750fcc6f33093ccbe6&language=sv))
+#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/RAADS-14.v1.dsv?token=52414144532d31342e7631:1512691200000:b2cfdc5c7e848286438bb4407e5669a7&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/RAADS-14.v1.dsv?token=52414144532d31342e7631:1512691200000:b2cfdc5c7e848286438bb4407e5669a7&language=sv))
 ----------
 ### <b>Social Phobia Inventory</b> (SPIN)
 #### Description
