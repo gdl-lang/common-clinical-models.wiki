@@ -4,7 +4,7 @@ This page contains detailed information about the clinical decision support (CDS
 
 Please note that the apps have been published for **demonstration purposes** only and should **NOT** be used to make medical decisions in their current state. 
 
-### *Published Apps: 131*
+### *Published Apps: 133*
 ----------
 ### <b>Categories by specialty</b>
 _Select a medical specialty below to view the available apps._
