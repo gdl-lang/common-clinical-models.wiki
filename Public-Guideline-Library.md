@@ -915,16 +915,6 @@ _Select a medical specialty below to view the available apps._
 
 #### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/PCDAI.v1.dsv?token=50434441492e7631:1546214400000:4939eb558a4f03490cc8504024e43287&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/PCDAI.v1.dsv?token=50434441492e7631:1546214400000:4939eb558a4f03490cc8504024e43287&language=sv))
 ----------
-### <b>STRONGkids Nutritional Risk Screening</b>
-#### Description
-- The STRONGkids form is a nutritional screening tool for hospitalized children, designed to find children in need of nutrition support. This simple form generates a total score, along with an assessment of risk and recommendations on intervention and follow-up.
-
-#### Archetype dependencies
-- openEHR-EHR-OBSERVATION.strongkids.v1 (NEW)
-- openEHR-EHR-EVALUATION.strongkids.v1 (NEW)
-
-#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/STRONGkids.v1.dsv?token=5354524f4e476b6964732e7631:1546214400000:10b69bfff0b6fc85d7b4a3c4f6120fc3&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/STRONGkids.v1.dsv?token=5354524f4e476b6964732e7631:1546214400000:10b69bfff0b6fc85d7b4a3c4f6120fc3&language=sv))
-----------
 ### <b>Pediatric Early Warning Score</b> (PEWS)
 #### Description
 - Pediatric Early Warning Score (PEWS) is an objective method for early identification of pediatric patients at risk of clinical deterioration. 
@@ -944,6 +934,16 @@ _Select a medical specialty below to view the available apps._
 - openEHR-EHR-EVALUATION.pediatric_glasgow_coma_scale_evaluation.v1 (NEW)
 
 #### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/pGCS.v1.dsv?token=704743532e7631:1512864000000:240a94cb45d01ef417c640cd7c00a8e0&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/pGCS.v1.dsv?token=704743532e7631:1512864000000:240a94cb45d01ef417c640cd7c00a8e0&language=sv))
+----------
+### <b>STRONGkids Nutritional Risk Screening</b>
+#### Description
+- The STRONGkids form is a nutritional screening tool for hospitalized children, designed to find children in need of nutrition support. This simple form generates a total score, along with an assessment of risk and recommendations on intervention and follow-up.
+
+#### Archetype dependencies
+- openEHR-EHR-OBSERVATION.strongkids.v1 (NEW)
+- openEHR-EHR-EVALUATION.strongkids.v1 (NEW)
+
+#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/STRONGkids.v1.dsv?token=5354524f4e476b6964732e7631:1546214400000:10b69bfff0b6fc85d7b4a3c4f6120fc3&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/STRONGkids.v1.dsv?token=5354524f4e476b6964732e7631:1546214400000:10b69bfff0b6fc85d7b4a3c4f6120fc3&language=sv))
 ----------
 # Primary care
 ### <b>ACR EULAR Gout</b>
