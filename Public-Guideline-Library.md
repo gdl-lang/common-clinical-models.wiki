@@ -4,7 +4,7 @@ This page contains detailed information about the clinical decision support (CDS
 
 Please note that the apps have been published for **demonstration purposes** only and should **NOT** be used to make medical decisions in their current state. 
 
-### *Published Apps: 133*
+### *Published Apps: 134*
 ----------
 ### <b>Categories by specialty</b>
 _Select a medical specialty below to view the available apps._
@@ -448,6 +448,20 @@ _Select a medical specialty below to view the available apps._
 - openEHR-EHR-EVALUATION.san_francisco_syncope_rule.v1 (NEW)
 
 #### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/SFSR.v1.dsv?token=534653522e7631:1546300799000:b2246461662589744ce62b5b2e83ef51&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/SFSR.v1.dsv?token=534653522e7631:1546300799000:b2246461662589744ce62b5b2e83ef51&language=sv))
+----------
+### <b>Simplified Pulmonary Embolism Severity Index</b> (sPESI)
+#### Description
+- The Simplified Pulmonary Embolism Severity Index predicts 30-day outcome of patients with pulmonary embolism.
+
+#### Archetype dependencies
+- openEHR-EHR-OBSERVATION.basic_demographic.v1 (NEW)
+- openEHR-EHR-OBSERVATION.blood.pressure.v1 (openEHR CKM)
+- openEHR-EHR-OBSERVATION.lab_test-blood_gases.v1 (openEHR CKM)
+- openEHR-EHR-OBSERVATION.pulse.v1 (openEHR CKM)
+- openEHR-EHR-OBSERVATION.simplified_pesi.v1 (NEW)
+- openEHR-EHR-EVALUATION.simplified_pesi_assessment.v1 (NEW)
+
+#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/sPESI.v1.dsv?token=73504553492e7631:1512864000000:b1c80481cb8b1b923c7c0496334a07c7&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/sPESI.v1.dsv?token=73504553492e7631:1512864000000:b1c80481cb8b1b923c7c0496334a07c7&language=sv))
 ----------
 ### <b>Vancouver Chest Pain Rule</b> (VCPR)
 #### Description
