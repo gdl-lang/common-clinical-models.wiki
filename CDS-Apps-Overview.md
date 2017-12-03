@@ -271,6 +271,8 @@ _Select a medical specialty below to view the available apps._
 
 * [Pediatric Early Warning Score (PEWS)](https://github.com/gdl-lang/common-clinical-models/wiki/Public-Guideline-Library#pediatric-early-warning-score-pews) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/PEWS.v1.dsv?token=504557532e7631:1546214400000:9e3dee156fe0fbb549d833f100d055fa&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/PEWS.v1.dsv?token=504557532e7631:1546214400000:9e3dee156fe0fbb549d833f100d055fa&language=sv))
 
+* [Pediatric Glasgow Coma Scale (pGCS)](https://github.com/gdl-lang/common-clinical-models/wiki/Public-Guideline-Library#pediatric-glasgow-coma-scale-pgcs) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/pGCS.v1.dsv?token=704743532e7631:1512864000000:240a94cb45d01ef417c640cd7c00a8e0&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/pGCS.v1.dsv?token=704743532e7631:1512864000000:240a94cb45d01ef417c640cd7c00a8e0&language=sv))
+
 * [STRONGkids Nutritional Risk Screening](https://github.com/gdl-lang/common-clinical-models/wiki/Public-Guideline-Library#strongkids-nutritional-risk-screening) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/STRONGkids.v1.dsv?token=5354524f4e476b6964732e7631:1546214400000:10b69bfff0b6fc85d7b4a3c4f6120fc3&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/STRONGkids.v1.dsv?token=5354524f4e476b6964732e7631:1546214400000:10b69bfff0b6fc85d7b4a3c4f6120fc3&language=sv))
 ----------
 
