@@ -925,6 +925,16 @@ _Select a medical specialty below to view the available apps._
 
 #### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/STRONGkids.v1.dsv?token=5354524f4e476b6964732e7631:1546214400000:10b69bfff0b6fc85d7b4a3c4f6120fc3&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/STRONGkids.v1.dsv?token=5354524f4e476b6964732e7631:1546214400000:10b69bfff0b6fc85d7b4a3c4f6120fc3&language=sv))
 ----------
+### <b>Pediatric Early Warning Score</b> (PEWS)
+#### Description
+- Pediatric Early Warning Score (PEWS) is an objective method for early identification of pediatric patients at risk of clinical deterioration. 
+
+#### Archetype dependencies
+- openEHR-EHR-OBSERVATION.PEWS.v1 (NEW)
+- openEHR-EHR-EVALUATION.PEWS.assessment.v1 (NEW)
+
+#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/PEWS.v1.dsv?token=504557532e7631:1546214400000:9e3dee156fe0fbb549d833f100d055fa&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/PEWS.v1.dsv?token=504557532e7631:1546214400000:9e3dee156fe0fbb549d833f100d055fa&language=sv))
+----------
 # Primary care
 ### <b>ACR EULAR Gout</b>
 #### Description
