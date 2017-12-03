@@ -238,6 +238,15 @@ _Select a medical specialty below to view the available apps._
 
 #### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/Padua.v1.dsv?token=50616475612e7631:1546300799000:73fa8e5049530503432d7635ccbecafa&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/Padua.v1.dsv?token=50616475612e7631:1546300799000:73fa8e5049530503432d7635ccbecafa&language=sv))
 ----------
+### <b>Rated Perceived Exertion Scale</b>
+#### Description
+- Rated Perceived Exertion (RPE) Scale helps to assess exercise intensity.
+
+#### Archetype dependencies
+- openEHR-EHR-OBSERVATION.rated_perceived_exertion_scale.v1 (NEW)
+
+#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/RPE_scale.v1.dsv?token=5250455f7363616c652e7631:1546214400000:69895eefddbf890422ea296ca02e6724&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/RPE_scale.v1.dsv?token=5250455f7363616c652e7631:1546214400000:69895eefddbf890422ea296ca02e6724&language=sv))
+----------
 ### <b>TIMI Risk Index (TRI)</b>
 #### Description
 - The thrombolysis in myocardial infarction risk index: TIMI Risk Index (TRI) is a simple bedside score that predicts 30-day mortality in ST-elevation myocardial infarction (STEMI) patients. The index provides a mortality estimate in patients with ACS (Acute Coronary Syndrome) using only blood pressure, heart rate, and age. For specific risk rates, please see the detailed description.
