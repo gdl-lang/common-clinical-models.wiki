@@ -935,6 +935,16 @@ _Select a medical specialty below to view the available apps._
 
 #### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/PEWS.v1.dsv?token=504557532e7631:1546214400000:9e3dee156fe0fbb549d833f100d055fa&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/PEWS.v1.dsv?token=504557532e7631:1546214400000:9e3dee156fe0fbb549d833f100d055fa&language=sv))
 ----------
+### <b>Pediatric Glasgow Coma Scale</b> (PEWS)
+#### Description
+- The Pediatric Glasgow Coma Scale (pGCS) helps to evaluate the current mental state of pediatric patients.
+
+#### Archetype dependencies
+- openEHR-EHR-OBSERVATION.pediatric_glasgow_coma_scale.v1 (NEW)
+- openEHR-EHR-EVALUATION.pediatric_glasgow_coma_scale_evaluation.v1 (NEW)
+
+#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/pGCS.v1.dsv?token=704743532e7631:1512864000000:240a94cb45d01ef417c640cd7c00a8e0&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/pGCS.v1.dsv?token=704743532e7631:1512864000000:240a94cb45d01ef417c640cd7c00a8e0&language=sv))
+----------
 # Primary care
 ### <b>ACR EULAR Gout</b>
 #### Description
