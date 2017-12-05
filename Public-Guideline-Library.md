@@ -936,7 +936,7 @@ _Select a medical specialty below to view the available apps._
 - openEHR-EHR-OBSERVATION.pediatric_crohns_activity_index_score.v1 (NEW)
 - openEHR-EHR-EVALUATION.pcdai_assessment.v1 (NEW)
 
-#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/PCDAI.v1.dsv?token=50434441492e7631:1546214400000:4939eb558a4f03490cc8504024e43287&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/PCDAI.v1.dsv?token=50434441492e7631:1546214400000:4939eb558a4f03490cc8504024e43287&language=sv))
+#### Launch ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/PCDAI.v1.dsv?token=50434441492e7631:1546214400000:4939eb558a4f03490cc8504024e43287&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/PCDAI.v1.dsv?token=50434441492e7631:1546214400000:4939eb558a4f03490cc8504024e43287&language=sv))
 ----------
 ### <b>Pediatric Early Warning Score</b> (PEWS)
 #### Description
