@@ -400,33 +400,6 @@ _Select a medical specialty below to view the available apps._
 
 #### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/GCS.v1.dsv?token=4743532e7631:1546300799000:a13f234ff0cce0b9b3bd2b619fd380f3&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/GCS.v1.dsv?token=4743532e7631:1546300799000:a13f234ff0cce0b9b3bd2b619fd380f3&language=sv))
 ----------
-### <b>HEART Score</b> 
-#### Description
-- HEART Score for MACE provides a 6-week prediction of the risk of having an adverse major cardiac event.
-
-#### Archetype dependency
-- openEHR-EHR-OBSERVATION.basic_demographic.v1 (NEW)
-- openEHR-EHR-OBSERVATION.heart_score_for_mace.v1 (NEW)
-- openEHR-EHR-EVALUATION.heart_score_for_mace_assessment.v1 (NEW)
-
-#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/HEART_Score.v1.dsv?token=48454152545f53636f72652e7631:1514073600000:86116c98d3cedb430812142c07a3a981&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/HEART_Score.v1.dsv?token=48454152545f53636f72652e7631:1514073600000:86116c98d3cedb430812142c07a3a981&language=sv))
-----------
-### <b>Pulmonary Embolism Severity Index</b> (PESI)
-#### Description
-- Pulmonary embolism severity index (PESI) is a risk-scoring system used to predict the 30-day outcome (mortality and long-term morbidity) in individuals with pulmonary embolism (PE) using 11 non-laboratory based characteristics; including 2 demographic (age, male sex), 3 comorbid (cancer, heart failure, chronic lung disease) and 6 clinical (pulse ⩾ 110/min, systolic blood pressure < 100 mmHg, respiratory rate ⩾ 30/min, temperature < 36°C, altered mental status [disorientation, lethargy, stupor, or coma], arterial oxygen saturation < 90%). Points are assigned based on the presence of each characteristic and the sum of the 11 points assigned is used to categorize patients into risk classes: class I (score 0 - 65) is very low risk, class II (66 - 85) is low risk, class III (86 - 105) is intermediate risk, class IV (106 - 125) is high risk and class V (> 125) is very high risk. These classes correspond to 30-day mortality of 0.0-1.6%, 1.7-3.5%, 3.2-7.1%, 4.0-11.4% and 10.0-24.5% respectively. PESI has been internally and externally validated as having high sensitivity for predicting mortality and reliably identifies patients with PE who are at low risk of death and who are potential candidates for outpatient care.
-
-#### Archetype dependencies
-- openEHR-EHR-OBSERVATION.basic_demographic.v1 (NEW)
-- openEHR-EHR-OBSERVATION.blood_pressure.v1 (openEHR CKM)
-- openEHR-EHR-OBSERVATION.body_temperature.v1 (openEHR CKM)
-- openEHR-EHR-OBSERVATION.history_prior_medical_diagnosis.v1 (NEW)
-- openEHR-EHR-OBSERVATION.indirect_oximetry.v1 (openEHR CKM)
-- openEHR-EHR-OBSERVATION.pulmonary_embolism_severity_index.v1 (NEW)
-- openEHR-EHR-OBSERVATION.pulse.v1 (openEHR CKM)
-- openEHR-EHR-OBSERVATION.respiration.v1 (openEHR)
-
-#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/PESI.v1.dsv?token=504553492e7631:1546214400000:df1d0b1265968fc16b16afb70e13c881&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/PESI.v1.dsv?token=504553492e7631:1546214400000:df1d0b1265968fc16b16afb70e13c881&language=sv))
-----------
 ### <b>Glasgow-Imrie Criteria</b> 
 #### Description
 - The Glasgow-Imrie Criteria for severity of acute pancreatitis provides an assessment of the severity of pancreatitis using eight laboratory values.
@@ -445,6 +418,17 @@ _Select a medical specialty below to view the available apps._
 
 #### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/Glasgow_imrie.v1.dsv?token=476c6173676f775f696d7269652e7631:1514073600000:56654e86e39f0a8f09f3867b07bbf430&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/Glasgow_imrie.v1.dsv?token=476c6173676f775f696d7269652e7631:1514073600000:56654e86e39f0a8f09f3867b07bbf430&language=sv))
 ----------
+### <b>HEART Score</b> 
+#### Description
+- HEART Score for MACE provides a 6-week prediction of the risk of having an adverse major cardiac event.
+
+#### Archetype dependency
+- openEHR-EHR-OBSERVATION.basic_demographic.v1 (NEW)
+- openEHR-EHR-OBSERVATION.heart_score_for_mace.v1 (NEW)
+- openEHR-EHR-EVALUATION.heart_score_for_mace_assessment.v1 (NEW)
+
+#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/HEART_Score.v1.dsv?token=48454152545f53636f72652e7631:1514073600000:86116c98d3cedb430812142c07a3a981&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/HEART_Score.v1.dsv?token=48454152545f53636f72652e7631:1514073600000:86116c98d3cedb430812142c07a3a981&language=sv))
+----------
 ### <b>Pittsburgh Knee Rules</b> 
 #### Description
 - The Pittsburgh Knee Rules provides a method to exclude knee x-rays for patients whom haven't had prior knee surgery or emergency department evaluation, with an acute knee injury in the past 7 days.
@@ -455,6 +439,22 @@ _Select a medical specialty below to view the available apps._
 - openEHR-EHR-EVALUATION.pittsburgh_knee_assessment.v1 (NEW)
 
 #### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/Pittsburgh_knee_rules.v1.dsv?token=506974747362757267685f6b6e65655f72756c65732e7631:1514073600000:6adbf717db0e89691c10344724fca9c7&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/Pittsburgh_knee_rules.v1.dsv?token=506974747362757267685f6b6e65655f72756c65732e7631:1514073600000:6adbf717db0e89691c10344724fca9c7&language=sv))
+----------
+### <b>Pulmonary Embolism Severity Index</b> (PESI)
+#### Description
+- Pulmonary embolism severity index (PESI) is a risk-scoring system used to predict the 30-day outcome (mortality and long-term morbidity) in individuals with pulmonary embolism (PE) using 11 non-laboratory based characteristics; including 2 demographic (age, male sex), 3 comorbid (cancer, heart failure, chronic lung disease) and 6 clinical (pulse ⩾ 110/min, systolic blood pressure < 100 mmHg, respiratory rate ⩾ 30/min, temperature < 36°C, altered mental status [disorientation, lethargy, stupor, or coma], arterial oxygen saturation < 90%). Points are assigned based on the presence of each characteristic and the sum of the 11 points assigned is used to categorize patients into risk classes: class I (score 0 - 65) is very low risk, class II (66 - 85) is low risk, class III (86 - 105) is intermediate risk, class IV (106 - 125) is high risk and class V (> 125) is very high risk. These classes correspond to 30-day mortality of 0.0-1.6%, 1.7-3.5%, 3.2-7.1%, 4.0-11.4% and 10.0-24.5% respectively. PESI has been internally and externally validated as having high sensitivity for predicting mortality and reliably identifies patients with PE who are at low risk of death and who are potential candidates for outpatient care.
+
+#### Archetype dependencies
+- openEHR-EHR-OBSERVATION.basic_demographic.v1 (NEW)
+- openEHR-EHR-OBSERVATION.blood_pressure.v1 (openEHR CKM)
+- openEHR-EHR-OBSERVATION.body_temperature.v1 (openEHR CKM)
+- openEHR-EHR-OBSERVATION.history_prior_medical_diagnosis.v1 (NEW)
+- openEHR-EHR-OBSERVATION.indirect_oximetry.v1 (openEHR CKM)
+- openEHR-EHR-OBSERVATION.pulmonary_embolism_severity_index.v1 (NEW)
+- openEHR-EHR-OBSERVATION.pulse.v1 (openEHR CKM)
+- openEHR-EHR-OBSERVATION.respiration.v1 (openEHR)
+
+#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/PESI.v1.dsv?token=504553492e7631:1546214400000:df1d0b1265968fc16b16afb70e13c881&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/PESI.v1.dsv?token=504553492e7631:1546214400000:df1d0b1265968fc16b16afb70e13c881&language=sv))
 ----------
 ### <b>quick Sepsis Organ Failure Assessment</b> (qSOFA)
 #### Description
