@@ -4,7 +4,7 @@ This page contains detailed information about the clinical decision support (CDS
 
 Please note that the apps have been published for **demonstration purposes** only and should **NOT** be used to make medical decisions in their current state. 
 
-### *Published Apps: 134*
+### *Published Apps: 142*
 ----------
 ### <b>Categories by specialty</b>
 _Select a medical specialty below to view the available apps._
@@ -35,11 +35,13 @@ _Select a medical specialty below to view the available apps._
 
 [Orthopedic surgery](https://github.com/gdl-lang/common-clinical-models/wiki/Public-Guideline-Library#orthopedic-surgery)
 
-[Pediatric medicine](https://github.com/gdl-lang/common-clinical-models/wiki/Public-Guideline-Library#pediatrics)
+[Pediatrics](https://github.com/gdl-lang/common-clinical-models/wiki/Public-Guideline-Library#pediatrics)
 
 [Primary Care](https://github.com/gdl-lang/common-clinical-models/wiki/Public-Guideline-Library#primary-care)
 
 [Psychiatry](https://github.com/gdl-lang/common-clinical-models/wiki/Public-Guideline-Library#psychiatry)
+
+[Pulmonology](https://github.com/gdl-lang/common-clinical-models/wiki/Public-Guideline-Library#pulmonology)
 
 [Rheumatology](https://github.com/gdl-lang/common-clinical-models/wiki/Public-Guideline-Library#rheumatology)
 
@@ -398,6 +400,17 @@ _Select a medical specialty below to view the available apps._
 
 #### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/GCS.v1.dsv?token=4743532e7631:1546300799000:a13f234ff0cce0b9b3bd2b619fd380f3&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/GCS.v1.dsv?token=4743532e7631:1546300799000:a13f234ff0cce0b9b3bd2b619fd380f3&language=sv))
 ----------
+### <b>HEART Score</b> 
+#### Description
+- HEART Score for MACE provides a 6-week prediction of the risk of having an adverse major cardiac event.
+
+#### Archetype dependency
+- openEHR-EHR-OBSERVATION.basic_demographic.v1 (NEW)
+- openEHR-EHR-OBSERVATION.heart_score_for_mace.v1 (NEW)
+- openEHR-EHR-EVALUATION.heart_score_for_mace_assessment.v1 (NEW)
+
+#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/HEART_Score.v1.dsv?token=48454152545f53636f72652e7631:1514073600000:86116c98d3cedb430812142c07a3a981&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/HEART_Score.v1.dsv?token=48454152545f53636f72652e7631:1514073600000:86116c98d3cedb430812142c07a3a981&language=sv))
+----------
 ### <b>Pulmonary Embolism Severity Index</b> (PESI)
 #### Description
 - Pulmonary embolism severity index (PESI) is a risk-scoring system used to predict the 30-day outcome (mortality and long-term morbidity) in individuals with pulmonary embolism (PE) using 11 non-laboratory based characteristics; including 2 demographic (age, male sex), 3 comorbid (cancer, heart failure, chronic lung disease) and 6 clinical (pulse ⩾ 110/min, systolic blood pressure < 100 mmHg, respiratory rate ⩾ 30/min, temperature < 36°C, altered mental status [disorientation, lethargy, stupor, or coma], arterial oxygen saturation < 90%). Points are assigned based on the presence of each characteristic and the sum of the 11 points assigned is used to categorize patients into risk classes: class I (score 0 - 65) is very low risk, class II (66 - 85) is low risk, class III (86 - 105) is intermediate risk, class IV (106 - 125) is high risk and class V (> 125) is very high risk. These classes correspond to 30-day mortality of 0.0-1.6%, 1.7-3.5%, 3.2-7.1%, 4.0-11.4% and 10.0-24.5% respectively. PESI has been internally and externally validated as having high sensitivity for predicting mortality and reliably identifies patients with PE who are at low risk of death and who are potential candidates for outpatient care.
@@ -413,6 +426,35 @@ _Select a medical specialty below to view the available apps._
 - openEHR-EHR-OBSERVATION.respiration.v1 (openEHR)
 
 #### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/PESI.v1.dsv?token=504553492e7631:1546214400000:df1d0b1265968fc16b16afb70e13c881&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/PESI.v1.dsv?token=504553492e7631:1546214400000:df1d0b1265968fc16b16afb70e13c881&language=sv))
+----------
+### <b>Glasgow-Imrie Criteria</b> 
+#### Description
+- The Glasgow-Imrie Criteria for severity of acute pancreatitis provides an assessment of the severity of pancreatitis using eight laboratory values.
+
+#### Archetype dependencies
+- openEHR-EHR-OBSERVATION.basic_demographic.v1 (NEW)
+- openEHR-EHR-OBSERVATION.glasgow_imrie_criteria_for_severity_of_acute_pancreatitis.v1 (NEW)
+- openEHR-EHR-OBSERVATION.lab_test-blood_gases.v1 (openEHR CKM)
+- openEHR-EHR-OBSERVATION.lab_test-full_blood_count.v1 (openEHR CKM)
+- openEHR-EHR-OBSERVATION.lab_test_glucose.v1 (openEHR CKM)
+- openEHR-EHR-OBSERVATION.lab_test_ldh.v1 (openEHR CKM)
+- openEHR-EHR-OBSERVATION.lab_test-serum_albumin.v1 (openEHR CKM)
+- openEHR-EHR-OBSERVATION.lab_test_serum_calcium.v1 (openEHR CKM)
+- openEHR-EHR-OBSERVATION.lab_test-urea_and_electrolytes.v1 (openEHR CKM)
+- openEHR-EHR-EVALUATION.glasgow_imrie_for_acute_pancreatitis_evaluation.v1 (NEW)
+
+#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/Glasgow_imrie.v1.dsv?token=476c6173676f775f696d7269652e7631:1514073600000:56654e86e39f0a8f09f3867b07bbf430&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/Glasgow_imrie.v1.dsv?token=476c6173676f775f696d7269652e7631:1514073600000:56654e86e39f0a8f09f3867b07bbf430&language=sv))
+----------
+### <b>Pittsburgh Knee Rules</b> 
+#### Description
+- The Pittsburgh Knee Rules provides a method to exclude knee x-rays for patients whom haven't had prior knee surgery or emergency department evaluation, with an acute knee injury in the past 7 days.
+
+#### Archetype dependencies
+- openEHR-EHR-OBSERVATION.basic_demographic.v1 (NEW)
+- openEHR-EHR-OBSERVATION.pittsburgh_knee_rules.v1 (NEW)
+- openEHR-EHR-EVALUATION.pittsburgh_knee_assessment.v1 (NEW)
+
+#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/Pittsburgh_knee_rules.v1.dsv?token=506974747362757267685f6b6e65655f72756c65732e7631:1514073600000:6adbf717db0e89691c10344724fca9c7&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/Pittsburgh_knee_rules.v1.dsv?token=506974747362757267685f6b6e65655f72756c65732e7631:1514073600000:6adbf717db0e89691c10344724fca9c7&language=sv))
 ----------
 ### <b>quick Sepsis Organ Failure Assessment</b> (qSOFA)
 #### Description
@@ -774,6 +816,15 @@ _Select a medical specialty below to view the available apps._
 
 #### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/NIHSS.v1.dsv?token=4e494853532e7631:1546300799000:a7cd87b01addd0633d7958337ac6f061&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/NIHSS.v1.dsv?token=4e494853532e7631:1546300799000:a7cd87b01addd0633d7958337ac6f061&language=sv))
 ----------
+### <b>Neuropathy Pain Scale</b> (NPS)
+#### Description
+- The Neuropathy Pain Scale (NPS) allows for standardized pain assessment in neuropathy patients.
+
+#### Archetype dependencies
+- openEHR-EHR-OBSERVATION.neuropathy_pain_scale.v1 (NEW)
+
+#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/NPS.v1.dsv?token=4e50532e7631:1514073600000:76018d5e9d5d7f4b3e1547114e2cbccf&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/NPS.v1.dsv?token=4e50532e7631:1514073600000:76018d5e9d5d7f4b3e1547114e2cbccf&language=sv))
+----------
 # Obstetrics
 ### <b>Bishop Score</b>
 #### Description
@@ -825,6 +876,19 @@ _Select a medical specialty below to view the available apps._
 - openEHR-EHR-EVALUATION.gleason_assessment.v1 (NEW)
 
 #### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/Gleason_score.v1.dsv?token=476c6561736f6e5f73636f72652e7631:1546214400000:fa1179e548a277a24329aa838e3c3ab6&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/Gleason_score.v1.dsv?token=476c6561736f6e5f73636f72652e7631:1546214400000:fa1179e548a277a24329aa838e3c3ab6&language=sv))
+----------
+### <b>Heng Score for metastatic renal cell carcinoma prognosis</b>
+#### Description
+- Provides a prognostic assessment of overall survival in mRCC (metastatic renal cell carcinoma) patients treated with VEGF (vascular endothelial growth factor)–targeted therapy.
+
+#### Archetype dependencies
+- openEHR-EHR-OBSERVATION.heng_score_for_metastatic_rcc_prognosis.v1 (NEW)
+- openEHR-EHR-OBSERVATION.karnofsky_performance_status_scale.v1 (NEW)
+- openEHR-EHR-OBSERVATION.lab_test-full_blood_count.v1 (openEHR CKM)
+- openEHR-EHR-OBSERVATION.lab_test_serum_calcium.v1 (openEHR CKM)
+- openEHR-EHR-EVALUATION.heng_score_for_mrcc_assessment.v1 (NEW)
+
+#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/Heng_score.v1.dsv?token=48656e675f73636f72652e7631:1514073600000:9ef402f007afd74e7889fa97f3feafb3&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/Heng_score.v1.dsv?token=48656e675f73636f72652e7631:1514073600000:9ef402f007afd74e7889fa97f3feafb3&language=sv))
 ----------
 ### <b>SSIGN Score for Clear Cell Renal Cell Carcinoma</b>
 #### Description
@@ -903,6 +967,16 @@ _Select a medical specialty below to view the available apps._
 - openEHR-EHR-EVALUATION.behavioral_observational_pain_scale_pediatric_assessment.v1 (NEW)
 
 #### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/BOPS.v1.dsv?token=424f50532e7631:1546214400000:8539e690c81ab32231425335cd068f4d&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/BOPS.v1.dsv?token=424f50532e7631:1546214400000:8539e690c81ab32231425335cd068f4d&language=sv))
+----------
+### <b>Children's Hospital of Eastern Ontario Pain Scale</b> (CHEOPS)
+#### Description
+- Children's Hospital of Eastern Ontario Pain Scale (CHEOPS) for Post-Op Pediatric Pain is used with children between the age of 1 and 5 years to assess post-op pain.
+
+#### Archetype dependencies
+- openEHR-EHR-OBSERVATION.cheops_for_post_op_pediatric_pain.v1 (NEW)
+- openEHR-EHR-EVALUATION.cheops_for_pediatric_pain_assessment.v1 (NEW)
+
+#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/CHEOPS.v1.dsv?token=4348454f50532e7631:1514073600000:5f8790fa0ef2c1ae4f9170f4d9189d37&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/CHEOPS.v1.dsv?token=4348454f50532e7631:1514073600000:5f8790fa0ef2c1ae4f9170f4d9189d37&language=sv))
 ----------
 ### <b>Height Potential</b> 
 #### Description
@@ -1375,6 +1449,30 @@ _Select a medical specialty below to view the available apps._
 - openEHR-EHR-OBSERVATION.ymrs.v1 (NEW)
 
 #### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/YMRS.v1.dsv?token=594d52532e7631:1546300799000:2acb717803c4d07e7e28fc472e882d18&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/YMRS.v1.dsv?token=594d52532e7631:1546300799000:2acb717803c4d07e7e28fc472e882d18&language=sv))
+----------
+# Pulmonology
+### <b>GAP Index for idiopathic pulmonary fibrosis mortality</b>
+#### Description
+- The GAP (“Gender, Age, and Physiology”)  index for idiopathic pulmonary fibrosis mortality Score provides 1, 2, and 3-year mortality estimates for patients with IPF (Idiopathic Pulmonary Fibrosis) and needing lung transplantation.
+
+#### Archetype dependency
+- openEHR-EHR-OBSERVATION.basic_demographic.v1 (NEW)
+- openEHR-EHR-OBSERVATION.gap_index_for_idiopathic_pulmonary_fibrosis_mortality.v1 (NEW)
+- openEHR-EHR-EVALUATION.gap_index_assessment.v1 (NEW)
+
+#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/GAP_Index.v1.dsv?token=4741505f496e6465782e7631:1514073600000:32995e7b972bfac79560d204a495768d&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/GAP_Index.v1.dsv?token=4741505f496e6465782e7631:1514073600000:32995e7b972bfac79560d204a495768d&language=sv))
+----------
+### <b>Manchester Score for small cell lung cancer</b>
+#### Description
+- The Manchester Score for prognosis in small cell lung cancer helps to provide a 2 year prediction of small cell carcinoma of the lung.
+
+#### Archetype dependency
+- openEHR-EHR-OBSERVATION.karnofsky_performance_status_scale.v1 (NEW)
+- openEHR-EHR-OBSERVATION.lab_test-urea_and_electrolytes.v1 (NEW)
+- openEHR-EHR-OBSERVATION.manchester_score_for_prognosis_in_small_cell_lung_cancer.v1 (NEW)
+- openEHR-EHR-EVALUATION.manchester_score_assessment.v1 (NEW)
+
+#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/Manchester_score.v1.dsv?token=4d616e636865737465725f73636f72652e7631:1514073600000:7f70b097346b2ae117e809e15dd14f12&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/Manchester_score.v1.dsv?token=4d616e636865737465725f73636f72652e7631:1514073600000:7f70b097346b2ae117e809e15dd14f12&language=sv))
 ----------
 # Rheumatology
 ### <b>ACR/EULAR Rheumatoid Arthritis</b>
