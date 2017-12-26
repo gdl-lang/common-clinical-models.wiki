@@ -98,6 +98,21 @@ _Select a medical specialty below to view the available apps._
 
 #### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/QTc_calculation.v1.dsv?token=5154635f63616c63756c6174696f6e2e7631:1546214400000:2034f3f203aa213613b8080798c19084&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/QTc_calculation.v1.dsv?token=5154635f63616c63756c6174696f6e2e7631:1546214400000:2034f3f203aa213613b8080798c19084&language=sv))
 ----------
+### <b>CRUSADE Score</b>
+#### Description
+- Crusade score for post MI bleeding risk provides a way to stratify the risk of bleeding for patients after NSTEMI and STEMI.
+
+#### Archetype dependencies
+- openEHR-EHR-OBSERVATION.basic_demographic.v1 (NEW)
+- openEHR-EHR-OBSERVATION.blood_pressure.v1 (openEHR CKM)
+- openEHR-EHR-OBSERVATION.creatinine_clearance_cockcroft_gault_equation.v1 (NEW)
+- openEHR-EHR-OBSERVATION.crusade_score_for_post_mi_bleeding_risk.v1 (NEW)
+- openEHR-EHR-OBSERVATION.lab_test-full_blood_count.v1 (openEHR CKM)
+- openEHR-EHR-OBSERVATION.pulse.v1 (openEHR CKM)
+- openEHR-EHR-EVALUATION.crusade_bleeding_score_assessment.v1 (NEW)
+
+#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/Crusade_score.v1.dsv?token=437275736164655f73636f72652e7631:1514851200000:a099553923185dde45f503a6b4f18b0f&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/Crusade_score.v1.dsv?token=437275736164655f73636f72652e7631:1514851200000:a099553923185dde45f503a6b4f18b0f&language=sv))
+----------
 ### <b>DASH Prediction Score for Recurrent VTE</b>
 #### Description
 - The DASH Prediction Score is an instrument for risk assessment of recurring venous thromboembolism (VTE) in patients with first time unprovoked VTE, and thereby aid in evaluating the need for continous anticoagulant therapy. For specific risk rates, please see the detailed model description.
