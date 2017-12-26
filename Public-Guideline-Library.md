@@ -289,6 +289,18 @@ _Select a medical specialty below to view the available apps._
 #### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/TIMI_STEMI.v1.dsv?token=54494d495f5354454d492e7631:1546300799000:b09ce69af0d1c9a4f12a6c1cfcb4beb2&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/TIMI_STEMI.v1.dsv?token=54494d495f5354454d492e7631:1546300799000:b09ce69af0d1c9a4f12a6c1cfcb4beb2&language=sv))
 ----------
 # Clinical Chemistry
+### <b>Anion Gap</b> 
+#### Description
+- This tool helps to calculate the value of the anion gap, corrected anion gap and delta gap used in assessing an anion-gap metabolic acidosis.
+
+#### Archetype dependencies
+- openEHR-EHR-OBSERVATION.anion_gap.v1 (NEW)
+- openEHR-EHR-OBSERVATION.lab_test-serum_albumin.v1 (openEHR CKM)
+- openEHR-EHR-OBSERVATION.lab_test-urea_and_electrolytes.v1 (openEHR CKM)
+- openEHR-EHR-EVALUATION.anion_gap_delta_ratio_evaluation.v1 (NEW)
+
+#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/anion_gap.v1.dsv?token=616e696f6e5f6761702e7631:1514851200000:f91d879fbecaea114fe85a7d45bbd198&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/anion_gap.v1.dsv?token=616e696f6e5f6761702e7631:1514851200000:f91d879fbecaea114fe85a7d45bbd198&language=sv))
+----------
 ### <b>Bicarbonate Deficit Calculator</b> 
 #### Description
 - This tool calculates an estimate of a patient's total body bicarbonate from their weight and bicarbonate level.
@@ -309,7 +321,17 @@ _Select a medical specialty below to view the available apps._
 - openEHR-EHR-OBSERVATION.lab_test-liver_function.v1 (openEHR CKM)
 
 #### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/Corrected_Calcium.v1.dsv?token=436f727265637465645f43616c6369756d2e7631:1546300799000:6c67ba2385202a2b81ee7b85b2ebb8a5&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/Corrected_Calcium.v1.dsv?token=436f727265637465645f43616c6369756d2e7631:1546300799000:6c67ba2385202a2b81ee7b85b2ebb8a5&language=sv))
+----------
+### <b>Creatinine Clearance Cockcraft-Gault</b> 
+#### Description
+- This tool provides a method to calculate Creatinine clearance using the Cockcroft-Gault Equation.
 
+#### Archetype dependencies
+- openEHR-EHR-OBSERVATION.basic_demographic.v1 (NEW)
+- openEHR-EHR-OBSERVATION.creatinine_clearance_cockcroft_gault_equation.v1 (NEW)
+- openEHR-EHR-OBSERVATION.lab_test-urea_and_electrolytes.v1 (openEHR CKM)
+
+#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/CrCl.v1.dsv?token=4372436c2e7631:1514851200000:5134689caf58aba33dd3640743c52dd1&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/CrCl.v1.dsv?token=4372436c2e7631:1514851200000:5134689caf58aba33dd3640743c52dd1&language=sv))
 ----------
 ### <b>Estimated Average Glucose</b> (eAG)
 #### Description
@@ -319,6 +341,16 @@ _Select a medical specialty below to view the available apps._
 - openEHR-EHR-OBSERVATION.estimated_average_glucose.v1 (NEW)
 
 #### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/eAG.v1.dsv?token=6541472e7631:1546300799000:c3472ac935fa472ad7ec284e724c5cac&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/eAG.v1.dsv?token=6541472e7631:1546300799000:c3472ac935fa472ad7ec284e724c5cac&language=sv))
+----------
+### <b>Winter Formula</b> 
+#### Description
+- Winters' Formula for Metabolic Acidosis Compensation helps to calculate the expected respiratory compensation needed for a purely metabolic acidosis.
+
+#### Archetype dependencies
+- openEHR-EHR-OBSERVATION.lab_test-blood_gases.v1 (openEHR CKM)
+- openEHR-EHR-OBSERVATION.winters_formula_for_metabolic_acidosis_compensation.v1
+
+#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/Winters_formula.v1.dsv?token=57696e746572735f666f726d756c612e7631:1514851200000:bcdb7fef648227a010384c70fb5e0227&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/Winters_formula.v1.dsv?token=57696e746572735f666f726d756c612e7631:1514851200000:bcdb7fef648227a010384c70fb5e0227&language=sv))
 
 ----------
 # Emergency Medicine
@@ -845,6 +877,15 @@ _Select a medical specialty below to view the available apps._
 - openEHR-EHR-EVALUATION.bishop_score_assessment.v1 (NEW)
 
 #### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/Bishop.v1.dsv?token=426973686f702e7631:1546300799000:18109583a6a7953c861d8ed2aabb7ed4&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/Bishop.v1.dsv?token=426973686f702e7631:1546300799000:18109583a6a7953c861d8ed2aabb7ed4&language=sv))
+----------
+### <b>Pregnancy Due Date</b>
+#### Description
+- A calculator used to calculate EDD (Expected Date of Delivery), LMP (Last Menstrual Period), Gestational age or EDC (Expected Date of Conception) using one of the other 4 dates or durations.
+
+#### Archetype dependencies
+- openEHR-EHR-OBSERVATION.pregnancy_due_date.v1 (NEW)
+
+#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/Pregnancy_due_date.v1.dsv?token=507265676e616e63795f6475655f646174652e7631:1514851200000:c5311c5c58e6eaa6f22f24486875d5b2&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/Pregnancy_due_date.v1.dsv?token=507265676e616e63795f6475655f646174652e7631:1514851200000:c5311c5c58e6eaa6f22f24486875d5b2&language=sv))
 ----------
 ### <b>VBAC Risk Score for Successful Vaginal Delivery</b> (VBAC)
 #### Description
