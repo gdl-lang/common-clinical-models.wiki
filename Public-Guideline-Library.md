@@ -769,6 +769,16 @@ _Select a medical specialty below to view the available apps._
 
 #### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/ABCD2.v1.dsv?token=41424344322e7631:1546300799000:29d369f63178b61a114751bf08656db9&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/ABCD2.v1.dsv?token=41424344322e7631:1546300799000:29d369f63178b61a114751bf08656db9&language=sv))
 ----------
+### <b>Douleur Neuropathique 4 Questions</b> (DN4)
+#### Description
+- The Douleur Neuropathique 4 Questions (DN4) is a tool constructed to aid diagnosing of neuropathic pain. A score of 4p or more indicates neuropathic pain with >90% specificity.
+
+#### Archetype dependencies
+- openEHR-EHR-OBSERVATION.dn4.v1 (NEW)
+- openEHR-EHR-EVALUATION.dn4.v1 (NEW)
+
+#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/DN4.v1.dsv?token=444e342e7631:1514851200000:a0451c5d2df1078088c1725dc17d2223&language=en))
+----------
 ### <b>Intracerebral Haemorrhage Risk Tool</b> (ICH) 
 #### Description
 - The Intracerebral haemorrhage risk tool (ICH) enables clinicians to assess the adequate amount of care needed for patients admitted for ICH based on age and CT findings and give estimates of mortality.
