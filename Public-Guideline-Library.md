@@ -111,7 +111,7 @@ _Select a medical specialty below to view the available apps._
 - openEHR-EHR-OBSERVATION.pulse.v1 (openEHR CKM)
 - openEHR-EHR-EVALUATION.crusade_bleeding_score_assessment.v1 (NEW)
 
-#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/Crusade_score.v1.dsv?token=437275736164655f73636f72652e7631:1514851200000:a099553923185dde45f503a6b4f18b0f&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/Crusade_score.v1.dsv?token=437275736164655f73636f72652e7631:1514851200000:a099553923185dde45f503a6b4f18b0f&language=sv))
+#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/Crusade_score.v1.dsv?token=437275736164655f73636f72652e7631:1520812800000:4cc1367be79eef7972b158dc8adf230a&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/Crusade_score.v1.dsv?token=437275736164655f73636f72652e7631:1520812800000:4cc1367be79eef7972b158dc8adf230a&language=sv))
 ----------
 ### <b>DASH Prediction Score for Recurrent VTE</b>
 #### Description
@@ -314,7 +314,7 @@ _Select a medical specialty below to view the available apps._
 - openEHR-EHR-OBSERVATION.lab_test-urea_and_electrolytes.v1 (openEHR CKM)
 - openEHR-EHR-EVALUATION.anion_gap_delta_ratio_evaluation.v1 (NEW)
 
-#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/anion_gap.v1.dsv?token=616e696f6e5f6761702e7631:1514851200000:f91d879fbecaea114fe85a7d45bbd198&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/anion_gap.v1.dsv?token=616e696f6e5f6761702e7631:1514851200000:f91d879fbecaea114fe85a7d45bbd198&language=sv))
+#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/anion_gap.v1.dsv?token=616e696f6e5f6761702e7631:1520812800000:04b86b21e8740e675385c31bb27bf5b5&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/anion_gap.v1.dsv?token=616e696f6e5f6761702e7631:1520812800000:04b86b21e8740e675385c31bb27bf5b5&language=sv))
 ----------
 ### <b>Bicarbonate Deficit Calculator</b> 
 #### Description
@@ -346,7 +346,7 @@ _Select a medical specialty below to view the available apps._
 - openEHR-EHR-OBSERVATION.creatinine_clearance_cockcroft_gault_equation.v1 (NEW)
 - openEHR-EHR-OBSERVATION.lab_test-urea_and_electrolytes.v1 (openEHR CKM)
 
-#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/CrCl.v1.dsv?token=4372436c2e7631:1514851200000:5134689caf58aba33dd3640743c52dd1&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/CrCl.v1.dsv?token=4372436c2e7631:1514851200000:5134689caf58aba33dd3640743c52dd1&language=sv))
+#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/CrCl.v1.dsv?token=4372436c2e7631:1546214400000:942fff05a3aa47668a6738557f75c693&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/CrCl.v1.dsv?token=4372436c2e7631:1546214400000:942fff05a3aa47668a6738557f75c693&language=sv))
 ----------
 ### <b>Estimated Average Glucose</b> (eAG)
 #### Description
@@ -365,7 +365,7 @@ _Select a medical specialty below to view the available apps._
 - openEHR-EHR-OBSERVATION.lab_test-blood_gases.v1 (openEHR CKM)
 - openEHR-EHR-OBSERVATION.winters_formula_for_metabolic_acidosis_compensation.v1
 
-#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/Winters_formula.v1.dsv?token=57696e746572735f666f726d756c612e7631:1514851200000:bcdb7fef648227a010384c70fb5e0227&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/Winters_formula.v1.dsv?token=57696e746572735f666f726d756c612e7631:1514851200000:bcdb7fef648227a010384c70fb5e0227&language=sv))
+#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/Winters_formula.v1.dsv?token=57696e746572735f666f726d756c612e7631:1546214400000:210c4d26b8d22b2a003694ddd526b7fb&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/Winters_formula.v1.dsv?token=57696e746572735f666f726d756c612e7631:1546214400000:210c4d26b8d22b2a003694ddd526b7fb&language=sv))
 
 ----------
 # Emergency Medicine
@@ -463,7 +463,7 @@ _Select a medical specialty below to view the available apps._
 - openEHR-EHR-OBSERVATION.lab_test-urea_and_electrolytes.v1 (openEHR CKM)
 - openEHR-EHR-EVALUATION.glasgow_imrie_for_acute_pancreatitis_evaluation.v1 (NEW)
 
-#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/Glasgow_imrie.v1.dsv?token=476c6173676f775f696d7269652e7631:1514851200000:502f44e70ad5d146879dea58319fc6b7&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/Glasgow_imrie.v1.dsv?token=476c6173676f775f696d7269652e7631:1514851200000:502f44e70ad5d146879dea58319fc6b7&language=sv))
+#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/Glasgow_imrie.v1.dsv?token=476c6173676f775f696d7269652e7631:1520812800000:8e8045669988dcb8536204be528863f5&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/Glasgow_imrie.v1.dsv?token=476c6173676f775f696d7269652e7631:1520812800000:8e8045669988dcb8536204be528863f5&language=sv))
 ----------
 ### <b>HEART Score</b> 
 #### Description
@@ -474,7 +474,7 @@ _Select a medical specialty below to view the available apps._
 - openEHR-EHR-OBSERVATION.heart_score_for_mace.v1 (NEW)
 - openEHR-EHR-EVALUATION.heart_score_for_mace_assessment.v1 (NEW)
 
-#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/HEART_Score.v1.dsv?token=48454152545f53636f72652e7631:1514851200000:713860a7ab26c1e4c0f8882eb3bb1dc2&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/HEART_Score.v1.dsv?token=48454152545f53636f72652e7631:1514851200000:713860a7ab26c1e4c0f8882eb3bb1dc2&language=sv))
+#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/HEART_Score.v1.dsv?token=48454152545f53636f72652e7631:1520812800000:c3b69f7eb2048971cd8f2782092e5187&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/HEART_Score.v1.dsv?token=48454152545f53636f72652e7631:1520812800000:c3b69f7eb2048971cd8f2782092e5187&language=sv))
 ----------
 ### <b>Pittsburgh Knee Rules</b> 
 #### Description
@@ -485,7 +485,7 @@ _Select a medical specialty below to view the available apps._
 - openEHR-EHR-OBSERVATION.pittsburgh_knee_rules.v1 (NEW)
 - openEHR-EHR-EVALUATION.pittsburgh_knee_assessment.v1 (NEW)
 
-#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/Pittsburgh_knee_rules.v1.dsv?token=506974747362757267685f6b6e65655f72756c65732e7631:1514851200000:142d6becbf4627dd80fc847e1ddf7763&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/Pittsburgh_knee_rules.v1.dsv?token=506974747362757267685f6b6e65655f72756c65732e7631:1514851200000:142d6becbf4627dd80fc847e1ddf7763&language=sv))
+#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/Pittsburgh_knee_rules.v1.dsv?token=506974747362757267685f6b6e65655f72756c65732e7631:1520812800000:bf0d28617c65ab1ee07ce6ead0ebf062&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/Pittsburgh_knee_rules.v1.dsv?token=506974747362757267685f6b6e65655f72756c65732e7631:1520812800000:bf0d28617c65ab1ee07ce6ead0ebf062&language=sv))
 ----------
 ### <b>Pulmonary Embolism Severity Index</b> (PESI)
 #### Description
@@ -550,7 +550,7 @@ _Select a medical specialty below to view the available apps._
 - openEHR-EHR-OBSERVATION.simplified_pesi.v1 (NEW)
 - openEHR-EHR-EVALUATION.simplified_pesi_assessment.v1 (NEW)
 
-#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/sPESI.v1.dsv?token=73504553492e7631:1514851200000:9673c3e5800905d27f77e36d007cf46d&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/sPESI.v1.dsv?token=73504553492e7631:1514851200000:9673c3e5800905d27f77e36d007cf46d&language=sv))
+#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/sPESI.v1.dsv?token=73504553492e7631:1520812800000:e8520b0fdb9539499dd8cdb524aed5b2&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/sPESI.v1.dsv?token=73504553492e7631:1520812800000:e8520b0fdb9539499dd8cdb524aed5b2&language=sv))
 ----------
 ### <b>Vancouver Chest Pain Rule</b> (VCPR)
 #### Description
@@ -824,7 +824,7 @@ _Select a medical specialty below to view the available apps._
 - openEHR-EHR-OBSERVATION.dn4.v1 (NEW)
 - openEHR-EHR-EVALUATION.dn4.v1 (NEW)
 
-#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/DN4.v1.dsv?token=444e342e7631:1514851200000:a0451c5d2df1078088c1725dc17d2223&language=en))
+#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/DN4.v1.dsv?token=444e342e7631:1520812800000:f31095e9b28bb05d02aa81f141ab2e92&language=en))
 ----------
 ### <b>Intracerebral Haemorrhage Risk Tool</b> (ICH) 
 #### Description
@@ -880,7 +880,7 @@ _Select a medical specialty below to view the available apps._
 #### Archetype dependencies
 - openEHR-EHR-OBSERVATION.neuropathy_pain_scale.v1 (NEW)
 
-#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/NPS.v1.dsv?token=4e50532e7631:1514851200000:8f5416ebe41c72e860c09aad50c338b6&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/NPS.v1.dsv?token=4e50532e7631:1514851200000:8f5416ebe41c72e860c09aad50c338b6&language=sv))
+#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/NPS.v1.dsv?token=4e50532e7631:1520812800000:b6580eddc441cac6b145b5aee2d8ca42&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/NPS.v1.dsv?token=4e50532e7631:1520812800000:b6580eddc441cac6b145b5aee2d8ca42&language=sv))
 ----------
 # Obstetrics
 ### <b>Bishop Score</b>
@@ -900,7 +900,7 @@ _Select a medical specialty below to view the available apps._
 #### Archetype dependencies
 - openEHR-EHR-OBSERVATION.pregnancy_due_date.v1 (NEW)
 
-#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/Pregnancy_due_date.v1.dsv?token=507265676e616e63795f6475655f646174652e7631:1514851200000:c5311c5c58e6eaa6f22f24486875d5b2&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/Pregnancy_due_date.v1.dsv?token=507265676e616e63795f6475655f646174652e7631:1514851200000:c5311c5c58e6eaa6f22f24486875d5b2&language=sv))
+#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/Pregnancy_due_date.v1.dsv?token=507265676e616e63795f6475655f646174652e7631:1520812800000:ce73f1c4c1a201bdf864dcc4b8acc5f6&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/Pregnancy_due_date.v1.dsv?token=507265676e616e63795f6475655f646174652e7631:1520812800000:ce73f1c4c1a201bdf864dcc4b8acc5f6&language=sv))
 ----------
 ### <b>VBAC Risk Score for Successful Vaginal Delivery</b> (VBAC)
 #### Description
@@ -954,7 +954,7 @@ _Select a medical specialty below to view the available apps._
 - openEHR-EHR-OBSERVATION.lab_test_serum_calcium.v1 (openEHR CKM)
 - openEHR-EHR-EVALUATION.heng_score_for_mrcc_assessment.v1 (NEW)
 
-#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/Heng_score.v1.dsv?token=48656e675f73636f72652e7631:1514851200000:8dd3363023e358b4d7624f61c69b283c&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/Heng_score.v1.dsv?token=48656e675f73636f72652e7631:1514851200000:8dd3363023e358b4d7624f61c69b283c&language=sv))
+#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/Heng_score.v1.dsv?token=48656e675f73636f72652e7631:1520812800000:4b3ce0af53dd11a6c94c6b2cf782de8f&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/Heng_score.v1.dsv?token=48656e675f73636f72652e7631:1520812800000:4b3ce0af53dd11a6c94c6b2cf782de8f&language=sv))
 ----------
 ### <b>SSIGN Score for Clear Cell Renal Cell Carcinoma</b>
 #### Description
@@ -1042,7 +1042,7 @@ _Select a medical specialty below to view the available apps._
 - openEHR-EHR-OBSERVATION.cheops_for_post_op_pediatric_pain.v1 (NEW)
 - openEHR-EHR-EVALUATION.cheops_for_pediatric_pain_assessment.v1 (NEW)
 
-#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/CHEOPS.v1.dsv?token=4348454f50532e7631:1514851200000:5532755cca631a0b2b5518c0f9e0dd7f&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/CHEOPS.v1.dsv?token=4348454f50532e7631:1514851200000:5532755cca631a0b2b5518c0f9e0dd7f&language=sv))
+#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/CHEOPS.v1.dsv?token=4348454f50532e7631:1520812800000:d9c9051b51634b66038b2e0c99369f2f&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/CHEOPS.v1.dsv?token=4348454f50532e7631:1520812800000:d9c9051b51634b66038b2e0c99369f2f&language=sv))
 ----------
 ### <b>Height Potential</b> 
 #### Description
@@ -1197,7 +1197,7 @@ _Select a medical specialty below to view the available apps._
 - openEHR-EHR-OBSERVATION.electronic_frailty_index.v1 (NEW)
 - openEHR-EHR-EVALUATION.electronic_frailty_index_assessment.v1 (NEW)
 
-#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/Electronic_Frailty_Index.v1.dsv?token=456c656374726f6e69635f467261696c74795f496e6465782e7631:1514851200000:e92cd8ad749f8b8fe3063ee94d7c47b2&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/Electronic_Frailty_Index.v1.dsv?token=456c656374726f6e69635f467261696c74795f496e6465782e7631:1514851200000:e92cd8ad749f8b8fe3063ee94d7c47b2&language=sv))
+#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/Electronic_Frailty_Index.v1.dsv?token=456c656374726f6e69635f467261696c74795f496e6465782e7631:1520812800000:dc19da280c51941c56450d148469b22d&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/Electronic_Frailty_Index.v1.dsv?token=456c656374726f6e69635f467261696c74795f496e6465782e7631:1520812800000:dc19da280c51941c56450d148469b22d&language=sv))
 ----------
 ### <b>Epworth Sleepiness Scale</b>
 #### Description
@@ -1486,7 +1486,7 @@ _Select a medical specialty below to view the available apps._
 - openEHR-EHR-OBSERVATION.raads_14_questionnaire.v1 (NEW)
 - openEHR-EHR-OBSERVATION.raads_14_assessment.v1 (NEW)
 
-#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/RAADS-14.v1.dsv?token=52414144532d31342e7631:1514851200000:4afc2746e781110fe7d3911cadb3b714&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/RAADS-14.v1.dsv?token=52414144532d31342e7631:1514851200000:4afc2746e781110fe7d3911cadb3b714&language=sv))
+#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/RAADS-14.v1.dsv?token=52414144532d31342e7631:1520812800000:185dc071a0b8b0fd73db1ed48831a253&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/RAADS-14.v1.dsv?token=52414144532d31342e7631:1520812800000:185dc071a0b8b0fd73db1ed48831a253&language=sv))
 ----------
 ### <b>Social Phobia Inventory</b> (SPIN)
 #### Description
@@ -1526,7 +1526,7 @@ _Select a medical specialty below to view the available apps._
 - openEHR-EHR-OBSERVATION.gap_index_for_idiopathic_pulmonary_fibrosis_mortality.v1 (NEW)
 - openEHR-EHR-EVALUATION.gap_index_assessment.v1 (NEW)
 
-#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/GAP_Index.v1.dsv?token=4741505f496e6465782e7631:1514851200000:3f21ae5ac697d84c8313675e263cb583&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/GAP_Index.v1.dsv?token=4741505f496e6465782e7631:1514851200000:3f21ae5ac697d84c8313675e263cb583&language=sv))
+#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/GAP_Index.v1.dsv?token=4741505f496e6465782e7631:1520812800000:fd77bfa3af132f42f34081b6c4d700b6&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/GAP_Index.v1.dsv?token=4741505f496e6465782e7631:1520812800000:fd77bfa3af132f42f34081b6c4d700b6&language=sv))
 ----------
 ### <b>Manchester Score for small cell lung cancer</b>
 #### Description
@@ -1538,7 +1538,7 @@ _Select a medical specialty below to view the available apps._
 - openEHR-EHR-OBSERVATION.manchester_score_for_prognosis_in_small_cell_lung_cancer.v1 (NEW)
 - openEHR-EHR-EVALUATION.manchester_score_assessment.v1 (NEW)
 
-#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/Manchester_score.v1.dsv?token=4d616e636865737465725f73636f72652e7631:1514851200000:188d9d77067765c3ed6c1428a9550426&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/Manchester_score.v1.dsv?token=4d616e636865737465725f73636f72652e7631:1514851200000:188d9d77067765c3ed6c1428a9550426&language=sv))
+#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/Manchester_score.v1.dsv?token=4d616e636865737465725f73636f72652e7631:1520812800000:4caad6d931f4d8785fb23ba844627a55&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/Manchester_score.v1.dsv?token=4d616e636865737465725f73636f72652e7631:1520812800000:4caad6d931f4d8785fb23ba844627a55&language=sv))
 ----------
 # Rheumatology
 ### <b>ACR/EULAR Rheumatoid Arthritis</b>
