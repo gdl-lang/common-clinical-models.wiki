@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="http://www.cambio.se/wp-content/themes/cambio/images/logotype.png"> 
+</p>
+
 ### Introduction
 
 Welcome to the overview page of the clinical decision support (CDS) apps.
@@ -6,49 +10,55 @@ We've gathered all of the available applications in one place and organized them
 
 If you would like to test an app, simply click on "ENG" to access the English version, and "SWE" for the Swedish version. To view a detailed description of the app and its components, click on the application name.
 
-### *Published Apps: 148*
+### *Published Apps: 151*
+
 ----------
+
 ### Categories by specialty
 
 _Select a medical specialty below to view the available apps._
 
-[Cardiology](https://github.com/gdl-lang/common-clinical-models/wiki/CDS-Apps-Overview#cardiology)
+[Cardiology](https://github.com/gdl-lang/common-clinical-models#cardiology)
 
-[Clinical Chemistry](https://github.com/gdl-lang/common-clinical-models/wiki/CDS-Apps-Overview#clinical-chemistry)
+[Clinical Chemistry](https://github.com/gdl-lang/common-clinical-models#clinical-chemistry)
 
-[Emergency Medicine](https://github.com/gdl-lang/common-clinical-models/wiki/CDS-Apps-Overview#emergency-medicine)
+[Emergency Medicine](https://github.com/gdl-lang/common-clinical-models#emergency-medicine)
 
-[Gastroenterology](https://github.com/gdl-lang/common-clinical-models/wiki/CDS-Apps-Overview#gastroenterology)
+[Gastroenterology](https://github.com/gdl-lang/common-clinical-models#gastroenterology)
 
-[Geriatrics](https://github.com/gdl-lang/common-clinical-models/wiki/CDS-Apps-Overview#geriatrics)
+[Geriatrics](https://github.com/gdl-lang/common-clinical-models#geriatrics)
 
 [Hematology](https://github.com/gdl-lang/common-clinical-models/wiki/CDS-Apps-Overview#hematology)
 
-[Intensive Care](https://github.com/gdl-lang/common-clinical-models/wiki/CDS-Apps-Overview#intensive-care)
+[Intensive Care](https://github.com/gdl-lang/common-clinical-models#intensive-care)
 
-[Neonatology](https://github.com/gdl-lang/common-clinical-models/wiki/CDS-Apps-Overview#neonatology)
+[Neonatology](https://github.com/gdl-lang/common-clinical-models#neonatology)
 
-[Nephrology](https://github.com/gdl-lang/common-clinical-models/wiki/CDS-Apps-Overview#nephrology)
+[Nephrology](https://github.com/gdl-lang/common-clinical-models#nephrology)
 
-[Neurology](https://github.com/gdl-lang/common-clinical-models/wiki/CDS-Apps-Overview#neurology)
+[Neurology](https://github.com/gdl-lang/common-clinical-models#neurology)
 
-[Obstetrics](https://github.com/gdl-lang/common-clinical-models/wiki/CDS-Apps-Overview#obstetrics)
+[Obstetrics](https://github.com/gdl-lang/common-clinical-models#obstetrics)
 
 [Oncology](https://github.com/gdl-lang/common-clinical-models/wiki/Public-Guideline-Library#oncology)
 
-[Orthopedic Surgery](https://github.com/gdl-lang/common-clinical-models/wiki/CDS-Apps-Overview#orthopedic-surgery)
+[Orthopedic Surgery](https://github.com/gdl-lang/common-clinical-models#orthopedic-surgery)
 
-[Pediatrics](https://github.com/gdl-lang/common-clinical-models/wiki/CDS-Apps-Overview#pediatrics) 
+[Pediatrics](https://github.com/gdl-lang/common-clinical-models#pediatrics) 
 
-[Primary Care](https://github.com/gdl-lang/common-clinical-models/wiki/CDS-Apps-Overview#primary-care)
+[Primary Care](https://github.com/gdl-lang/common-clinical-models#primary-care)
 
-[Psychiatry](https://github.com/gdl-lang/common-clinical-models/wiki/CDS-Apps-Overview#psychiatry)
+[Psychiatry](https://github.com/gdl-lang/common-clinical-models#psychiatry)
 
-[Pulmonology](https://github.com/gdl-lang/common-clinical-models/wiki/CDS-Apps-Overview#pulmonology)
+[Pulmonology](https://github.com/gdl-lang/common-clinical-models#psychiatry)
 
-[Rheumatology](https://github.com/gdl-lang/common-clinical-models/wiki/CDS-Apps-Overview#rheumatology)
+[Rheumatology](https://github.com/gdl-lang/common-clinical-models#rheumatology)
 
-[Trauma Care](https://github.com/gdl-lang/common-clinical-models/wiki/CDS-Apps-Overview#trauma-care)
+[Trauma Care](https://github.com/gdl-lang/common-clinical-models#trauma-care)
+
+----------
+
+[CDS Summer App Challenge 2017](https://github.com/gdl-lang/common-clinical-models#cds-summer-app-challenge-2017)
 
 ----------
 
@@ -64,7 +74,7 @@ _Select a medical specialty below to view the available apps._
 
 * [Corrected QT Interval (QTc) Calculator](https://github.com/gdl-lang/common-clinical-models/wiki/Public-Guideline-Library#corrected-qt-interval-qtc-calculator) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/QTc_calculation.v1.dsv?token=5154635f63616c63756c6174696f6e2e7631:1546214400000:2034f3f203aa213613b8080798c19084&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/QTc_calculation.v1.dsv?token=5154635f63616c63756c6174696f6e2e7631:1546214400000:2034f3f203aa213613b8080798c19084&language=sv))
 
-* [CRUSADE Score](https://github.com/gdl-lang/common-clinical-models/wiki/Public-Guideline-Library#crusade-score) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/Crusade_score.v1.dsv?token=437275736164655f73636f72652e7631:1523836800000:2ebc7e193267accd29d2a519d43ca85d&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/Crusade_score.v1.dsv?token=437275736164655f73636f72652e7631:1523836800000:2ebc7e193267accd29d2a519d43ca85d&language=sv))
+* [CRUSADE Score]( https://github.com/gdl-lang/common-clinical-models/wiki/Public-Guideline-Library#crusade-score) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/Crusade_score.v1.dsv?token=437275736164655f73636f72652e7631:1524614400000:5831bea008ce9c5bd1858dd9b175309b&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/Crusade_score.v1.dsv?token=437275736164655f73636f72652e7631:1524614400000:5831bea008ce9c5bd1858dd9b175309b&language=sv))
 
 * [DASH Prediction Score for Recurrent VTE](https://github.com/gdl-lang/common-clinical-models/wiki/Public-guideline-library#dash-prediction-score-for-recurrent-vte) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/DASH_VTE.v1.dsv?token=444153485f5654452e7631:1546300799000:996a78952adc51ebdb054ebeba18be49&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/DASH_VTE.v1.dsv?token=444153485f5654452e7631:1546300799000:996a78952adc51ebdb054ebeba18be49&language=sv))
 
@@ -103,7 +113,7 @@ _Select a medical specialty below to view the available apps._
 ### Clinical Chemistry
 
 ----------
-* [Anion Gap](https://github.com/gdl-lang/common-clinical-models/wiki/Public-Guideline-Library#anion-gap) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/anion_gap.v1.dsv?token=616e696f6e5f6761702e7631:1523836800000:2b026dff09d6645cf3396ee4829c4ba8&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/anion_gap.v1.dsv?token=616e696f6e5f6761702e7631:1523836800000:2b026dff09d6645cf3396ee4829c4ba8&language=sv))
+* [Anion Gap](https://github.com/gdl-lang/common-clinical-models/wiki/Public-Guideline-Library#anion-gap) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/anion_gap.v1.dsv?token=616e696f6e5f6761702e7631:1524614400000:9152f99eb22f877d3cc9b1ef1c6767b6&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/anion_gap.v1.dsv?token=616e696f6e5f6761702e7631:1524614400000:9152f99eb22f877d3cc9b1ef1c6767b6&language=sv))
 
 * [Bicarbonate Deficit Calculator](https://github.com/gdl-lang/common-clinical-models/wiki/Public-Guideline-Library#bicarbonate-deficit-calculator) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/Bicarbonate_deficit.v1.dsv?token=4269636172626f6e6174655f646566696369742e7631:1546214400000:b531ab3b845a8c03f35ba4d0cbf0a7a9&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/Bicarbonate_deficit.v1.dsv?token=4269636172626f6e6174655f646566696369742e7631:1546214400000:b531ab3b845a8c03f35ba4d0cbf0a7a9&language=sv))
 
@@ -135,11 +145,11 @@ _Select a medical specialty below to view the available apps._
 
 * [Glasgow Coma Scale (GCS)](https://github.com/gdl-lang/common-clinical-models/wiki/Public-guideline-library#glasgow-coma-scale-gcs) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/GCS.v1.dsv?token=4743532e7631:1546300799000:a13f234ff0cce0b9b3bd2b619fd380f3&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/GCS.v1.dsv?token=4743532e7631:1546300799000:a13f234ff0cce0b9b3bd2b619fd380f3&language=sv))
 
-* [Glasgow-Imrie Criteria](https://github.com/gdl-lang/common-clinical-models/wiki/Public-Guideline-Library#glasgow-imrie-criteria) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/Glasgow_imrie.v1.dsv?token=476c6173676f775f696d7269652e7631:1523836800000:d338ad1bd9519267146f47c7f2a47dbb&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/Glasgow_imrie.v1.dsv?token=476c6173676f775f696d7269652e7631:1523836800000:d338ad1bd9519267146f47c7f2a47dbb&language=sv))
+* [Glasgow-Imrie Criteria](https://github.com/gdl-lang/common-clinical-models/wiki/Public-Guideline-Library#glasgow-imrie-criteria) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/Glasgow_imrie.v1.dsv?token=476c6173676f775f696d7269652e7631:1524614400000:90516741bd0a8f9e2e5a4f9968d96aaf&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/Glasgow_imrie.v1.dsv?token=476c6173676f775f696d7269652e7631:1524614400000:90516741bd0a8f9e2e5a4f9968d96aaf&language=sv))
 
-* [HEART Score](https://github.com/gdl-lang/common-clinical-models/wiki/Public-Guideline-Library#heart-score) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/HEART_Score.v1.dsv?token=48454152545f53636f72652e7631:1523836800000:e11a789d1c3cc14afc6ff4d8069bf145&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/HEART_Score.v1.dsv?token=48454152545f53636f72652e7631:1523836800000:e11a789d1c3cc14afc6ff4d8069bf145&language=sv))
+* [HEART Score]( https://github.com/gdl-lang/common-clinical-models/wiki/Public-Guideline-Library#heart-score) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/HEART_Score.v1.dsv?token=48454152545f53636f72652e7631:1524614400000:bc65690517cf3f83906f00201002ba03&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/HEART_Score.v1.dsv?token=48454152545f53636f72652e7631:1524614400000:bc65690517cf3f83906f00201002ba03&language=sv))
 
-* [Pittsburgh Knee Rules](https://github.com/gdl-lang/common-clinical-models/wiki/Public-Guideline-Library#pittsburgh-knee-rules) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/Pittsburgh_knee_rules.v1.dsv?token=506974747362757267685f6b6e65655f72756c65732e7631:1523836800000:2756a2a8bd30c2a2c256e53efe83b15e&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/Pittsburgh_knee_rules.v1.dsv?token=506974747362757267685f6b6e65655f72756c65732e7631:1523836800000:2756a2a8bd30c2a2c256e53efe83b15e&language=sv))
+* [Pittsburgh Knee Rules]( https://github.com/gdl-lang/common-clinical-models/wiki/Public-Guideline-Library#pittsburgh-knee-rules) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/Pittsburgh_knee_rules.v1.dsv?token=506974747362757267685f6b6e65655f72756c65732e7631:1524614400000:35ee3698a56055929bd762528e58419c&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/Pittsburgh_knee_rules.v1.dsv?token=506974747362757267685f6b6e65655f72756c65732e7631:1524614400000:35ee3698a56055929bd762528e58419c&language=sv))
 
 * [Pulmonary Embolism Severity Index (PESI)](https://github.com/gdl-lang/common-clinical-models/wiki/Public-Guideline-Library#pulmonary-embolism-severity-index-pesi) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/PESI.v1.dsv?token=504553492e7631:1546214400000:df1d0b1265968fc16b16afb70e13c881&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/PESI.v1.dsv?token=504553492e7631:1546214400000:df1d0b1265968fc16b16afb70e13c881&language=sv))
 
@@ -149,7 +159,7 @@ _Select a medical specialty below to view the available apps._
 
 * [San Francisco Syncope Rule (SFSR)](https://github.com/gdl-lang/common-clinical-models/wiki/Public-Guideline-Library#san-francisco-syncope-rule-sfsr) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/SFSR.v1.dsv?token=534653522e7631:1546300799000:b2246461662589744ce62b5b2e83ef51&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/SFSR.v1.dsv?token=534653522e7631:1546300799000:b2246461662589744ce62b5b2e83ef51&language=sv))
 
-* [Simplified Pulmonary Embolism Severity Index (sPESI)](https://github.com/gdl-lang/common-clinical-models/wiki/Public-Guideline-Library#simplified-pulmonary-embolism-severity-index-spesi) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/sPESI.v1.dsv?token=73504553492e7631:1523836800000:15c05a11f82ff1a97453dc43cbfd683c&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/sPESI.v1.dsv?token=73504553492e7631:1523836800000:15c05a11f82ff1a97453dc43cbfd683c&language=sv))
+* [Simplified Pulmonary Embolism Severity Index (sPESI)](https://github.com/gdl-lang/common-clinical-models/wiki/Public-Guideline-Library#simplified-pulmonary-embolism-severity-index-spesi) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/sPESI.v1.dsv?token=73504553492e7631:1524614400000:bba4b34e904e5e41d4d2366c2fdb76ca&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/sPESI.v1.dsv?token=73504553492e7631:1524614400000:bba4b34e904e5e41d4d2366c2fdb76ca&language=sv))
 
 * [Vancouver Chest Pain Rule (VCPR)](https://github.com/gdl-lang/common-clinical-models/wiki/Public-Guideline-Library#vancouver-chest-pain-rule-vcpr) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/Vancouver_CPR.v1.dsv?token=56616e636f757665725f4350522e7631:1546300799000:9296d606513ca5e7268bde5a1a2b1e68&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/Vancouver_CPR.v1.dsv?token=56616e636f757665725f4350522e7631:1546300799000:9296d606513ca5e7268bde5a1a2b1e68&language=sv))
 
@@ -231,7 +241,7 @@ _Select a medical specialty below to view the available apps._
 ----------
 * [ABCD2 Score](https://github.com/gdl-lang/common-clinical-models/wiki/Public-Guideline-Library#abcd2-score) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/ABCD2.v1.dsv?token=41424344322e7631:1546300799000:29d369f63178b61a114751bf08656db9&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/ABCD2.v1.dsv?token=41424344322e7631:1546300799000:29d369f63178b61a114751bf08656db9&language=sv))
 
-* [Douleur Neuropathique 4 (DN4)](https://github.com/gdl-lang/common-clinical-models/wiki/Public-Guideline-Library#douleur-neuropathique-4-questions-dn4) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/DN4.v1.dsv?token=444e342e7631:1523836800000:3b3b634a720c72b3c1b66d7450864437&language=en))
+* [Douleur Neuropathique 4 (DN4)](https://github.com/gdl-lang/common-clinical-models/wiki/Public-Guideline-Library#douleur-neuropathique-4-questions-dn4) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/DN4.v1.dsv?444e342e7631:1524614400000:0ea5fbed9d0dc6609b0e39e97685db00&language=en))
 
 * [Intracerebral Haemorrhage Risk Tool (ICH)](https://github.com/gdl-lang/common-clinical-models/wiki/Public-guideline-library#intracerebral-haemorrhage-risk-tool-ich) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/ICH.v1.dsv?token=4943482e7631:1546300799000:91fb1bd872f0032b0bf20cb98d601306&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/ICH.v1.dsv?token=4943482e7631:1546300799000:91fb1bd872f0032b0bf20cb98d601306&language=sv))
 
@@ -243,7 +253,7 @@ _Select a medical specialty below to view the available apps._
 
 * [National Institutes of Health Stroke Scale (NIHSS)](https://github.com/gdl-lang/common-clinical-models/wiki/Public-Guideline-Library#national-institutes-of-health-stroke-scale-nihss) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/NIHSS.v1.dsv?token=4e494853532e7631:1546300799000:a7cd87b01addd0633d7958337ac6f061&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/NIHSS.v1.dsv?token=4e494853532e7631:1546300799000:a7cd87b01addd0633d7958337ac6f061&language=sv))
 
-* [Neuropathy Pain Scale (NPS)](https://github.com/gdl-lang/common-clinical-models/wiki/Public-Guideline-Library#neuropathy-pain-scale-nps) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/NPS.v1.dsv?token=4e50532e7631:1523836800000:ecc6111141f0a06c3d897e3cbd95e471&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/NPS.v1.dsv?token=4e50532e7631:1523836800000:ecc6111141f0a06c3d897e3cbd95e471&language=sv))
+* [Neuropathy Pain Scale (NPS)](https://github.com/gdl-lang/common-clinical-models/wiki/Public-guideline-library#neuropathy-pain-scale-nps) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/NPS.v1.dsv?token=4e50532e7631:1524614400000:34b41c8e21b390e506491a3e87cd331e&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/NPS.v1.dsv?token=4e50532e7631:1524614400000:34b41c8e21b390e506491a3e87cd331e&language=sv))
 
 ----------
 ### Obstetrics
@@ -251,7 +261,7 @@ _Select a medical specialty below to view the available apps._
 ----------
 * [Bishop Score](https://github.com/gdl-lang/common-clinical-models/wiki/Public-Guideline-Library#bishop-score) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/Bishop.v1.dsv?token=426973686f702e7631:1546300799000:18109583a6a7953c861d8ed2aabb7ed4&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/Bishop.v1.dsv?token=426973686f702e7631:1546300799000:18109583a6a7953c861d8ed2aabb7ed4&language=sv))
 
-* [Pregnancy Due Date](https://github.com/gdl-lang/common-clinical-models/wiki/Public-Guideline-Library#pregnancy-due-date) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/Pregnancy_due_date.v1.dsv?token=507265676e616e63795f6475655f646174652e7631:1523836800000:64c3dd9b7eb7aeb65a370b81e0b3b3cd&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/Pregnancy_due_date.v1.dsv?token=507265676e616e63795f6475655f646174652e7631:1523836800000:64c3dd9b7eb7aeb65a370b81e0b3b3cd&language=sv))
+* [Pregnancy Due Date](https://github.com/gdl-lang/common-clinical-models/wiki/Public-Guideline-Library#pregnancy-due-date) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/Pregnancy_due_date.v1.dsv?token=507265676e616e63795f6475655f646174652e7631:1524614400000:55510eb2740a0855faf90f5df0fe2f04&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/Pregnancy_due_date.v1.dsv?token=507265676e616e63795f6475655f646174652e7631:1524614400000:55510eb2740a0855faf90f5df0fe2f04&language=sv))
 
 * [VBAC Risk Score for Successful Vaginal Delivery (VBAC)](https://github.com/gdl-lang/common-clinical-models/wiki/Public-Guideline-Library#vbac-risk-score-for-successful-vaginal-delivery-vbac) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/VBAC.v1.dsv?token=564241432e7631:1546214400000:3fd443beaf253358af0b393e20d714ba&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/VBAC.v1.dsv?token=564241432e7631:1546214400000:3fd443beaf253358af0b393e20d714ba&language=sv))
 ----------
@@ -265,7 +275,7 @@ _Select a medical specialty below to view the available apps._
 
 * [Gleason Score](https://github.com/gdl-lang/common-clinical-models/wiki/Public-Guideline-Library#gleason-score) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/Gleason_score.v1.dsv?token=476c6561736f6e5f73636f72652e7631:1546214400000:fa1179e548a277a24329aa838e3c3ab6&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/Gleason_score.v1.dsv?token=476c6561736f6e5f73636f72652e7631:1546214400000:fa1179e548a277a24329aa838e3c3ab6&language=sv))
 
-* [Heng Score](https://github.com/gdl-lang/common-clinical-models/wiki/Public-Guideline-Library#heng-score-for-metastatic-renal-cell-carcinoma-prognosis) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/Heng_score.v1.dsv?token=48656e675f73636f72652e7631:1523836800000:733446229c8b5b834d8cea2f852011dd&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/Heng_score.v1.dsv?token=48656e675f73636f72652e7631:1523836800000:733446229c8b5b834d8cea2f852011dd&language=sv))
+* [Heng Score]( https://github.com/gdl-lang/common-clinical-models/wiki/Public-Guideline-Library#heng-score-for-metastatic-renal-cell-carcinoma-prognosis) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/Heng_score.v1.dsv?token=48656e675f73636f72652e7631:1524614400000:7edc7eb755a1f0e863aa4f5c42aeb8ef&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/Heng_score.v1.dsv?token=48656e675f73636f72652e7631:1524614400000:7edc7eb755a1f0e863aa4f5c42aeb8ef&language=sv))
 
 * [SSIGN Score for Clear Cell Renal Cell Carcinoma](https://github.com/gdl-lang/common-clinical-models/wiki/Public-Guideline-Library#ssign-score-for-clear-cell-renal-cell-carcinoma) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/SSIGN_ccRCC.v1.dsv?token=535349474e5f63635243432e7631:1546214400000:f261885cf4310ac0e7666f38334047f0&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/SSIGN_ccRCC.v1.dsv?token=535349474e5f63635243432e7631:1546214400000:f261885cf4310ac0e7666f38334047f0&language=sv))
 
@@ -291,7 +301,7 @@ _Select a medical specialty below to view the available apps._
 
 * [Behavioral Observational Pain Scale (BOPS)](https://github.com/gdl-lang/common-clinical-models/wiki/Public-Guideline-Library#behavioral-observational-pain-scale-bops) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/BOPS.v1.dsv?token=424f50532e7631:1546214400000:8539e690c81ab32231425335cd068f4d&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/BOPS.v1.dsv?token=424f50532e7631:1546214400000:8539e690c81ab32231425335cd068f4d&language=sv))
 
-* [Children's Hospital of Eastern Ontario Pain Scale (CHEOPS)](https://github.com/gdl-lang/common-clinical-models/wiki/Public-Guideline-Library#childrens-hospital-of-eastern-ontario-pain-scale-cheops) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/CHEOPS.v1.dsv?token=4348454f50532e7631:1523836800000:218ef54f521202b540c5f689a8a2f129&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/CHEOPS.v1.dsv?token=4348454f50532e7631:1523836800000:218ef54f521202b540c5f689a8a2f129&language=sv))
+* [Children's Hospital of Eastern Ontario Pain Scale (CHEOPS)]( https://github.com/gdl-lang/common-clinical-models/wiki/Public-Guideline-Library#childrens-hospital-of-eastern-ontario-pain-scale-cheops) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/CHEOPS.v1.dsv?token=4348454f50532e7631:1524614400000:587299728414de5857d0b88a6bb919c3&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/CHEOPS.v1.dsv?token=4348454f50532e7631:1524614400000:587299728414de5857d0b88a6bb919c3&language=sv))
 
 * [Height Potential](https://github.com/gdl-lang/common-clinical-models/wiki/Public-Guideline-Library#height-potential) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/Height_potential.v1.dsv?4865696768745f706f74656e7469616c2e7631:1546214400000:413bc1fc35aa5d6530dd61022356f66a&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/Height_potential.v1.dsv?4865696768745f706f74656e7469616c2e7631:1546214400000:413bc1fc35aa5d6530dd61022356f66a&language=sv))
 
@@ -299,7 +309,7 @@ _Select a medical specialty below to view the available apps._
 
 * [Pediatric Crohn's Disease Activity Index (PCDAI)](https://github.com/gdl-lang/common-clinical-models/wiki/Public-Guideline-Library#pediatric-crohns-disease-activity-index-pcdai) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/PCDAI.v1.dsv?token=50434441492e7631:1546214400000:4939eb558a4f03490cc8504024e43287&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/PCDAI.v1.dsv?token=50434441492e7631:1546214400000:4939eb558a4f03490cc8504024e43287&language=sv))
 
-* [Pediatric Early Warning Score (PEWS)](https://github.com/gdl-lang/common-clinical-models/wiki/Public-Guideline-Library#pediatric-early-warning-score-pews) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/PEWS.v1.dsv?token=504557532e7631:1546214400000:9e3dee156fe0fbb549d833f100d055fa&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/PEWS.v1.dsv?token=504557532e7631:1546214400000:9e3dee156fe0fbb549d833f100d055fa&language=sv))
+* [Pediatric Early Warning Score (PEWS)](https://github.com/gdl-lang/common-clinical-models/wiki/Public-Guideline-Library#strongkids-nutritional-risk-screening) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/PEWS.v1.dsv?token=504557532e7631:1546214400000:9e3dee156fe0fbb549d833f100d055fa&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/PEWS.v1.dsv?token=504557532e7631:1546214400000:9e3dee156fe0fbb549d833f100d055fa&language=sv))
 
 * [Pediatric Glasgow Coma Scale (pGCS)](https://github.com/gdl-lang/common-clinical-models/wiki/Public-Guideline-Library#pediatric-glasgow-coma-scale-pgcs) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/pGCS.v1.dsv?token=704743532e7631:1546214400000:10c0fb8086496e479c30eb86025321cb&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/pGCS.v1.dsv?token=704743532e7631:1546214400000:10c0fb8086496e479c30eb86025321cb&language=sv))
 
@@ -323,7 +333,7 @@ _Select a medical specialty below to view the available apps._
 
 * [Dutch Lipid Clinic Network Criteria (DLCN)](https://github.com/gdl-lang/common-clinical-models/wiki/Public-Guideline-Library#dutch-lipid-clinic-network-criteria-dlcn) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/DLCN.v1.dsv?token=444c434e2e7631:1546214400000:aa6a6de9664be5a3f1251ed978376fe3&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/DLCN.v1.dsv?token=444c434e2e7631:1546214400000:aa6a6de9664be5a3f1251ed978376fe3&language=sv))
 
-* [Electronic Frailty Index](https://github.com/gdl-lang/common-clinical-models/wiki/Public-Guideline-Library#electronic-frailty-index-efi) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/Electronic_Frailty_Index.v1.dsv?token=456c656374726f6e69635f467261696c74795f496e6465782e7631:1523836800000:0e4410244a1b180aefd3388821758ba7&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/Electronic_Frailty_Index.v1.dsv?token=456c656374726f6e69635f467261696c74795f496e6465782e7631:1523836800000:0e4410244a1b180aefd3388821758ba7&language=sv))
+* [Electronic Frailty Index](https://github.com/gdl-lang/common-clinical-models/wiki/Public-Guideline-Library#electronic-frailty-index-efi) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/Electronic_Frailty_Index.v1.dsv?token=456c656374726f6e69635f467261696c74795f496e6465782e7631:1524614400000:c3c3000615cd8a52a082a9e0936baf41&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/Electronic_Frailty_Index.v1.dsv?token=456c656374726f6e69635f467261696c74795f496e6465782e7631:1524614400000:c3c3000615cd8a52a082a9e0936baf41&language=sv))
 
 * [Epworth Sleepiness Scale](https://github.com/gdl-lang/common-clinical-models/wiki/Public-Guideline-Library#epworth-sleepiness-scale) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/ESS.v1.dsv?token=4553532e7631:1546300799000:c9a859d9cbb453b5d54dfcdca9b4a0b4&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/ESS.v1.dsv?token=4553532e7631:1546300799000:c9a859d9cbb453b5d54dfcdca9b4a0b4&language=sv))
 
@@ -388,7 +398,7 @@ _Select a medical specialty below to view the available apps._
 
 * [Quick Inventory of Depressive Symptomology (QIDS)](https://github.com/gdl-lang/common-clinical-models/wiki/Public-guideline-library#quick-inventory-of-depressive-symptomology-qids) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/QIDS.v1.dsv?token=514944532e7631:1546300799000:bbe5f3e6ff0f704bb8e4bdae10732289&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/QIDS.v1.dsv?token=514944532e7631:1546300799000:bbe5f3e6ff0f704bb8e4bdae10732289&language=sv))
 
-* [Ritvo Autism and Asperger Diagnostic Scale 14 (RAADS-14)](https://github.com/gdl-lang/common-clinical-models/wiki/Public-Guideline-Library#ritvo-autism-and-asperger-diagnostic-scale-14-raads-14) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/RAADS-14.v1.dsv?token=52414144532d31342e7631:1523836800000:ca238b6070b7869c2810ed17388f2ca5&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/RAADS-14.v1.dsv?token=52414144532d31342e7631:1523836800000:ca238b6070b7869c2810ed17388f2ca5&language=sv))
+* [Ritvo Autism and Asperger Diagnostic Scale 14 (RAADS-14)](https://github.com/gdl-lang/common-clinical-models/wiki/Public-Guideline-Library#ritvo-autism-and-asperger-diagnostic-scale-14-raads-14) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/RAADS-14.v1.dsv?token=52414144532d31342e7631:1524614400000:c61047f272ff35d02fa782ad5a574ca3&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/RAADS-14.v1.dsv?token=52414144532d31342e7631:1524614400000:c61047f272ff35d02fa782ad5a574ca3&language=sv))
 
 * [Social Phobia Inventory (SPIN)](https://github.com/gdl-lang/common-clinical-models/wiki/Public-guideline-library#social-phobia-inventory-spin) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/SPIN.v1.dsv?token=5350494e2e7631:1546300799000:a25f68a0480d8381bae25363b231d43e&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/SPIN.v1.dsv?token=5350494e2e7631:1546300799000:a25f68a0480d8381bae25363b231d43e&language=sv))
 
@@ -402,9 +412,9 @@ _Select a medical specialty below to view the available apps._
 
 ----------
 
-* [GAP Index](https://github.com/gdl-lang/common-clinical-models/wiki/Public-Guideline-Library#gap-index-for-idiopathic-pulmonary-fibrosis-mortality) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/GAP_Index.v1.dsv?token=4741505f496e6465782e7631:1523836800000:f6439cc7730e9adee70587e954a8eacb&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/GAP_Index.v1.dsv?token=4741505f496e6465782e7631:1523836800000:f6439cc7730e9adee70587e954a8eacb&language=sv))
+* [GAP Index](https://github.com/gdl-lang/common-clinical-models/wiki/Public-guideline-library#gap-index-for-idiopathic-pulmonary-fibrosis-mortality) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/GAP_Index.v1.dsv?token=4741505f496e6465782e7631:1524614400000:c3fde4eddc84eaa0ede0fb8c07e0d6db&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/GAP_Index.v1.dsv?token=4741505f496e6465782e7631:1524614400000:c3fde4eddc84eaa0ede0fb8c07e0d6db&language=sv))
 
-* [Manchester Score for small cell lung cancer](https://github.com/gdl-lang/common-clinical-models/wiki/Public-Guideline-Library#manchester-score-for-small-cell-lung-cancer) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/Manchester_score.v1.dsv?token=4d616e636865737465725f73636f72652e7631:1523836800000:e39335f7dd5464cccfb29cd01380af0c&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/Manchester_score.v1.dsv?token=4d616e636865737465725f73636f72652e7631:1523836800000:e39335f7dd5464cccfb29cd01380af0c&language=sv))
+* [Manchester Score for small cell lung cancer](https://github.com/gdl-lang/common-clinical-models/wiki/Public-Guideline-Library#manchester-score-for-small-cell-lung-cancer) - ([_ENG_](https://common-clinical-models.cambiocds.com/km/views/execution/Manchester_score.v1.dsv?token=4d616e636865737465725f73636f72652e7631:1524614400000:291e98e550e688842be5382fbc659431&language=en))/([_SWE_](https://common-clinical-models.cambiocds.com/km/views/execution/Manchester_score.v1.dsv?token=4d616e636865737465725f73636f72652e7631:1524614400000:291e98e550e688842be5382fbc659431&language=sv))
 
 ----------
 
@@ -442,6 +452,13 @@ _Select a medical specialty below to view the available apps._
 
 ----------
 
+### CDS Summer App Challenge 2017
+
+----------
+* [Combined Critical Illness Recognition in All Ages](https://common-clinical-models.cambiocds.com/km/views/execution/Peds_Sirs2.v1.dsv?token=506564735f53697273322e7631:1524614400000:151a19fadb978567bc4562e1a18fc71c&language=en)
+* [HIV and Malaria Co-Infection Medication](https://common-clinical-models.cambiocds.com/km/views/execution/HIV_Malaria.v1.dsv?token=4849565f4d616c617269612e7631:1524614400000:671c033cbcae4a9310878037eb3ff783&language=en)
+* [Estimated Glomerular Filtration Rate LM-Rev](https://common-clinical-models.cambiocds.com/km/views/execution/eGFR_LM_Rev.v1.dsv?token=654746525f4c4d5f5265762e7631:1524614400000:124f123c80f1feffc0aea0c5f66cfee1&language=en)
+----------
 ### Disclaimer
 
 _The applications presented on this page have been published for **demonstration purposes** only and should **NOT** be used to make medical decisions in their current state. The apps are not intended to replace clinical judgement and all clinical information must be validated by the user prior to use. The user assumes sole responsibility for any decisions made or actions taken based on information generated by the CDS applications. Cambio Healthcare Systems and the individual authors of the published clinical models assume no liability of any kind._
