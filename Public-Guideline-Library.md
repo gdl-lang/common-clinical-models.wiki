@@ -653,7 +653,7 @@ _Select a medical specialty below to view the available apps._
 #### Archetype dependencies
 - openEHR-EHR-OBSERVATION.four_ts_heparin_induced_thrombocytopenia.v1 (NEW)
 
-#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/4Ts_HIT.v1.dsv?token=3454735f4849542e7631:1546214400000:db06f312e51d51b8c29bb23bcc2d43a3&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/4Ts_HIT.v1.dsv?token=3454735f4849542e7631:1546214400000:db06f312e51d51b8c29bb23bcc2d43a3&language=sv))
+#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/4TS_HIT_combined/1?language=en))/([SWE](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/4TS_HIT_combined/1?language=sv))
 ----------
 # Intensive Care
 ### <b>Basal Metabolic Rate Calculator</b> (BMR)
