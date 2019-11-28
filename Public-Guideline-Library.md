@@ -814,7 +814,7 @@ _Select a medical specialty below to view the available apps._
 - openEHR-EHR-OBSERVATION.basic_demographic.v1 (NEW)
 - openEHR-EHR-OBSERVATION.blood_pressure.v1 (openEHR CKM)
 
-#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/ABCD2.v1.dsv?token=41424344322e7631:1546300799000:29d369f63178b61a114751bf08656db9&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/ABCD2.v1.dsv?token=41424344322e7631:1546300799000:29d369f63178b61a114751bf08656db9&language=sv))
+#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/ABCD2_score_combined/1?language=en))/([SWE](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/ABCD2_score_combined/1?language=sv))
 ----------
 ### <b>Douleur Neuropathique 4 Questions</b> (DN4)
 #### Description
