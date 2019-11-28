@@ -748,7 +748,7 @@ _Select a medical specialty below to view the available apps._
 - openEHR-EHR-OBSERVATION.acr_assessment_kdigo.v1 (NEW)
 - openEHR-EHR-OBSERVATION.lab_test-microalbumin.v1 (openEHR CKM)
 
-#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/ACR.v1.dsv?token=4143522e7631:1546300799000:bdb8cfdc3f63a4868933dd208a31114b&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/ACR.v1.dsv?token=4143522e7631:1546300799000:bdb8cfdc3f63a4868933dd208a31114b&language=sv))
+#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/ACR_Calculation_combined/1?language=en))/([SWE](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/ACR_Calculation_combined/1?language=sv))
 ----------
 ### <b>Charlson Comorbidity Index</b> (CCI)
 #### Description
