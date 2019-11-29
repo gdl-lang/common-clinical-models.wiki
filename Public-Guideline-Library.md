@@ -1333,7 +1333,7 @@ _Select a medical specialty below to view the available apps._
 #### Archetype dependencies
 - openEHR-EHR-OBSERVATION.as_18.v1 (NEW)
 
-#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/AS-18.v1.dsv?token=41532d31382e7631:1546300799000:95cabf5da9db2abd32698652e07c49cf&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/AS-18.v1.dsv?token=41532d31382e7631:1546300799000:95cabf5da9db2abd32698652e07c49cf&language=sv))
+#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/AS-18_combined/1?language=en))/([SWE](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/AS-18_combined/1?language=sv))
 ----------
 ### <b>CAGE</b>
 #### Description
