@@ -1560,7 +1560,7 @@ _Select a medical specialty below to view the available apps._
 - openEHR-EHR-OBSERVATION.history_prior_medical_diagnoses.v1 (NEW)
 - openEHR-EHR-OBSERVATION.lab_test-uric_acid.v1 (NEW)
 
-#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/Acute_Gout.v1.dsv?token=41637574655f476f75742e7631:1546300799000:6f7b9955dbdba734d506df7092cefcc9&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/Acute_Gout.v1.dsv?token=41637574655f476f75742e7631:1546300799000:6f7b9955dbdba734d506df7092cefcc9&language=sv))
+#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Acute_gout_diagnosis_rule_combined/1?language=en))
 ----------
 ### <b>Clinical Disease Activity Index</b> (CDAI)
 #### Description
