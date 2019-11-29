@@ -1324,7 +1324,7 @@ _Select a medical specialty below to view the available apps._
 #### Archetype dependencies
 - openEHR-EHR-OBSERVATION.asrs_for_adhd.v1 (NEW)
 
-#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/ASRS.v1.dsv?token=415352532e7631:1546300799000:09d486687c501bf1ecf8483064fbd19b&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/ASRS.v1.dsv?token=415352532e7631:1546300799000:09d486687c501bf1ecf8483064fbd19b&language=sv))
+#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/ASRS_ADHD_combined/1?language=en))/([SWE](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/ASRS_ADHD_combined/1?language=sv))
 ----------
 ### <b>Affective Self Rating Scale</b> (AS-18)
 #### Description
