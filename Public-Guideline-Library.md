@@ -314,7 +314,7 @@ _Select a medical specialty below to view the available apps._
 - openEHR-EHR-OBSERVATION.lab_test-urea_and_electrolytes.v1 (openEHR CKM)
 - openEHR-EHR-EVALUATION.anion_gap_delta_ratio_evaluation.v1 (NEW)
 
-#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/anion_gap.v1.dsv?token=616e696f6e5f6761702e7631:1523836800000:2b026dff09d6645cf3396ee4829c4ba8&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/anion_gap.v1.dsv?token=616e696f6e5f6761702e7631:1523836800000:2b026dff09d6645cf3396ee4829c4ba8&language=sv))
+#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Anion_gap_combined/1?language=en))/([SWE](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Anion_gap_combined/1?language=sv))
 ----------
 ### <b>Bicarbonate Deficit Calculator</b> 
 #### Description
