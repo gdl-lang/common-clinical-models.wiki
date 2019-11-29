@@ -63,7 +63,7 @@ _Select a medical specialty below to view the available apps._
 - openEHR-EHR-OBSERVATION.lab_test-full_blood_count.v1 (openEHR CKM)
 - openEHR-EHR-EVALUATION.ATRIA_bleeding_risk_score.v1 (NEW)
 
-#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/ATRIA_bleeding_risk.v1.dsv?token=41545249415f626c656564696e675f7269736b2e7631:1546300799000:debfc531d8b3dd663e52e9b837411c20&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/ATRIA_bleeding_risk.v1.dsv?token=41545249415f626c656564696e675f7269736b2e7631:1546300799000:debfc531d8b3dd663e52e9b837411c20&language=sv))
+#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/ATRIA_bleeding_risk_score_combined/1?language=en))/([SWE](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/ATRIA_bleeding_risk_score_combined/1?language=sv))
 ----------
 ### <b>ATRIA Stroke Risk Score</b>
 #### Description
