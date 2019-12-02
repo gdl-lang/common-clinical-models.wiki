@@ -1141,7 +1141,7 @@ _Select a medical specialty below to view the available apps._
 - openEHR-EHR-OBSERVATION.height.v1 (openEHR CKM)
 
 
-#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/BMI.v1.dsv?token=424d492e7631:1546300799000:f9d8373aef9a0e001982a857d67500f8&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/BMI.v1.dsv?token=424d492e7631:1546300799000:f9d8373aef9a0e001982a857d67500f8&language=sv))
+#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/BMI_combined/1?language=en))/([SWE](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/BMI_combined/1?language=sv))
 ----------
 ### <b>Body Surface Area (Dubois)</b> (BSA-Dubois)
 #### Description
