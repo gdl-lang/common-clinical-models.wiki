@@ -1032,7 +1032,7 @@ _Select a medical specialty below to view the available apps._
 - openEHR-EHR-OBSERVATION.behavioral_observational_pain_scale_pediatric.v1 (NEW)
 - openEHR-EHR-EVALUATION.behavioral_observational_pain_scale_pediatric_assessment.v1 (NEW)
 
-#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/BOPS.v1.dsv?token=424f50532e7631:1546214400000:8539e690c81ab32231425335cd068f4d&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/BOPS.v1.dsv?token=424f50532e7631:1546214400000:8539e690c81ab32231425335cd068f4d&language=sv))
+#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/BOPS_combined/1?language=en))/([SWE](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/BOPS_combined/1?language=sv))
 ----------
 ### <b>Children's Hospital of Eastern Ontario Pain Scale</b> (CHEOPS)
 #### Description
