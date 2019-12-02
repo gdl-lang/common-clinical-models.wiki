@@ -76,7 +76,7 @@ _Select a medical specialty below to view the available apps._
 - openEHR-EHR-OBSERVATION.history_prior_medical_diagnosis.v1 (NEW)
 - openEHR-EHR-OBSERVATION.lab_test_microalbumin.v1 (openEHR CKM)
 
-#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/ATRIA.v1.dsv?token=41545249412e7631:1546300799000:3dcf54b91961160aebb39860f3c22805&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/ATRIA.v1.dsv?token=41545249412e7631:1546300799000:3dcf54b91961160aebb39860f3c22805&language=sv))
+#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/ATRIA_stroke_risk_score_combined/1?language=en))/([SWE](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/ATRIA_stroke_risk_score_combined/1?language=sv))
 ----------
 ### <b>CHA2DS2-VASc Score</b>
 #### Description
