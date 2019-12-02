@@ -1692,6 +1692,18 @@ ABC score was the simplest and the quickest, but least accurate (13.1%), in an e
 
 #### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/TASH.v1.dsv?token=544153482e7631:1546300799000:562a198b04b4d001211cf50c145b2fe3&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/TASH.v1.dsv?token=544153482e7631:1546300799000:562a198b04b4d001211cf50c145b2fe3&language=sv))
 ----------
+### <b>Canadian CT Head Injury/Trauma Rule</b>
+#### Description
+- The Canadian CT Head Injury/Trauma Rule (CCHR) provides clinicians a method to exclude patients with a head injury from having to have unnecessary imaging.
+
+#### Archetype dependencies
+- openEHR-EHR-OBSERVATION.canadian_ct_head_injury_rule.v1 (NEW)
+- openEHR-EHR-OBSERVATION.basic_demographic.v1 (NEW)
+- openEHR-EHR-OBSERVATION.glasgow_coma_scale.v1 (openEHR CKM)
+- openEHR-EHR-EVALUATION.canadian_ct_head_injury_assessment.v1 (NEW)
+
+#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Canadian_CT_head_injury_rule_combined/1?language=en))
+----------
 
 ### Disclaimer
 
