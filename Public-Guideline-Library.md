@@ -729,6 +729,16 @@ _Select a medical specialty below to view the available apps._
 
 #### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/SOFA.v1.dsv?token=534f46412e7631:1546300799000:d384ae80e02e4915e812013ce9d22ebc&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/SOFA.v1.dsv?token=534f46412e7631:1546300799000:d384ae80e02e4915e812013ce9d22ebc&language=sv))
 ----------
+### <b>Behavioral Pain Scale</b> (BPS)
+#### Description
+- BPS: Behavioral Pain Scale (BPS) for Pain Assessment in Intubated Patients is a tool to help assess the severity of pain among intubated patients.
+
+#### Archetype dependencies
+- openEHR-EHR-OBSERVATION.behavioural_pain_scale_for_intubated_patients.v1 (NEW)
+- openEHR-EHR-EVALUATION.behavioural_pain_scale_assessment.v1 (NEW)
+
+#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/BPS_combined/1?language=en))
+----------
 # Neonatology
 ### <b>Apgar Score</b>
 #### Description
