@@ -1052,7 +1052,7 @@ _Select a medical specialty below to view the available apps._
 - openEHR-EHR-OBSERVATION.cheops_for_post_op_pediatric_pain.v1 (NEW)
 - openEHR-EHR-EVALUATION.cheops_for_pediatric_pain_assessment.v1 (NEW)
 
-#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/CHEOPS.v1.dsv?token=4348454f50532e7631:1523836800000:218ef54f521202b540c5f689a8a2f129&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/CHEOPS.v1.dsv?token=4348454f50532e7631:1523836800000:218ef54f521202b540c5f689a8a2f129&language=sv))
+#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Cheops_for_post_op_pediatric_pain_combined/1?language=en))/([SWE](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Cheops_for_post_op_pediatric_pain_combined/1?language=sv))
 ----------
 ### <b>Height Potential</b> 
 #### Description
