@@ -1361,7 +1361,7 @@ _Select a medical specialty below to view the available apps._
 #### Archetype dependencies
 - openEHR-EHR-OBSERVATION.ciwa_ar_questionnaire.v1 (NEW)
 
-#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/CIWA-Ar.v1.dsv?token=434957412d41722e7631:1546300799000:d25e67d64339165612363b6a61559b91&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/CIWA-Ar.v1.dsv?token=434957412d41722e7631:1546300799000:d25e67d64339165612363b6a61559b91&language=sv))
+#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/CIWA-Ar_combined/1?language=en))/([SWE](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/CIWA-Ar_combined/1?language=sv))
 ----------
 ### <b>Clinical Opiate Withdrawal Score</b> (COWS)
 #### Description
