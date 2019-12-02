@@ -891,7 +891,7 @@ _Select a medical specialty below to view the available apps._
 - openEHR-EHR-OBSERVATION.bishop_score.v1 (NEW)
 - openEHR-EHR-EVALUATION.bishop_score_assessment.v1 (NEW)
 
-#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/Bishop.v1.dsv?token=426973686f702e7631:1546300799000:18109583a6a7953c861d8ed2aabb7ed4&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/Bishop.v1.dsv?token=426973686f702e7631:1546300799000:18109583a6a7953c861d8ed2aabb7ed4&language=sv))
+#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Bishop-score_combined/1?language=en))/([SWE](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Bishop-score_combined/1?language=sv))
 ----------
 ### <b>Pregnancy Due Date</b>
 #### Description
