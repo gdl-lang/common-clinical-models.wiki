@@ -1352,7 +1352,7 @@ _Select a medical specialty below to view the available apps._
 #### Archetype dependency
 - openEHR-EHR-OBSERVATION.cage.v1 (NEW)
 
-#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/CAGE.v1.dsv?token=434147452e7631:1546214400000:c048b1aa3f08cb9d7cfd421b8eeb8783&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/CAGE.v1.dsv?token=434147452e7631:1546214400000:c048b1aa3f08cb9d7cfd421b8eeb8783&language=sv))
+#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/CAGE_combined/1?language=en))/([SWE](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/CAGE_combined/1?language=sv))
 ----------
 ### <b>Clinical Institute Withdrawal Assessment for Alcohol scale - revised</b> (CIWA-Ar)
 #### Description
