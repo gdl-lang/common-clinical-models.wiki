@@ -421,7 +421,7 @@ _Select a medical specialty below to view the available apps._
 - openEHR-EHR-OBSERVATION.blood_pressure.v1 (openEHR CKM)
 - openEHR-EHR-OBSERVATION.ets.v1 (NEW)
 
-#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/ETS.v1.dsv?token=4554532e7631:1546300799000:2e4d9699c5e3065ca65c8281b776341d&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/ETS.v1.dsv?token=4554532e7631:1546300799000:2e4d9699c5e3065ca65c8281b776341d&language=sv))
+#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/ETS_combined/1?language=en))/([SWE](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/ETS_combined/1?language=sv))
 ----------
 ### <b>Glasgow-Blatchford Bleeding Score</b> 
 #### Description
