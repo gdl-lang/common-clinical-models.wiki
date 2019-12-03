@@ -1217,7 +1217,7 @@ _Select a medical specialty below to view the available apps._
 - openEHR-EHR-OBSERVATION.epworth_sleepiness_scale.v1 (NEW)
 - openEHR-EHR-EVALUATION.epworth_sleepiness_scale_assessment.v1 (NEW)
 
-#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/ESS.v1.dsv?token=4553532e7631:1546300799000:c9a859d9cbb453b5d54dfcdca9b4a0b4&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/ESS.v1.dsv?token=4553532e7631:1546300799000:c9a859d9cbb453b5d54dfcdca9b4a0b4&language=sv))
+#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/ESS_combined/1?language=en))/([SWE](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/ESS_combined/1?language=sv))
 ----------
 ### <b>Estimated PEF-value</b>
 #### Description
