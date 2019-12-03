@@ -1238,7 +1238,7 @@ _Select a medical specialty below to view the available apps._
 - openEHR-EHR-OBSERVATION.feverpain_for_strep_throat.v1 (NEW)
 - openEHR-EHR-EVALUATION.feverpain_strep_assessment.v1 (NEW)
 
-#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/FeverPAIN.v1.dsv?token=46657665725041494e2e7631:1546214400000:371c188d0e99ea1fe8622aeaf415f6df&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/FeverPAIN.v1.dsv?token=46657665725041494e2e7631:1546214400000:371c188d0e99ea1fe8622aeaf415f6df&language=sv))
+#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/FeverPAIN_Strep_combined/1?language=en))/([SWE](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/FeverPAIN_Strep_combined/1?language=sv))
 ----------
 ### <b>Ideal Body Weight</b> (IBW)
 #### Description
