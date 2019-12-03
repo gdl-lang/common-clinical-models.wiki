@@ -777,7 +777,7 @@ _Select a medical specialty below to view the available apps._
 #### Archetype dependencies
 - openEHR-EHR-OBSERVATION.lab_test-fractional_sodium_excretion.v1 (openEHR CKM)
 
-#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/FENa.v1.dsv?token=46454e612e7631:1546300799000:dd00df106dd9e606ac00012da4052686&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/FENa.v1.dsv?token=46454e612e7631:1546300799000:dd00df106dd9e606ac00012da4052686&language=sv))
+#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Fractional_sodium_excretion_combined/1?language=en))/([SWE](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Fractional_sodium_excretion_combined/1?language=sv))
 ----------
 ### <b>Fractional Excretion of Urea</b> (FEUrea)
 #### Description
