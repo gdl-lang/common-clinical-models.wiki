@@ -595,6 +595,16 @@ _Select a medical specialty below to view the available apps._
 
 #### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/MELD.v1.dsv?token=4d454c442e7631:1546300799000:fe4879610a670690b829250a44e41cfc&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/MELD.v1.dsv?token=4d454c442e7631:1546300799000:fe4879610a670690b829250a44e41cfc&language=sv))
 ----------
+### <b>Hepatic encephalopathy grades</b>
+#### Description
+- The Hepatic encephalopathy grading system uses the West Haven Criteria for staging hepatic encephalopathy.
+
+#### Archetype dependencies
+- openEHR-EHR-OBSERVATION.hepatic_encephalopathy_grades.v1 (NEW)
+- openEHR-EHR-EVALUATION.hepatic_encephalopathy_grades_assessment.v1 (NEW)
+
+#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Hepatic_encephalopathy_grades_combined/1?language=en))
+----------
 # Geriatrics
 ### <b>Abbey Pain Scale</b> (APS)
 #### Description
