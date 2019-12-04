@@ -898,7 +898,7 @@ _Select a medical specialty below to view the available apps._
 
 #### Archetype dependencies
 - openEHR-EHR-OBSERVATION.basic_demographic.v1 (NEW)
-- openEHR-EHR-OBSERVATION.glasgow_coma_scale.v1 (NEW)
+- openEHR-EHR-OBSERVATION.glasgow_coma_scale.v1 (openEHR CKM)
 - openEHR-EHR-OBSERVATION.functional_outcome_in_patients_with_primary_ich_score.v1 (NEW)
 - openEHR-EHR-EVALUATION.func_score_assessment.v1 (NEW)
 
