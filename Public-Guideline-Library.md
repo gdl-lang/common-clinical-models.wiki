@@ -892,6 +892,18 @@ _Select a medical specialty below to view the available apps._
 
 #### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/NPS.v1.dsv?token=4e50532e7631:1523836800000:ecc6111141f0a06c3d897e3cbd95e471&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/NPS.v1.dsv?token=4e50532e7631:1523836800000:ecc6111141f0a06c3d897e3cbd95e471&language=sv))
 ----------
+### <b>Functional Outcome in Patients With Primary Intracerebral Hemorrhage Score</b> (FUNC)
+#### Description
+- Functional Outcome in Patients With Primary Intracerebral Hemorrhage (FUNC) Score, helps to inform clinical decision-making for patients who show promising signs of independance after an ICH.
+
+#### Archetype dependencies
+- openEHR-EHR-OBSERVATION.basic_demographic.v1 (NEW)
+- openEHR-EHR-OBSERVATION.glasgow_coma_scale.v1 (NEW)
+- openEHR-EHR-OBSERVATION.functional_outcome_in_patients_with_primary_ich_score.v1 (NEW)
+- openEHR-EHR-EVALUATION.func_score_assessment.v1 (NEW)
+
+#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/FUNC_ICH_Score_combined/1?language=en))
+----------
 # Obstetrics
 ### <b>Bishop Score</b>
 #### Description
