@@ -1512,7 +1512,7 @@ _Select a medical specialty below to view the available apps._
 #### Archetype dependencies
 - openEHR-EHR-OBSERVATION.pdss_sr.v1 (NEW)
 
-#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/PDSS-SR.v1.dsv?token=504453532d53522e7631:1546300799000:3d8a031e1b6c48f4bb5c3d2abbf93960&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/PDSS-SR.v1.dsv?token=504453532d53522e7631:1546300799000:3d8a031e1b6c48f4bb5c3d2abbf93960&language=sv))
+#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/PDSS_SR_combined/1?language=en))/([SWE](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/PDSS_SR_combined/1?language=sv))
 ----------
 ### <b>Patient Health Questionnaire-9</b> (PHQ-9)
 #### Description
