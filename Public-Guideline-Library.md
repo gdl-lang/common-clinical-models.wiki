@@ -303,7 +303,7 @@ _Select a medical specialty below to view the available apps._
 
 #### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/TIMI_STEMI.v1.dsv?token=54494d495f5354454d492e7631:1546300799000:b09ce69af0d1c9a4f12a6c1cfcb4beb2&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/TIMI_STEMI.v1.dsv?token=54494d495f5354454d492e7631:1546300799000:b09ce69af0d1c9a4f12a6c1cfcb4beb2&language=sv))
 ----------
-### <b>Infective endocarditis mortality risk score</b>
+### <b>Infective Endocarditis Mortality Risk Score</b>
 #### Description
 - Provides a 6-month mortality prediction for patients with a diagnosis of infective endocarditis.
 
