@@ -1042,6 +1042,16 @@ _Select a medical specialty below to view the available apps._
 
 #### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/TNM_renal.v1.dsv?token=544e4d5f72656e616c2e7631:1546214400000:cb6d83d6901e516624520cfd139c05c6&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/TNM_renal.v1.dsv?token=544e4d5f72656e616c2e7631:1546214400000:cb6d83d6901e516624520cfd139c05c6&language=sv))
 ----------
+### <b>Karnofsky Performance Status Scale</b>
+#### Description
+- The Karnofsky performance status scale helps to track disease progression in chronic illnesses, cancer and frailty in the elderly.
+
+#### Archetype dependencies
+- openEHR-EHR-OBSERVATION.karnofsky_performance_status_scale.v1 (NEW)
+- openEHR-EHR-EVALUATION.karnofsky_performance_status_assessment.v1 (NEW)
+
+#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Karnofsky_performance_status_combined/1?language=en))
+----------
 # Orthopedic surgery
 ### <b>Kocher Criteria</b>
 #### Description
