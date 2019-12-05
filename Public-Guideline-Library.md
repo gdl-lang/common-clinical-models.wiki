@@ -1503,7 +1503,7 @@ _Select a medical specialty below to view the available apps._
 #### Archetype dependencies
 - openEHR-EHR-OBSERVATION.obsessive-compulsive_inventory_revised.v1 (NEW)
 
-#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/OCI-R.v1.dsv?token=4f43492d522e7631:1546300799000:66d67a0e13da08f307e6f5d3973a5c61&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/OCI-R.v1.dsv?token=4f43492d522e7631:1546300799000:66d67a0e13da08f307e6f5d3973a5c61&language=sv))
+#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/OCI-R_combined/1?language=en))/([SWE](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/OCI-R_combined/1?language=sv))
 ----------
 ### <b>Panic Disorder Severity Scale - Self-Rated</b> (PDSS-SR)
 #### Description
