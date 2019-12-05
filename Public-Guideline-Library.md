@@ -1484,7 +1484,7 @@ _Select a medical specialty below to view the available apps._
 #### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/MADRS_combined/1?language=en))/([SWE](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/MADRS_combined/1?language=sv))
 
 ----------
-### <b>Montgomery Åsberg Depression Rating Scale - Self-rated</b> (MADRS)
+### <b>Montgomery Åsberg Depression Rating Scale - Self-rated</b> (MADRS-S)
 #### Description
 - The purpose of this form is to give a detailed picture of your current state of mind. You should try to rate how you felt during the past three days. The form contains a variety of statements about how you can feel in different respects. The statements expressing varying degrees of discomfort, from the absence of discomfort to a maximum expressed discomfort. Choose the answer that you think best describes how you felt during the past three days. Do not think too long, try to work quickly.
 
@@ -1493,7 +1493,7 @@ _Select a medical specialty below to view the available apps._
 - openEHR-EHR-OBSERVATION.madrs_s.v1 (NEW)
 - openEHR-EHR-EVALUATION.madrs_s_depression_assessment.v1 (NEW)
 
-#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/MADRS-S.v1.dsv?token=4d414452532d532e7631:1546300799000:4f6294a58ce23a5c158ed966ff38acfc&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/MADRS-S.v1.dsv?token=4d414452532d532e7631:1546300799000:4f6294a58ce23a5c158ed966ff38acfc&language=sv))
+#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/MADRS-S_combined/1?language=en))/([SWE](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/MADRS-S_combined/1?language=sv))
 ----------
 ### <b>Obsessive-Compulsive Inventory - Revised</b> (OCI-R)
 #### Description
