@@ -1117,7 +1117,7 @@ _Select a medical specialty below to view the available apps._
 - openEHR-EHR-OBSERVATION.pediatric_functional_status_lansky_play_performance.v1 (NEW)
 - openEHR-EHR-EVALUATION.lansky_play_performance_scale_assessment.v1 (NEW)
 
-#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/Lansky_play_performance.v1.dsv?token=4c616e736b795f706c61795f706572666f726d616e63652e7631:1546214400000:21f5079b4cbca702c79e33216f136108&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/Lansky_play_performance.v1.dsv?token=4c616e736b795f706c61795f706572666f726d616e63652e7631:1546214400000:21f5079b4cbca702c79e33216f136108&language=sv))
+#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Lansky_play_performance_combined/1?language=en))/([SWE](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Lansky_play_performance_combined/1?language=sv))
 ----------
 ### <b>Pediatric Crohn's Disease Activity Index</b> (PCDAI)
 #### Description
