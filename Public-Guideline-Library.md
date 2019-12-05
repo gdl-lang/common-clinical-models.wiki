@@ -1592,7 +1592,7 @@ _Select a medical specialty below to view the available apps._
 - openEHR-EHR-OBSERVATION.manchester_score_for_prognosis_in_small_cell_lung_cancer.v1 (NEW)
 - openEHR-EHR-EVALUATION.manchester_score_assessment.v1 (NEW)
 
-#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/Manchester_score.v1.dsv?token=4d616e636865737465725f73636f72652e7631:1523836800000:e39335f7dd5464cccfb29cd01380af0c&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/Manchester_score.v1.dsv?token=4d616e636865737465725f73636f72652e7631:1523836800000:e39335f7dd5464cccfb29cd01380af0c&language=sv))
+#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Manchester_Score_SCC_lung_combined/1?language=en))/([SWE](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Manchester_Score_SCC_lung_combined/1?language=sv))
 ----------
 ### <b>du Bois Score for Idiopathic Pulmonary Fibrosis (IPF) Mortality</b>
 #### Description
