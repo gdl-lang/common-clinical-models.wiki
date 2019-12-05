@@ -513,7 +513,7 @@ _Select a medical specialty below to view the available apps._
 - openEHR-EHR-OBSERVATION.pulse.v1 (openEHR CKM)
 - openEHR-EHR-OBSERVATION.respiration.v1 (openEHR)
 
-#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/PESI.v1.dsv?token=504553492e7631:1546214400000:df1d0b1265968fc16b16afb70e13c881&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/PESI.v1.dsv?token=504553492e7631:1546214400000:df1d0b1265968fc16b16afb70e13c881&language=sv))
+#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/PESI_combined/1?language=en))
 ----------
 ### <b>quick Sepsis Organ Failure Assessment</b> (qSOFA)
 #### Description
