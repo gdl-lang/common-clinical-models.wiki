@@ -253,7 +253,7 @@ _Select a medical specialty below to view the available apps._
 - openEHR-EHR-OBSERVATION.body_mass_index.v1 (openEHR CKM)
 - openEHR-EHR-OBSERVATION.padua_prediction_score.v1 (NEW)
 
-#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/Padua.v1.dsv?token=50616475612e7631:1546300799000:73fa8e5049530503432d7635ccbecafa&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/Padua.v1.dsv?token=50616475612e7631:1546300799000:73fa8e5049530503432d7635ccbecafa&language=sv))
+#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Padua_prediction_combined/1?language=en))/([SWE](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Padua_prediction_combined/1?language=sv))
 ----------
 ### <b>Rated Perceived Exertion Scale</b>
 #### Description
