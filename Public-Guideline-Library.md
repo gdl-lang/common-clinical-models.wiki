@@ -1481,7 +1481,7 @@ _Select a medical specialty below to view the available apps._
 - openEHR-EHR-OBSERVATION.madrs.v1 (NEW)
 - openEHR-EHR-EVALUATION.madrs_s_depression_assessment.v1 (NEW)
 
-#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/MADRS.v1.dsv?token=4d414452532e7631:1546300799000:441848f468a6b960bb0b321c873054af&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/MADRS.v1.dsv?token=4d414452532e7631:1546300799000:441848f468a6b960bb0b321c873054af&language=sv))
+#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/MADRS_combined/1?language=en))/([SWE](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/MADRS_combined/1?language=sv))
 
 ----------
 ### <b>Montgomery Åsberg Depression Rating Scale - Self-rated</b> (MADRS)
