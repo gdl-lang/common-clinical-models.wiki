@@ -855,7 +855,7 @@ _Select a medical specialty below to view the available apps._
 - openEHR-EHR-OBSERVATION.glasgow_coma_scale.v1 (openEHR CKM)
 - openEHR-EHR-OBSERVATION.intracerebral_haemorrhage_score.v1 (NEW)
 
-#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/ICH.v1.dsv?token=4943482e7631:1546300799000:91fb1bd872f0032b0bf20cb98d601306&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/ICH.v1.dsv?token=4943482e7631:1546300799000:91fb1bd872f0032b0bf20cb98d601306&language=sv))
+#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/ICH_combined/1?language=en))/([SWE](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/ICH_combined/1?language=sv))
 ----------
 ### <b>Modified Fatigue Impact Scale</b> (MFIS) 
 #### Description
