@@ -1332,7 +1332,7 @@ _Select a medical specialty below to view the available apps._
 - openEHR-EHR-OBSERVATION.rome_iii_for_ibs.v1 (NEW)
 - openEHR-EHR-EVALUATION.rome_iii_for_ibs_assessment.v1 (NEW)
 
-#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/Rome_III_IBS.v1.dsv?token=526f6d655f4949495f4942532e7631:1546214400000:c4889eccdfed3cfad96c840a7589d159&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/Rome_III_IBS.v1.dsv?token=526f6d655f4949495f4942532e7631:1546214400000:c4889eccdfed3cfad96c840a7589d159&language=sv))
+#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Rome_III_IBS_combined/1?language=en))/([SWE](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Rome_III_IBS_combined/1?language=sv))
 ----------
 ### <b>Stress and Crisis Inventory 93</b> (SCI-93)
 #### Description
