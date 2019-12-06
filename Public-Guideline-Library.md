@@ -497,7 +497,7 @@ _Select a medical specialty below to view the available apps._
 - openEHR-EHR-OBSERVATION.pittsburgh_knee_rules.v1 (NEW)
 - openEHR-EHR-EVALUATION.pittsburgh_knee_assessment.v1 (NEW)
 
-#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/Pittsburgh_knee_rules.v1.dsv?token=506974747362757267685f6b6e65655f72756c65732e7631:1523836800000:2756a2a8bd30c2a2c256e53efe83b15e&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/Pittsburgh_knee_rules.v1.dsv?token=506974747362757267685f6b6e65655f72756c65732e7631:1523836800000:2756a2a8bd30c2a2c256e53efe83b15e&language=sv))
+#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Pittsburgh_knee_rules_combined/1?language=en))/([SWE](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Pittsburgh_knee_rules_combined/1?language=sv))
 ----------
 ### <b>Pulmonary Embolism Severity Index</b> (PESI)
 #### Description
