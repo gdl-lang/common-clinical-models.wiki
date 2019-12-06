@@ -1140,7 +1140,7 @@ _Select a medical specialty below to view the available apps._
 - openEHR-EHR-OBSERVATION.PEWS.v1 (NEW)
 - openEHR-EHR-EVALUATION.PEWS.assessment.v1 (NEW)
 
-#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/PEWS.v1.dsv?token=504557532e7631:1546214400000:9e3dee156fe0fbb549d833f100d055fa&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/PEWS.v1.dsv?token=504557532e7631:1546214400000:9e3dee156fe0fbb549d833f100d055fa&language=sv))
+#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/PEWS_combined/1?language=en))/([SWE](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/PEWS_combined/1?language=sv))
 ----------
 ### <b>Pediatric Glasgow Coma Scale</b> (pGCS)
 #### Description
