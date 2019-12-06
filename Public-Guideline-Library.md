@@ -1521,7 +1521,7 @@ _Select a medical specialty below to view the available apps._
 #### Archetype dependencies
 - openEHR-EHR-OBSERVATION.patient_health_questionnaire_9.v1 (NEW)
 
-#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/PHQ-9.v1.dsv?token=5048512d392e7631:1546300799000:f41187c52372e00d0d3a943f224dd052&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/PHQ-9.v1.dsv?token=5048512d392e7631:1546300799000:f41187c52372e00d0d3a943f224dd052&language=sv))
+#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/PHQ9_combined/1?language=en))/([SWE](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/PHQ9_combined/1?language=sv))
 ----------
 ### <b>Quick Inventory of Depressive Symptomology</b> (QIDS)
 #### Description
