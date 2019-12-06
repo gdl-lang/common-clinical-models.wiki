@@ -665,7 +665,7 @@ _Select a medical specialty below to view the available apps._
 - openEHR-EHR-OBSERVATION.raps_scale.v1 (NEW)
 - openEHR-EHR-EVALUATION.raps_scale_assessment.v1 (NEW)
 
-#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/RAPS.v1.dsv?token=524150532e7631:1546300799000:197c310251907fe2df3e539994d19606&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/RAPS.v1.dsv?token=524150532e7631:1546300799000:197c310251907fe2df3e539994d19606&language=sv))
+#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/RAPS_Scale_combined/1?language=en))/([SWE](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/RAPS_Scale_combined/1?language=sv))
 ----------
 # Hematology
 ### <b>4 Ts for Heparin Inducerad Thrombocytopenia</b> (4Ts for HIT)
