@@ -1730,7 +1730,7 @@ ABC score was the simplest and the quickest, but least accurate (13.1%), in an e
 - openEHR-EHR-OBSERVATION.simplified_motor_score.v1 (NEW)
 - openEHR-EHR-EVALUATION.simplified_motor_score_assessment.v1 (NEW)
 
-#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/SMS.v1.dsv?token=534d532e7631:1546214400000:a094d021f1546ab1d64e481601c44eaf&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/SMS.v1.dsv?token=534d532e7631:1546214400000:a094d021f1546ab1d64e481601c44eaf&language=sv))
+#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/SMS_combined/1?language=en))/([SWE](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/SMS_combined/1?language=sv))
 ----------
 ### <b>Trauma Associated Severe Hemorrhage</b> (TASH)
 #### Description
