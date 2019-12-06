@@ -1530,7 +1530,7 @@ _Select a medical specialty below to view the available apps._
 #### Archetype dependencies
 - openEHR-EHR-OBSERVATION.quick_inventory_of_depressive_symptomology.v1 (NEW)
 
-#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/QIDS.v1.dsv?token=514944532e7631:1546300799000:bbe5f3e6ff0f704bb8e4bdae10732289&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/QIDS.v1.dsv?token=514944532e7631:1546300799000:bbe5f3e6ff0f704bb8e4bdae10732289&language=sv))
+#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/QIDS_combined/1?language=en))/([SWE](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/QIDS_combined/1?language=sv))
 ----------
 ### <b>Ritvo Autism and Asperger Diagnostic Scale 14</b> (RAADS-14)
 #### Description
