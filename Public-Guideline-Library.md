@@ -749,7 +749,7 @@ _Select a medical specialty below to view the available apps._
 - openEHR-EHR-OBSERVATION.lab_test_creatinine.v1 (NEW)
 - openEHR-EHR-OBSERVATION.sequential_organ_failure_assessment.v1 (NEW)
 
-#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/SOFA.v1.dsv?token=534f46412e7631:1546300799000:d384ae80e02e4915e812013ce9d22ebc&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/SOFA.v1.dsv?token=534f46412e7631:1546300799000:d384ae80e02e4915e812013ce9d22ebc&language=sv))
+#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/SOFA_combined/1?language=en))/([SWE](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/SOFA_combined/1?language=sv))
 ----------
 ### <b>Behavioral Pain Scale</b> (BPS)
 #### Description
