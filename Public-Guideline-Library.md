@@ -1720,7 +1720,7 @@ ABC score was the simplest and the quickest, but least accurate (13.1%), in an e
 - openEHR-EHR-OBSERVATION.revised_trauma_score.v1 (NEW)
 - openEHR-EHR-EVALUATION.revised_trauma_score.v1 (NEW)
 
-#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/RTS.v1.dsv?token=5254532e7631:1546214400000:87554b77b06e336d7acc287892affa47&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/RTS.v1.dsv?token=5254532e7631:1546214400000:87554b77b06e336d7acc287892affa47&language=sv))
+#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/RTS_combined/1?language=en))/([SWE](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/RTS_combined/1?language=sv))
 ----------
 ### <b>Simplified Motor Score</b> (SMS)
 #### Description
