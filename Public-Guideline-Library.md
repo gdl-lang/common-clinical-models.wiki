@@ -1010,7 +1010,7 @@ _Select a medical specialty below to view the available apps._
 - openEHR-EHR-OBSERVATION.tnm_renal_cell_carcinoma_staging.v1 (NEW)
 - openEHR-EHR-EVALUATION.ssign_ccrcc_assessment.v1 (NEW)
 
-#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/SSIGN_ccRCC.v1.dsv?token=535349474e5f63635243432e7631:1546214400000:f261885cf4310ac0e7666f38334047f0&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/SSIGN_ccRCC.v1.dsv?token=535349474e5f63635243432e7631:1546214400000:f261885cf4310ac0e7666f38334047f0&language=sv))
+#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/SSIGN_ccRCC_combined/1?language=en))/([SWE](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/SSIGN_ccRCC_combined/1?language=sv))
 ----------
 ### <b>TNM for Breast Cancer</b>
 #### Description
