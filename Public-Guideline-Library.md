@@ -1549,7 +1549,7 @@ _Select a medical specialty below to view the available apps._
 #### Archetype dependencies
 - openEHR-EHR-OBSERVATION.social_phobia_inventory.v1 (NEW)
 
-#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/SPIN.v1.dsv?token=5350494e2e7631:1546300799000:a25f68a0480d8381bae25363b231d43e&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/SPIN.v1.dsv?token=5350494e2e7631:1546300799000:a25f68a0480d8381bae25363b231d43e&language=sv))
+#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/SPIN_combined/1?language=en))/([SWE](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/SPIN_combined/1?language=sv))
 ----------
 ### <b>Yale-Brown Obsessive Compulsive Scale</b> (Y-BOCS)
 #### Description
