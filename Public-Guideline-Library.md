@@ -1570,7 +1570,7 @@ _Select a medical specialty below to view the available apps._
 - openEHR-EHR-OBSERVATION.yale_brown_obsessive_compulsive_scale.v1 (NEW)
 - openEHR-EHR-EVALUATION.yale_brown_obsessive_compulsive_scale.v1 (NEW)
 
-#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/Y-BOCS.v1.dsv?token=592d424f43532e7631:1546300799000:89563e8f1f9d7cfd1c68cbce22918531&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/Y-BOCS.v1.dsv?token=592d424f43532e7631:1546300799000:89563e8f1f9d7cfd1c68cbce22918531&language=sv))
+#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/YBOCS_combined/1?language=en))/([SWE](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/YBOCS_combined/1?language=sv))
 ----------
 ### <b>Young Mania Rating Scale</b> (YMRS)
 #### Description
