@@ -276,7 +276,7 @@ _Select a medical specialty below to view the available apps._
 - openEHR-EHR-EVALUATION.timi_risk_index_assessment.v1 (NEW)
 
 
-#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/TRI.v1.dsv?token=5452492e7631:1546300799000:80214541910854b64cabcd81cf3f197b&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/TRI.v1.dsv?token=5452492e7631:1546300799000:80214541910854b64cabcd81cf3f197b&language=sv))
+#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/TRI_combined/1?language=en))/([SWE](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/TRI_combined/1?language=sv))
 ----------
 ### <b>TIMI Risk Score for Unstable Angina and NSTEMI</b>
 #### Description
