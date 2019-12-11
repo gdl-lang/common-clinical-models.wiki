@@ -955,7 +955,7 @@ _Select a medical specialty below to view the available apps._
 - openEHR-EHR-OBSERVATION.vbac.v1 (NEW)
 - openEHR-EHR-EVALUATION.vbac_risk_assessment.v1 (NEW)
 
-#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/VBAC.v1.dsv?token=564241432e7631:1546214400000:3fd443beaf253358af0b393e20d714ba&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/VBAC.v1.dsv?token=564241432e7631:1546214400000:3fd443beaf253358af0b393e20d714ba&language=sv))
+#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/VBAC_combined/1?language=en))/([SWE](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/VBAC_combined/1?language=sv))
 ----------
 # Oncology
 ### <b>ECOG Performance Status</b>
