@@ -1361,7 +1361,7 @@ _Select a medical specialty below to view the available apps._
 #### Archetype dependencies
 - openEHR-EHR-OBSERVATION.whodas_2_0.v1 (NEW)
 
-#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/WHODAS_2.0_12.v1.dsv?token=57484f4441535f322e305f31322e7631:1546300799000:9fa6f28b999688d98f26bd5e73cfb934&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/WHODAS_2.0_12.v1.dsv?token=57484f4441535f322e305f31322e7631:1546300799000:9fa6f28b999688d98f26bd5e73cfb934&language=sv))
+#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/WHODAS_2.0_12_item_score_combined/1?language=en))/([SWE](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/WHODAS_2.0_12_item_score_combined/1?language=sv))
 ----------
 ### <b>World Health Organization Disability Assessment Schedule 2.0 - full 36 item version</b> (WHODAS 2.0)
 #### Description
