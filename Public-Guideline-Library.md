@@ -603,7 +603,7 @@ _Select a medical specialty below to view the available apps._
 - openEHR-EHR-OBSERVATION.wells_criteria_for_pulmonary_embolism.v1 (NEW)
 - openEHR-EHR-EVALUATION.wells_criteria_for_pe_assessment.v1 (NEW)
 
-#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/Wells_Criteria_PE.v1.dsv?token=57656c6c735f43726974657269615f50452e7631:1546214400000:f423c4f1e71ea3f8d0217200283ee4d8&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/Wells_Criteria_PE.v1.dsv?token=57656c6c735f43726974657269615f50452e7631:1546214400000:f423c4f1e71ea3f8d0217200283ee4d8&language=sv))
+#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Wells_Criteria_PE_combined/1?language=en))/([SWE](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Wells_Criteria_PE_combined/1?language=sv))
 ----------
 # Gastroenterology
 ### <b>Model For End-Stage Liver Disease Score</b> (MELD)
