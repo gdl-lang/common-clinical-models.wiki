@@ -583,6 +583,17 @@ _Select a medical specialty below to view the available apps._
 
 #### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Wells_DVT_combined/1?language=en))/([SWE](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Wells_DVT_combined/1?language=sv))
 ----------
+### <b>Wells’ Criteria for DVT (D-Dimer)</b>
+#### Description
+- The Wells’ Criteria for DVT are used for evaluating the pre-test probability for deep vein thrombosis (DVT). Two points or greater indicates high probability of DVT.
+
+#### Archetype dependency
+- openEHR-EHR-OBSERVATION.wells_criteria_dvt_d_dimer.v1 (NEW)
+- openEHR-EHR-OBSERVATION.lab_test_d_dimer.v0 (NEW)
+- openEHR-EHREVALUATION.wells_criteria_for_dvt_d_dimer_assessment.v0 (NEW)
+
+#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Wells_DVT_D_Dimer_US_combined/1?language=en))
+----------
 ### <b>Wells’ Criteria for pulmonary embolism</b>
 #### Description
 - Quantifies the risk of Pulmonary Embolism (PE).
