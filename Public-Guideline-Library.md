@@ -287,7 +287,7 @@ _Select a medical specialty below to view the available apps._
 - openEHR-EHR-OBSERVATION.timi_risk_ua_nstemi.v1 (NEW)
 - openEHR-EHR-EVALUATION.timi_risk_ua_nstemi_assessment.v1 (NEW)
 
-#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/TIMI_UA_NSTEMI.v1.dsv?token=54494d495f55415f4e5354454d492e7631:1546214400000:142a4ce616c8b67ccce23c5a85d1e56c&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/TIMI_UA_NSTEMI.v1.dsv?token=54494d495f55415f4e5354454d492e7631:1546214400000:142a4ce616c8b67ccce23c5a85d1e56c&language=sv))
+#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/TIMI_UA_NSTEMI_combined/1?language=en))/([SWE](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/TIMI_UA_NSTEMI_combined/1?language=sv))
 ----------
 ### <b>TIMI Score for STEMI</b>
 #### Description
