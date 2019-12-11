@@ -1370,7 +1370,7 @@ _Select a medical specialty below to view the available apps._
 #### Archetype dependencies
 - openEHR-EHR-OBSERVATION.whodas_2_0.v1 (NEW)
 
-#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/WHODAS_2.0_36.v1.dsv?token=57484f4441535f322e305f33362e7631:1546300799000:ab75242f67fa3ee4140c3cddb90c9e91&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/WHODAS_2.0_36.v1.dsv?token=57484f4441535f322e305f33362e7631:1546300799000:ab75242f67fa3ee4140c3cddb90c9e91&language=sv))
+#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/WHODAS_2.0_36_item_scores_combined/1?language=en))/([SWE](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/WHODAS_2.0_36_item_scores_combined/1?language=sv))
 ----------
 # Psychiatry
 ### <b>Alcohol Use Disorders Identification Test Consumption</b> (AUDIT-C)
