@@ -328,6 +328,18 @@ _Select a medical specialty below to view the available apps._
 
 #### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Anion_gap_combined/1?language=en))/([SWE](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Anion_gap_combined/1?language=sv))
 ----------
+### <b>Arterial Blood Gas Analyser (ABG)</b> 
+#### Description
+- Arterial Blood Gas Analyser (ABG) helps to calculate the acid/base disturbances that can be ascertained from a patient's arterial blood gases/electrolytes and albumin.
+
+#### Archetype dependencies
+- openEHR-EHR-OBSERVATION.abg_analyser.v1 (NEW)
+- openEHR-EHR-OBSERVATION.lab_test-serum_albumin.v1 (openEHR CKM)
+- openEHR-EHR-OBSERVATION.lab_test-urea_and_electrolytes.v1 (openEHR CKM)
+- openEHR-EHR-OBSERVATION.lab_test-blood_gases.v1 (openEHR CKM)
+
+#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/ABG/1?language=en))/([SWE](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/ABG/1?language=sv))
+----------
 ### <b>Bicarbonate Deficit Calculator</b> 
 #### Description
 - This tool calculates an estimate of a patient's total body bicarbonate from their weight and bicarbonate level.
