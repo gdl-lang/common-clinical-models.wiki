@@ -1448,7 +1448,7 @@ _Select a medical specialty below to view the available apps._
 - openEHR-EHR-OBSERVATION.cows_score_for_opiate_withdrawal.v1 (NEW)
 - openEHR-EHR-OBSERVATION.pulse (openEHR CKM)
 
-#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/COWS.v1.dsv?token=434f57532e7631:1546214400000:00f74514d96d28551c31602389aeeb24&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/COWS.v1.dsv?token=434f57532e7631:1546214400000:00f74514d96d28551c31602389aeeb24&language=sv))
+#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/COWS/1?language=en))/([SWE](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/COWS/1?language=sv))
 ----------
 ### <b>Drug Use Disorders Identification Test</b> (DUDIT)
 #### Description
