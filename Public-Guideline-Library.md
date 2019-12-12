@@ -1250,7 +1250,7 @@ _Select a medical specialty below to view the available apps._
 - openEHR-EHR-OBSERVATION.body_weight.v1 (openEHR CKM)
 - openEHR-EHR-OBSERVATION.height.v1 (openEHR CKM)
 
-#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/BSA_Mosteller.v1.dsv?token=4253415f4d6f7374656c6c65722e7631:1546300799000:b2011016fcc122ef331c7c10d7aefedb&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/BSA_Mosteller.v1.dsv?token=4253415f4d6f7374656c6c65722e7631:1546300799000:b2011016fcc122ef331c7c10d7aefedb&language=sv))
+#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/BSA_Mosteller/1?language=en))/([SWE](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/BSA_Mosteller/1?language=sv))
 ----------
 ### <b>Centor Criteria</b>
 #### Description
