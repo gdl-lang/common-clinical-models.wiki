@@ -423,7 +423,7 @@ _Select a medical specialty below to view the available apps._
 - openEHR-EHR-OBSERVATION.crb_65_questionnaire.v1 (NEW)
 - openEHR-EHR-EVALUATION.crb_65_assessment.v1 (NEW)
 
-#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/CRB-65.v1.dsv?token=4352422d36352e7631:1546300799000:b3269e368f69903d9272f0edc2c6c7a9&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/CRB-65.v1.dsv?token=4352422d36352e7631:1546300799000:b3269e368f69903d9272f0edc2c6c7a9&language=sv))
+#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/CRB-65/1?language=en))/([SWE](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/CRB-65/1?language=sv))
 ----------
 ### <b>CURB-65</b>
 #### Description
