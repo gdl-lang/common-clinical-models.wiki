@@ -434,7 +434,7 @@ _Select a medical specialty below to view the available apps._
 - openEHR-EHR-OBSERVATION.curb_65_questionnaire.v1 (NEW)
 - openEHR-EHR-EVALUATION.curb_65_assessment.v1 (NEW)
 
-#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/CURB-65.v1.dsv?token=435552422d36352e7631:1546300799000:9cca3638674d879c4523e21e77c9e042&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/CURB-65.v1.dsv?token=435552422d36352e7631:1546300799000:9cca3638674d879c4523e21e77c9e042&language=sv))
+#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/CURB-65/1?language=en))/([SWE](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/CURB-65/1?language=sv))
 ----------
 ### <b>Emergency Transfusion Score</b> (ETS)
 #### Description
