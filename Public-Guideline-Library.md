@@ -223,7 +223,7 @@ _Select a medical specialty below to view the available apps._
 - openEHR-EHR-OBSERVATION.haemorr2hages_score_for_major_bleeding_risk.v1 (NEW)
 
 
-#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/Hemorr2hages.v1.dsv?token=48656d6f72723268616765732e7631:1546300799000:61457e91c70746fb46408af84a7125a0&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/Hemorr2hages.v1.dsv?token=48656d6f72723268616765732e7631:1546300799000:61457e91c70746fb46408af84a7125a0&language=sv))
+#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Haemorr2hages/1?language=en))/([SWE](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Haemorr2hages/1?language=sv))
 ----------
 ### <b>Mean Arterial Pressure</b> (MAP)
 #### Description
