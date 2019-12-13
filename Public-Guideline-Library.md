@@ -232,7 +232,7 @@ _Select a medical specialty below to view the available apps._
 #### Archetype dependencies
 - openEHR-EHR-OBSERVATION.blood.pressure.v1 (openEHR CKM)
 
-#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/MAP.v1.dsv?token=4d41502e7631:1546214400000:84dd4801113431004fcb2983ea1d4f31&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/MAP.v1.dsv?token=4d41502e7631:1546214400000:84dd4801113431004fcb2983ea1d4f31&language=sv))
+#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/MAP/1?language=en))/([SWE](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/MAP/1?language=sv))
 ----------
 ### <b>New York Heart Association Functional Classification</b> (NYHA)
 #### Description
