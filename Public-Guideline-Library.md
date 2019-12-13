@@ -841,7 +841,7 @@ _Select a medical specialty below to view the available apps._
 #### Archetype dependencies
 - openEHR-EHR-OBSERVATION.lab_test-fractional_urea_excretion.v1 (openEHR CKM)
 
-#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/FEUrea.v1.dsv?token=4645557265612e7631:1546300799000:6732db4d32c6af409458ec618631c6ed&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/FEUrea.v1.dsv?token=4645557265612e7631:1546300799000:6732db4d32c6af409458ec618631c6ed&language=sv))
+#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Fractional_urea_excretion_combined/1?language=en))/([SWE](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Fractional_urea_excretion_combined/1?language=sv))
 ----------
 ### <b>Glomerular Filtration Rate (CKD-EPI)</b>
 #### Description
