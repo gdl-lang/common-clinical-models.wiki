@@ -193,7 +193,7 @@ _Select a medical specialty below to view the available apps._
 - openEHR-EHR-OBSERVATION.lab_test-urea_and_electrolytes.v1 (openEHR CKM)
 - openEHR-EHR-OBSERVATION.pulse.v1 (openEHR CKM)
 
-#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/GRACE_ACS.v1.dsv?token=47524143455f4143532e7631:1546300799000:ebbb03ddc8cbd8e5d171b5b44b969647&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/GRACE_ACS.v1.dsv?token=47524143455f4143532e7631:1546300799000:ebbb03ddc8cbd8e5d171b5b44b969647&language=sv))
+#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/GRACE_ACS/1?language=en))/([SWE](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/GRACE_ACS/1?language=sv))
 ----------
 ### <b>HAS-BLED Bleeding Risk Score</b> (HAS-BLED)
 #### Description
