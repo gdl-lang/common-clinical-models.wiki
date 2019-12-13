@@ -180,7 +180,7 @@ _Select a medical specialty below to view the available apps._
 - openEHR-EHR-OBSERVATION.lab_test-urea_and_electrolytes.v1 (openEHR CKM)
 - openEHR-EHR-OBSERVATION.pulse.v1 (openEHR CKM)
 
-#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/GWTG_HF.v1.dsv?token=475754475f48462e7631:1546300799000:fe09135a1fed361f1d841bc9dbead57d&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/GWTG_HF.v1.dsv?token=475754475f48462e7631:1546300799000:fe09135a1fed361f1d841bc9dbead57d&language=sv))
+#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/GWTG_HF/1?language=en))/([SWE](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/GWTG_HF/1?language=sv))
 ----------
 ### <b>Global Registry of Acute Coronary Events</b> (GRACE)
 #### Description
