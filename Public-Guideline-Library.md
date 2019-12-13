@@ -909,7 +909,7 @@ _Select a medical specialty below to view the available apps._
 #### Archetype dependencies
 - openEHR-EHR-OBSERVATION.modified_fatigue_impact_scale.v1 (NEW)
 
-#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/MFIS.v1.dsv?token=4d4649532e7631:1546300799000:c1491ad71b4a3d5ea98ce7ff7fb39eaf&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/MFIS.v1.dsv?token=4d4649532e7631:1546300799000:c1491ad71b4a3d5ea98ce7ff7fb39eaf&language=sv))
+#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/MFIS/1?language=en))/([SWE](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/MFIS/1?language=sv))
 ----------
 ### <b>Modified Fatigue Impact Scale - shortened version</b> 
 #### Description
