@@ -469,7 +469,7 @@ _Select a medical specialty below to view the available apps._
 #### Archetype dependency
 - openEHR-EHR-OBSERVATION.glasgow_coma_scale.v1 (openEHR CKM)
 
-#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/GCS.v1.dsv?token=4743532e7631:1546300799000:a13f234ff0cce0b9b3bd2b619fd380f3&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/GCS.v1.dsv?token=4743532e7631:1546300799000:a13f234ff0cce0b9b3bd2b619fd380f3&language=sv))
+#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/GCS/1?language=en))/([SWE](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/GCS/1?language=sv))
 ----------
 ### <b>Glasgow-Imrie Criteria</b> 
 #### Description
