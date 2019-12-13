@@ -998,7 +998,7 @@ _Select a medical specialty below to view the available apps._
 #### Archetype dependencies
 - openEHR-EHR-OBSERVATION.ecog_performance_status.v1 (NEW)
 
-#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/ECOG_performance_status.v1.dsv?token=45434f475f706572666f726d616e63655f7374617475732e7631:1546214400000:bfbd0ac863c760bb7bbeb2e06d771bbb&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/ECOG_performance_status.v1.dsv?token=45434f475f706572666f726d616e63655f7374617475732e7631:1546214400000:bfbd0ac863c760bb7bbeb2e06d771bbb&language=sv))
+#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/ECOG_performance_status/1?language=en))/([SWE](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/ECOG_performance_status/1?language=sv))
 ----------
 ### <b>Fuhrman Nuclear Grade for Clear Cell Renal Cell Carcinoma</b>
 #### Description
