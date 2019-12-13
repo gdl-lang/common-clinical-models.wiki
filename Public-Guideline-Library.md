@@ -1284,7 +1284,7 @@ _Select a medical specialty below to view the available apps._
 - openEHR-EHR-OBSERVATION.electronic_frailty_index.v1 (NEW)
 - openEHR-EHR-EVALUATION.electronic_frailty_index_assessment.v1 (NEW)
 
-#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/Electronic_Frailty_Index.v1.dsv?token=456c656374726f6e69635f467261696c74795f496e6465782e7631:1523836800000:0e4410244a1b180aefd3388821758ba7&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/Electronic_Frailty_Index.v1.dsv?token=456c656374726f6e69635f467261696c74795f496e6465782e7631:1523836800000:0e4410244a1b180aefd3388821758ba7&language=sv))
+#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Electronic_Frailty_Index_combined/1?language=en))/([SWE](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Electronic_Frailty_Index_combined/1?language=sv))
 ----------
 ### <b>Epworth Sleepiness Scale</b>
 #### Description
