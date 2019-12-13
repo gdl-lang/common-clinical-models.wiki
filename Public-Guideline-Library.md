@@ -1493,7 +1493,7 @@ _Select a medical specialty below to view the available apps._
 #### Archetype dependencies
 - openEHR-EHR-OBSERVATION.impact_of_event_scale_revised.v1 (NEW)
 
-#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/IES-R.v1.dsv?token=4945532d522e7631:1546214400000:53443ea04e8afbca62f8a173be1ecc2d&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/IES-R.v1.dsv?token=4945532d522e7631:1546214400000:53443ea04e8afbca62f8a173be1ecc2d&language=sv))
+#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/IES-R/1?language=en))/([SWE](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/IES-R/1?language=sv))
 
 ----------
 ### <b>Medical Outcomes Study - Social Support Survey</b> (MOS-SSS)
