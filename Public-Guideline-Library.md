@@ -838,19 +838,6 @@ _Select a medical specialty below to view the available apps._
 
 #### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/CCI.v1.dsv?token=4343492e7631:1546300799000:c06d112b9082ee9626f2f6ffaadb4fc7&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/CCI.v1.dsv?token=4343492e7631:1546300799000:c06d112b9082ee9626f2f6ffaadb4fc7&language=sv))
 ----------
-### <b>Estimated GFR Cockcroft Gault</b>
-#### Description
-- Calculation of glomerular filtration rate (GFR) to assess renal function, in accordance with the Cockcroft-Gault formula. The formula is available in the detailed model description.
-
-#### Archetype dependencies
-- openEHR-EHR-OBSERVATION.basic_demographic.v1 (NEW)
-- openEHR-EHR-OBSERVATION.body_weight.v1 (NEW)
-- openEHR-EHR-OBSERVATION.height.v1 (openEHR CKM)
-- openEHR-EHR-OBSERVATION.lab_test-urea_and_electrolytes.v1 (openEHR CKM)
-- openEHR-EHR-OBSERVATION.estimated_glomerular_filtration_rate.v1 (openEHR CKM)
-
-#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Estimated_GFR_Cockcroft_Gault/1?language=en))/([SWE](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Estimated_GFR_Cockcroft_Gault/1?language=sv))
-----------
 ### <b>Fractional Excretion of Sodium</b> (FENa)
 #### Description
 - Calculates the fractional excretion of sodium (FENa) which is the percentage of the sodium filtered by the kidney which is excreted in the urine. FENa helps distinguish between prerenal, intrinsic renal and postrenal causes of renal failure, and is widely used to differentiate prerenal disease (decreased renal perfusion) from acute tubular necrosis (ATN) as the cause of acute kidney injury (AKI). The calculation requires serum (sNa) and urine (uNa) sodium concentrations (mmol/L), and serum (sCr) and urine (uCr) creatinine concentrations (umol/L or mg/dl). FENa < 1% and uNa < 20mmol/L suggests kidney injury of prerenal etiology; FENa > 1% and uNa > 40mmol/L suggests an intrinsic renal etiology; while FENa > 4% and uNa > 40mmol/L suggests a postrenal etiology.
