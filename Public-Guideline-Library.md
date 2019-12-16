@@ -1503,7 +1503,7 @@ _Select a medical specialty below to view the available apps._
 #### Archetype dependencies
 - openEHR-EHR-OBSERVATION.medical_outcomes_study_social_support_survey.v1 (NEW)
 
-#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/MOS-SSS.v1.dsv?token=4d4f532d5353532e7631:1546214400000:2afdf3b1c98ccc43448ac5633a44bf8e&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/MOS-SSS.v1.dsv?token=4d4f532d5353532e7631:1546214400000:2afdf3b1c98ccc43448ac5633a44bf8e&language=sv))
+#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/MOS-SSS/1?language=en))/([SWE](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/MOS-SSS/1?language=sv))
 
 ----------
 ### <b>Montgomery Åsberg Depression Rating Scale</b> (MADRS)
