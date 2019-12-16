@@ -47,7 +47,7 @@ _Select a medical specialty below to view the available apps._
 
 [Trauma Care](https://github.com/gdl-lang/common-clinical-models/wiki/Public-Guideline-Library#trauma-care)
 
-[Urology](https://github.com/gdl-lang/common-clinical-models/wiki/Public-Guideline-Library#trauma-care)
+[Urology](https://github.com/gdl-lang/common-clinical-models/wiki/Public-Guideline-Library#urology)
 
 
 ----------
