@@ -1013,6 +1013,15 @@ _Select a medical specialty below to view the available apps._
 
 #### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/ECOG_performance_status/1?language=en))/([SWE](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/ECOG_performance_status/1?language=sv))
 ----------
+### <b>EORTC QLQ C30</b>
+#### Description
+- The EORTC QLQ-C30 (version 3) quality of life questionnaire (QLQ) is an integrated system for assessing the health-related quality of life (QoL) of cancer patients participating in international clinical trials.
+
+#### Archetype dependencies
+- openEHR-EHR-OBSERVATION.eortc_qlq_c30.v1 (NEW)
+
+#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/EORTC_QLQ_C30_Version3/1?language=en))
+----------
 ### <b>Fuhrman Nuclear Grade for Clear Cell Renal Cell Carcinoma</b>
 #### Description
 - The Fuhrman Nuclear Grade for Clear Cell Renal Cell Carcinoma (ccRCC) tool uses the physical appearance of cells in renal tissue to provide a prognostic assessment of tumour cells.
