@@ -535,7 +535,7 @@ _Select a medical specialty below to view the available apps._
 - openEHR-EHR-OBSERVATION.qsofa.v1 (NEW)
 - openEHR-EHR-EVALUATION.qsofa_assessment.v1 (NEW)
 
-#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/qSOFA.v1.dsv?token=71534f46412e7631:1546300799000:01ab4f9ed555a4fe0ee7555fc017d713&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/qSOFA.v1.dsv?token=71534f46412e7631:1546300799000:01ab4f9ed555a4fe0ee7555fc017d713&language=sv))
+#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/qSOFA/1?language=en))/([SWE](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/qSOFA/1?language=sv))
 ----------
 ### <b>Revised Geneva Score</b> (rGeneva)
 #### Description
