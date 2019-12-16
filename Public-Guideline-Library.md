@@ -838,7 +838,7 @@ _Select a medical specialty below to view the available apps._
 
 #### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/CCI.v1.dsv?token=4343492e7631:1546300799000:c06d112b9082ee9626f2f6ffaadb4fc7&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/CCI.v1.dsv?token=4343492e7631:1546300799000:c06d112b9082ee9626f2f6ffaadb4fc7&language=sv))
 ----------
-### <b>Estimated GFR Cockcroft Gault</b> (CCI)
+### <b>Estimated GFR Cockcroft Gault</b>
 #### Description
 - Calculation of glomerular filtration rate (GFR) to assess renal function, in accordance with the Cockcroft-Gault formula. The formula is available in the detailed model description.
 
