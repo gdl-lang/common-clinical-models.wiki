@@ -47,6 +47,8 @@ _Select a medical specialty below to view the available apps._
 
 [Trauma Care](https://github.com/gdl-lang/common-clinical-models/wiki/Public-Guideline-Library#trauma-care)
 
+[Urology](https://github.com/gdl-lang/common-clinical-models/wiki/Public-Guideline-Library#trauma-care)
+
 
 ----------
 # Cardiology
@@ -1812,6 +1814,18 @@ ABC score was the simplest and the quickest, but least accurate (13.1%), in an e
 - openEHR-EHR-EVALUATION.canadian_ct_head_injury_assessment.v1 (NEW)
 
 #### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Canadian_CT_head_injury_rule_combined/1?language=en))
+----------
+# Urology
+### <b>Urine output fluid balance</b>
+#### Description
+- Calculates the urine output rate and fluid balance, based on fluid intake and total urine output under a specified interval of time. Urine output rate {ml/kg/hr} = total urine output {ml} / (weight {kg} x specified interval {hours}); Fluid balance {ml} = fluid intake {ml} - total urine output {ml}. These calculations help identify oliguria, defined as urine output <500 ml in 24 hr (0.5 ml/kg/h) in an adult, and <1 L in 24 hr (1 mL/kg/h) in a child; acute kidney injury (AKI) or acute renal failure (ARF).
+
+#### Archetype dependency
+- openEHR-EHR-OBSERVATION.body_weight.v1 (NEW)
+- openEHR-EHR-OBSERVATION.urine_output.v1 (openEHR CKM)
+- openEHR-EHR-OBSERVATION.fluid_balance.v1 (openEHR CKM)
+
+#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Urine_output_fluid_balance_Calculation/1?language=en))
 ----------
 
 ### Disclaimer
