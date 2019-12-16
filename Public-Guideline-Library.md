@@ -1183,7 +1183,7 @@ _Select a medical specialty below to view the available apps._
 - openEHR-EHR-OBSERVATION.pediatric_glasgow_coma_scale.v1 (NEW)
 - openEHR-EHR-EVALUATION.pediatric_glasgow_coma_scale_evaluation.v1 (NEW)
 
-#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Pediatric_glasgow_coma_scale/1?language=en))/([SWE](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Pediatric_glasgow_coma_scale/1?language=sv))
+#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Pediatric_glasgow_coma_scale_combined/1?language=en))/([SWE](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Pediatric_glasgow_coma_scale_combined/1?language=sv))
 ----------
 ### <b>STRONGkids Nutritional Risk Screening</b>
 #### Description
