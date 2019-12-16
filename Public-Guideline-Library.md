@@ -1305,7 +1305,7 @@ _Select a medical specialty below to view the available apps._
 - openEHR-EHR-OBSERVATION.height.v1 (openEHR CKM)
 - openEHR-EHR-OBSERVATION.peak_expiratory_flow_estimated.v1 (NEW)
 
-#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/PEFR_estimated.v1.dsv?token=504546525f657374696d617465642e7631:1546214400000:9266ba35aa6f47617da242806bee4ca0&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/PEFR_estimated.v1.dsv?token=504546525f657374696d617465642e7631:1546214400000:9266ba35aa6f47617da242806bee4ca0&language=sv))
+#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/PEFR_estimated/1?language=en))/([SWE](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/PEFR_estimated/1?language=sv))
 ----------
 ### <b>FeverPAIN</b>
 #### Description
