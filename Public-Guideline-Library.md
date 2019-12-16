@@ -381,6 +381,17 @@ _Select a medical specialty below to view the available apps._
 
 #### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Estimated_Average_Glucose/1?language=en))/([SWE](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Estimated_Average_Glucose/1?language=sv))
 ----------
+### <b>Sodium correction for Hyperglycemia</b>
+#### Description
+- This tool calculates the actual sodium level in patients with hyperglycemia which is calculated from the measured level of glucose and sodium.
+
+#### Archetype dependencies
+- openEHR-EHR-OBSERVATION.sodium_correction_for_hyperglycemia.v1 (NEW)
+- openEHR-EHR-OBSERVATION.lab_test_glucose.v1 (openEHR CKM)
+- openEHR-EHR-OBSERVATION.lab_test-serum_sodium.v1 (openEHR CKM)
+
+#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Sodium_correction_for_Hyperglycemia/1?language=en))/([SWE](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Sodium_correction_for_Hyperglycemia/1?language=sv))
+----------
 ### <b>Winter Formula</b> 
 #### Description
 - Winters' Formula for Metabolic Acidosis Compensation helps to calculate the expected respiratory compensation needed for a purely metabolic acidosis.
