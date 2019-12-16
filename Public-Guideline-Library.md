@@ -767,7 +767,7 @@ _Select a medical specialty below to view the available apps._
 - openEHR-EHR-OBSERVATION.body_weight.v1 (OpenEHR CKM)
 - openEHR-EHR-OBSERVATION.parkland_formula_for_burns.v1 (NEW)
 
-#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/Parkland_Formula.v1.dsv?token=5061726b6c616e645f466f726d756c612e7631:1546300799000:1005ea78071e50f94b7887d096b1d122&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/Parkland_Formula.v1.dsv?token=5061726b6c616e645f466f726d756c612e7631:1546300799000:1005ea78071e50f94b7887d096b1d122&language=sv))
+#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Parkland_formula/1?language=en))/([SWE](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Parkland_formula/1?language=sv))
 ----------
 ### <b>Sequential Organ Failure Assessment</b> (SOFA)
 #### Description
