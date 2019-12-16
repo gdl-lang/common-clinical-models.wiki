@@ -1185,6 +1185,16 @@ _Select a medical specialty below to view the available apps._
 
 #### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Pediatric_glasgow_coma_scale_combined/1?language=en))/([SWE](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Pediatric_glasgow_coma_scale_combined/1?language=sv))
 ----------
+### <b>Pediatric ins and outs</b>
+#### Description
+- Calculates pediatric fluid status in volume per weight & volume per weight per time.
+
+#### Archetype dependencies
+- openEHR-EHR-OBSERVATION.pediatric_ins_and_outs.v1 (NEW)
+- openEHR-EHR-OBSERVATION.body_weight.v1 (openEHR CKM)
+
+#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Pediatric_ins_and_outs/1?language=en))
+----------
 ### <b>STRONGkids Nutritional Risk Screening</b>
 #### Description
 - The STRONGkids form is a nutritional screening tool for hospitalized children, designed to find children in need of nutrition support. This simple form generates a total score, along with an assessment of risk and recommendations on intervention and follow-up.
