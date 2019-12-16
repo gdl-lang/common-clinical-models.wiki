@@ -389,7 +389,7 @@ _Select a medical specialty below to view the available apps._
 - openEHR-EHR-OBSERVATION.lab_test-blood_gases.v1 (openEHR CKM)
 - openEHR-EHR-OBSERVATION.winters_formula_for_metabolic_acidosis_compensation.v1
 
-#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/Winters_formula.v1.dsv?token=57696e746572735f666f726d756c612e7631:1546214400000:210c4d26b8d22b2a003694ddd526b7fb&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/Winters_formula.v1.dsv?token=57696e746572735f666f726d756c612e7631:1546214400000:210c4d26b8d22b2a003694ddd526b7fb&language=sv))
+#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Winters_Metabolic_Acidosis_Compensation/1?language=en))/([SWE](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Winters_Metabolic_Acidosis_Compensation/1?language=sv))
 
 ----------
 # Emergency Medicine
