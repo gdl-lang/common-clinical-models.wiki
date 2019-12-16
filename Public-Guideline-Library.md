@@ -262,7 +262,7 @@ _Select a medical specialty below to view the available apps._
 #### Archetype dependencies
 - openEHR-EHR-OBSERVATION.rated_perceived_exertion_scale.v1 (NEW)
 
-#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/RPE_scale.v1.dsv?token=5250455f7363616c652e7631:1546214400000:69895eefddbf890422ea296ca02e6724&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/RPE_scale.v1.dsv?token=5250455f7363616c652e7631:1546214400000:69895eefddbf890422ea296ca02e6724&language=sv))
+#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Rated_perceived_exertion_scale/1?language=en))/([SWE](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Rated_perceived_exertion_scale/1?language=sv))
 ----------
 ### <b>TIMI Risk Index (TRI)</b>
 #### Description
