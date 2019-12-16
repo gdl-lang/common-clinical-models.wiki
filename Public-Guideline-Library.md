@@ -574,7 +574,7 @@ _Select a medical specialty below to view the available apps._
 - openEHR-EHR-OBSERVATION.simplified_pesi.v1 (NEW)
 - openEHR-EHR-EVALUATION.simplified_pesi_assessment.v1 (NEW)
 
-#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/sPESI.v1.dsv?token=73504553492e7631:1523836800000:15c05a11f82ff1a97453dc43cbfd683c&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/sPESI.v1.dsv?token=73504553492e7631:1523836800000:15c05a11f82ff1a97453dc43cbfd683c&language=sv))
+#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Simplified_PESI_combined/1?language=en))/([SWE](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Simplified_PESI_combined/1?language=sv))
 ----------
 ### <b>Vancouver Chest Pain Rule</b> (VCPR)
 #### Description
