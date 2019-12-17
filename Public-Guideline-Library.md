@@ -227,6 +227,19 @@ _Select a medical specialty below to view the available apps._
 
 #### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Haemorr2hages/1?language=en))/([SWE](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Haemorr2hages/1?language=sv))
 ----------
+### <b>Hemorrhage After Thrombolysis</b> (HAT)
+#### Description
+- HAT (Hemorrhage After Thrombolysis) Score for Predicting Post-tPA Hemorrhage provides an assessment of the risk of hemorrhage after tPA.
+
+#### Archetype dependencies
+- openEHR-EHR-OBSERVATION.basic_demographic.v1 (openEHR CKM)
+- openEHR-EHR-OBSERVATION.haemorr2hages_score_for_major_bleeding_risk.v1 (NEW)
+- openEHR-EHR-OBSERVATION.basic_demographic.v1 (openEHR CKM)
+OBSERVATION.nihss.v1, OBSERVATION.lab_test_glucose.v1, OBSERVATION.haemorrhage_after_thrombolysis_score.v1, EVALUATION.haemorrhage_after_thrombolysis_score_assessment.v1
+
+
+#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Haemorr2hages/1?language=en))/([SWE](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Haemorr2hages/1?language=sv))
+----------
 ### <b>Mean Arterial Pressure</b> (MAP)
 #### Description
 - For clinical situations that require adjustment based on MAP rather than systolic blood pressure, as well as for patients with acute conditions where there is a concern for appropriate organ perfusion.
