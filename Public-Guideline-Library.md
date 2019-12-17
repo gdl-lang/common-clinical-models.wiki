@@ -239,6 +239,18 @@ _Select a medical specialty below to view the available apps._
 
 #### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Hemorrhage_After_Thrombolysis_combined/1?language=en))
 ----------
+### <b>Infective Endocarditis Mortality Risk Score</b>
+#### Description
+- Provides a 6-month mortality prediction for patients with a diagnosis of infective endocarditis.
+
+#### Archetype dependencies
+- openEHR-EHR-OBSERVATION.basic_demographic.v1 (NEW)
+- openEHR-EHR-OBSERVATION.nyha_heart_failure_score.v1 (openEHR CKM)
+- openEHR-EHR-OBSERVATION.infective_endocarditis_mortality_risk_score.v1 (NEW)
+- openEHR-EHR-EVALUATION.infective_endocarditis_mortality_risk_assessment.v1 (NEW)
+
+#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Infective_endocarditis_mortality_risk_combined/1?language=en))/([SWE](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Infective_endocarditis_mortality_risk_combined/1?language=sv))
+----------
 ### <b>Mean Arterial Pressure</b> (MAP)
 #### Description
 - For clinical situations that require adjustment based on MAP rather than systolic blood pressure, as well as for patients with acute conditions where there is a concern for appropriate organ perfusion.
@@ -316,18 +328,6 @@ _Select a medical specialty below to view the available apps._
 - openEHR-EHR-EVALUATION.killip_categorisation.v1 (NEW)
 
 #### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/TIMI_STEMI.v1.dsv?token=54494d495f5354454d492e7631:1546300799000:b09ce69af0d1c9a4f12a6c1cfcb4beb2&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/TIMI_STEMI.v1.dsv?token=54494d495f5354454d492e7631:1546300799000:b09ce69af0d1c9a4f12a6c1cfcb4beb2&language=sv))
-----------
-### <b>Infective Endocarditis Mortality Risk Score</b>
-#### Description
-- Provides a 6-month mortality prediction for patients with a diagnosis of infective endocarditis.
-
-#### Archetype dependencies
-- openEHR-EHR-OBSERVATION.basic_demographic.v1 (NEW)
-- openEHR-EHR-OBSERVATION.nyha_heart_failure_score.v1 (openEHR CKM)
-- openEHR-EHR-OBSERVATION.infective_endocarditis_mortality_risk_score.v1 (NEW)
-- openEHR-EHR-EVALUATION.infective_endocarditis_mortality_risk_assessment.v1 (NEW)
-
-#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Infective_endocarditis_mortality_risk_combined/1?language=en))/([SWE](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Infective_endocarditis_mortality_risk_combined/1?language=sv))
 ----------
 # Clinical Chemistry
 ### <b>Anion Gap</b> 
@@ -643,6 +643,16 @@ _Select a medical specialty below to view the available apps._
 #### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Wells_Criteria_PE_combined/1?language=en))/([SWE](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Wells_Criteria_PE_combined/1?language=sv))
 ----------
 # Gastroenterology
+### <b>Hepatic encephalopathy grades</b>
+#### Description
+- The Hepatic encephalopathy grading system uses the West Haven Criteria for staging hepatic encephalopathy.
+
+#### Archetype dependencies
+- openEHR-EHR-OBSERVATION.hepatic_encephalopathy_grades.v1 (NEW)
+- openEHR-EHR-EVALUATION.hepatic_encephalopathy_grades_assessment.v1 (NEW)
+
+#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Hepatic_encephalopathy_grades_combined/1?language=en))
+----------
 ### <b>Model For End-Stage Liver Disease Score</b> (MELD)
 #### Description
 - Model For End-Stage Liver Disease (MELD) score is a measure of mortality risk in patients with end-stage liver disease. It is a reliable way of estimating disease severity, determining prognosis, and assigning organ allocation priority in patients with end-stage liver disease. It is the standard used by the Organ Procurement and Transplantation Network (OPTN) and determines who is the highest priority to receive liver transplants in the US. The score is calculated from a regression equation that includes serum sodium, creatinine and total bilirubin concentrations, the International Normalized Ratio for prothrombin time (INR) and whether or not the individual has had at least two dialysis sessions in the last week before serum creatinine was measured. It is based on a previous "Original MELD score" that is calculated using the same equation and the same set of variables, but does not include serum sodium concentration. MELD score is considered as good as the Child-Turcotte-Pugh (CTP) score in predicting short-term mortality in end-stage liver disease, as well as an accurate predictor of survival in patients with variceal bleeding, mortality in patients with cirrhosis who develop infections, mortality in patients with fulminant hepatic failure, alcoholic hepatitis and other forms of chronic liver disease.
@@ -654,16 +664,6 @@ _Select a medical specialty below to view the available apps._
 - openEHR-EHR-OBSERVATION.meld_score.v1
 
 #### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/MELD.v1.dsv?token=4d454c442e7631:1546300799000:fe4879610a670690b829250a44e41cfc&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/MELD.v1.dsv?token=4d454c442e7631:1546300799000:fe4879610a670690b829250a44e41cfc&language=sv))
-----------
-### <b>Hepatic encephalopathy grades</b>
-#### Description
-- The Hepatic encephalopathy grading system uses the West Haven Criteria for staging hepatic encephalopathy.
-
-#### Archetype dependencies
-- openEHR-EHR-OBSERVATION.hepatic_encephalopathy_grades.v1 (NEW)
-- openEHR-EHR-EVALUATION.hepatic_encephalopathy_grades_assessment.v1 (NEW)
-
-#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Hepatic_encephalopathy_grades_combined/1?language=en))
 ----------
 # Geriatrics
 ### <b>Abbey Pain Scale</b> (APS)
@@ -749,6 +749,16 @@ _Select a medical specialty below to view the available apps._
 
 #### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/BMR_Calculation.v1.dsv?token=424d525f43616c63756c6174696f6e2e7631:1546214400000:9720103376327dcc55c118773b3468d0&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/BMR_Calculation.v1.dsv?token=424d525f43616c63756c6174696f6e2e7631:1546214400000:9720103376327dcc55c118773b3468d0&language=sv))
 ----------
+### <b>Behavioral Pain Scale</b> (BPS)
+#### Description
+- BPS: Behavioral Pain Scale (BPS) for Pain Assessment in Intubated Patients is a tool to help assess the severity of pain among intubated patients.
+
+#### Archetype dependencies
+- openEHR-EHR-OBSERVATION.behavioural_pain_scale_for_intubated_patients.v1 (NEW)
+- openEHR-EHR-EVALUATION.behavioural_pain_scale_assessment.v1 (NEW)
+
+#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/BPS_combined/1?language=en))
+----------
 ### <b>Modified Early Warning Score</b> (MEWS)
 #### Description
 - MEWS acts as a 'track and trigger' system (reaction system) that is used to provide an objective indication of the degree of disease in a patient, so that actions can be put in at the right time.
@@ -808,16 +818,6 @@ _Select a medical specialty below to view the available apps._
 - openEHR-EHR-OBSERVATION.sequential_organ_failure_assessment.v1 (NEW)
 
 #### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/SOFA_combined/1?language=en))/([SWE](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/SOFA_combined/1?language=sv))
-----------
-### <b>Behavioral Pain Scale</b> (BPS)
-#### Description
-- BPS: Behavioral Pain Scale (BPS) for Pain Assessment in Intubated Patients is a tool to help assess the severity of pain among intubated patients.
-
-#### Archetype dependencies
-- openEHR-EHR-OBSERVATION.behavioural_pain_scale_for_intubated_patients.v1 (NEW)
-- openEHR-EHR-EVALUATION.behavioural_pain_scale_assessment.v1 (NEW)
-
-#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/BPS_combined/1?language=en))
 ----------
 # Neonatology
 ### <b>Apgar Score</b>
@@ -916,6 +916,18 @@ _Select a medical specialty below to view the available apps._
 
 #### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/DN4.v1.dsv?token=444e342e7631:1523836800000:3b3b634a720c72b3c1b66d7450864437&language=en))
 ----------
+### <b>Functional Outcome in Patients With Primary Intracerebral Hemorrhage Score</b> (FUNC)
+#### Description
+- Functional Outcome in Patients With Primary Intracerebral Hemorrhage (FUNC) Score, helps to inform clinical decision-making for patients who show promising signs of independance after an ICH.
+
+#### Archetype dependencies
+- openEHR-EHR-OBSERVATION.basic_demographic.v1 (NEW)
+- openEHR-EHR-OBSERVATION.glasgow_coma_scale.v1 (openEHR CKM)
+- openEHR-EHR-OBSERVATION.functional_outcome_in_patients_with_primary_ich_score.v1 (NEW)
+- openEHR-EHR-EVALUATION.func_score_assessment.v1 (NEW)
+
+#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/FUNC_ICH_Score_combined/1?language=en))
+----------
 ### <b>Intracerebral Haemorrhage Risk Tool</b> (ICH) 
 #### Description
 - The Intracerebral haemorrhage risk tool (ICH) enables clinicians to assess the adequate amount of care needed for patients admitted for ICH based on age and CT findings and give estimates of mortality.
@@ -971,18 +983,6 @@ _Select a medical specialty below to view the available apps._
 - openEHR-EHR-OBSERVATION.neuropathy_pain_scale.v1 (NEW)
 
 #### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/NPS.v1.dsv?token=4e50532e7631:1523836800000:ecc6111141f0a06c3d897e3cbd95e471&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/NPS.v1.dsv?token=4e50532e7631:1523836800000:ecc6111141f0a06c3d897e3cbd95e471&language=sv))
-----------
-### <b>Functional Outcome in Patients With Primary Intracerebral Hemorrhage Score</b> (FUNC)
-#### Description
-- Functional Outcome in Patients With Primary Intracerebral Hemorrhage (FUNC) Score, helps to inform clinical decision-making for patients who show promising signs of independance after an ICH.
-
-#### Archetype dependencies
-- openEHR-EHR-OBSERVATION.basic_demographic.v1 (NEW)
-- openEHR-EHR-OBSERVATION.glasgow_coma_scale.v1 (openEHR CKM)
-- openEHR-EHR-OBSERVATION.functional_outcome_in_patients_with_primary_ich_score.v1 (NEW)
-- openEHR-EHR-EVALUATION.func_score_assessment.v1 (NEW)
-
-#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/FUNC_ICH_Score_combined/1?language=en))
 ----------
 # Obstetrics
 ### <b>Bishop Score</b>
@@ -1067,6 +1067,16 @@ _Select a medical specialty below to view the available apps._
 
 #### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/Heng_score.v1.dsv?token=48656e675f73636f72652e7631:1523836800000:733446229c8b5b834d8cea2f852011dd&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/Heng_score.v1.dsv?token=48656e675f73636f72652e7631:1523836800000:733446229c8b5b834d8cea2f852011dd&language=sv))
 ----------
+### <b>Karnofsky Performance Status Scale</b>
+#### Description
+- The Karnofsky performance status scale helps to track disease progression in chronic illnesses, cancer and frailty in the elderly.
+
+#### Archetype dependencies
+- openEHR-EHR-OBSERVATION.karnofsky_performance_status_scale.v1 (NEW)
+- openEHR-EHR-EVALUATION.karnofsky_performance_status_assessment.v1 (NEW)
+
+#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Karnofsky_performance_status_combined/1?language=en))
+----------
 ### <b>SSIGN Score for Clear Cell Renal Cell Carcinoma</b>
 #### Description
 - The SSIGN score provides a prediction of the progression of clear cell renal cell carcinoma after radical nephrectomy.
@@ -1108,16 +1118,6 @@ _Select a medical specialty below to view the available apps._
 - openEHR-EHR-EVALUATION.tnm_rcc_assessment.v1 (NEW)
 
 #### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/TNM_renal.v1.dsv?token=544e4d5f72656e616c2e7631:1546214400000:cb6d83d6901e516624520cfd139c05c6&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/TNM_renal.v1.dsv?token=544e4d5f72656e616c2e7631:1546214400000:cb6d83d6901e516624520cfd139c05c6&language=sv))
-----------
-### <b>Karnofsky Performance Status Scale</b>
-#### Description
-- The Karnofsky performance status scale helps to track disease progression in chronic illnesses, cancer and frailty in the elderly.
-
-#### Archetype dependencies
-- openEHR-EHR-OBSERVATION.karnofsky_performance_status_scale.v1 (NEW)
-- openEHR-EHR-EVALUATION.karnofsky_performance_status_assessment.v1 (NEW)
-
-#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Karnofsky_performance_status_combined/1?language=en))
 ----------
 # Orthopedic surgery
 ### <b>Kocher Criteria</b>
@@ -1665,6 +1665,17 @@ _Select a medical specialty below to view the available apps._
 #### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/YMRS.v1.dsv?token=594d52532e7631:1546300799000:2acb717803c4d07e7e28fc472e882d18&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/YMRS.v1.dsv?token=594d52532e7631:1546300799000:2acb717803c4d07e7e28fc472e882d18&language=sv))
 ----------
 # Pulmonology
+### <b>du Bois Score for Idiopathic Pulmonary Fibrosis (IPF) Mortality</b>
+#### Description
+- du Bois Score for Idiopathic Pulmonary Fibrosis (IPF) Mortality utilises clinical indicators and PFT to provide prognostic information for those IPF patients needing lung transplant
+
+#### Archetype dependency
+- openEHR-EHR-OBSERVATION.basic_demographic.v1 (NEW)
+- openEHR-EHR-OBSERVATION.du_bois_score_for_ipf_mortality.v1 (NEW)
+- openEHR-EHR-EVALUATION.du_bois_ipf_assessment.v1 (NEW)
+
+#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/du_Bois_IPF_combined/1?language=en))
+----------
 ### <b>GAP Index for idiopathic pulmonary fibrosis mortality</b>
 #### Description
 - The GAP (“Gender, Age, and Physiology”)  index for idiopathic pulmonary fibrosis mortality Score provides 1, 2, and 3-year mortality estimates for patients with IPF (Idiopathic Pulmonary Fibrosis) and needing lung transplantation.
@@ -1687,17 +1698,6 @@ _Select a medical specialty below to view the available apps._
 - openEHR-EHR-EVALUATION.manchester_score_assessment.v1 (NEW)
 
 #### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Manchester_Score_SCC_lung_combined/1?language=en))/([SWE](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Manchester_Score_SCC_lung_combined/1?language=sv))
-----------
-### <b>du Bois Score for Idiopathic Pulmonary Fibrosis (IPF) Mortality</b>
-#### Description
-- du Bois Score for Idiopathic Pulmonary Fibrosis (IPF) Mortality utilises clinical indicators and PFT to provide prognostic information for those IPF patients needing lung transplant
-
-#### Archetype dependency
-- openEHR-EHR-OBSERVATION.basic_demographic.v1 (NEW)
-- openEHR-EHR-OBSERVATION.du_bois_score_for_ipf_mortality.v1 (NEW)
-- openEHR-EHR-EVALUATION.du_bois_ipf_assessment.v1 (NEW)
-
-#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/du_Bois_IPF_combined/1?language=en))
 ----------
 # Rheumatology
 ### <b>ACR/EULAR Rheumatoid Arthritis</b>
