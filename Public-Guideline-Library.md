@@ -1768,7 +1768,7 @@ _Select a medical specialty below to view the available apps._
 - openEHR-EHR-OBSERVATION.provider_global_assessment_arthritis_activity.v1 (NEW)
 - openEHR-EHR-OBSERVATION.simplified_disease_activity_index.v1 (NEW)
 
-#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/SDAI.v1.dsv?token=534441492e7631:1546300799000:463586cd52f7b0c324620fd3219ff927&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/SDAI.v1.dsv?token=534441492e7631:1546300799000:463586cd52f7b0c324620fd3219ff927&language=sv))
+#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/SDAI_combined/1?language=en))/([SWE](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/SDAI_combined/1?language=sv))
 ----------
 # Trauma Care
 ### <b>ABC Score for massive transfusion</b>
