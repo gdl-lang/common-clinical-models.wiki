@@ -1731,7 +1731,7 @@ _Select a medical specialty below to view the available apps._
 - openEHR-EHR-OBSERVATION.patient_global_assessment_arthritis_activity.v1 (NEW)
 - openEHR-EHR-OBSERVATION.provider_global_assessment_arthritis_activity.v1 (NEW)
 
-#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/CDAI.v1.dsv?token=434441492e7631:1546300799000:4bfc296cf78e6bbaa2d3be1823bf06cb&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/CDAI.v1.dsv?token=434441492e7631:1546300799000:4bfc296cf78e6bbaa2d3be1823bf06cb&language=sv))
+#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/CDAI_combined/1?language=en))/([SWE](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/CDAI_combined/1?language=sv))
 ----------
 ### <b>Disease Activity Score 28-CRP</b> (DAS28-CRP)
 #### Description
