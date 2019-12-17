@@ -1547,7 +1547,15 @@ _Select a medical specialty below to view the available apps._
 - openEHR-EHR-OBSERVATION.impact_of_event_scale_revised.v1 (NEW)
 
 #### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/IES-R/1?language=en))/([SWE](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/IES-R/1?language=sv))
+----------
+### <b>Major Depression Inventory</b> (MDI)
+#### Description
+- The MDI helps to score and describe the severity of a patient's depressive illness through a series of questions to allow for patients to self-report on their mood over a 2 week period. Developed by the WHO Collaborating Centre in Mental Health.
 
+#### Archetype dependencies
+- openEHR-EHR-OBSERVATION.major_depression_inventory.v1 (NEW)
+
+#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/MDI/1?language=en))/([SWE](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/MDI/1?language=sv))
 ----------
 ### <b>Medical Outcomes Study - Social Support Survey</b> (MOS-SSS)
 #### Description
