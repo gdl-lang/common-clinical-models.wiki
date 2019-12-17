@@ -232,13 +232,12 @@ _Select a medical specialty below to view the available apps._
 - HAT (Hemorrhage After Thrombolysis) Score for Predicting Post-tPA Hemorrhage provides an assessment of the risk of hemorrhage after tPA.
 
 #### Archetype dependencies
-- openEHR-EHR-OBSERVATION.basic_demographic.v1 (openEHR CKM)
-- openEHR-EHR-OBSERVATION.haemorr2hages_score_for_major_bleeding_risk.v1 (NEW)
-- openEHR-EHR-OBSERVATION.basic_demographic.v1 (openEHR CKM)
-OBSERVATION.nihss.v1, OBSERVATION.lab_test_glucose.v1, OBSERVATION.haemorrhage_after_thrombolysis_score.v1, EVALUATION.haemorrhage_after_thrombolysis_score_assessment.v1
+- openEHR-EHR-OBSERVATION.nihss.v1 (NEW)
+- openEHR-EHR-OBSERVATION.lab_test_glucose.v1 (openEHR CKM)
+- openEHR-EHR-OBSERVATION.haemorrhage_after_thrombolysis_score.v1 (NEW)
+- openEHR-EHR-EVALUATION.haemorrhage_after_thrombolysis_score_assessment.v1 (NEW)
 
-
-#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Haemorr2hages/1?language=en))/([SWE](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Haemorr2hages/1?language=sv))
+#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Hemorrhage_After_Thrombolysis_combined/1?language=en))
 ----------
 ### <b>Mean Arterial Pressure</b> (MAP)
 #### Description
