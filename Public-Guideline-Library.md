@@ -725,6 +725,16 @@ _Select a medical specialty below to view the available apps._
 
 #### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/4TS_HIT_combined/1?language=en))/([SWE](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/4TS_HIT_combined/1?language=sv))
 ----------
+### <b>Absolute Neutrophil Count</b> (ANC)
+#### Description
+- Absolute Neutrophil Count (ANC), used to assess neutropenic fever in chemotherapy patients.
+
+#### Archetype dependencies
+- OBSERVATION.lab_test-full_blood_count_anc.v1 (NEW)
+- EVALUATION.anc_assessment.v1 (NEW)
+
+#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/ANC/1?language=en))
+----------
 # Intensive Care
 ### <b>AVPU</b>
 #### Description
