@@ -4,7 +4,7 @@ This page contains detailed information about the clinical decision support (CDS
 
 Please note that the apps have been published for **demonstration purposes** only and should **NOT** be used to make medical decisions in their current state. 
 
-### *Published Apps: 167*
+### *Published Apps: 168*
 ----------
 ### <b>Categories by specialty</b>
 _Select a medical specialty below to view the available apps._
@@ -289,6 +289,16 @@ _Select a medical specialty below to view the available apps._
 - openEHR-EHR-OBSERVATION.rated_perceived_exertion_scale.v1 (NEW)
 
 #### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Rated_perceived_exertion_scale/1?language=en))/([SWE](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Rated_perceived_exertion_scale/1?language=sv))
+----------
+### <b>Revised Cardiac Risk Index (RCRI)</b>
+#### Description
+- RCRI (Revised Cardiac Risk Index) considers six risk factors to predicted an increased risk for cardiac complications. A patient's risk for perioperative cardiac complications increases with the number of present risk factors.
+
+#### Archetype dependencies
+- OBSERVATION.rcri.v1 (NEW)
+- EVALUATION.rcri_assessment.v1(NEW)
+
+#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/RCRI/1?language=en))
 ----------
 ### <b>TIMI Risk Index (TRI)</b>
 #### Description
