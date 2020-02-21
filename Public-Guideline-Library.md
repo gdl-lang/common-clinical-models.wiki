@@ -1709,6 +1709,16 @@ _Select a medical specialty below to view the available apps._
 
 #### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Manchester_Score_SCC_lung_combined/1?language=en))/([SWE](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Manchester_Score_SCC_lung_combined/1?language=sv))
 ----------
+### <b>PERC Rule for Pulmonary Embolism</b>
+#### Description
+- A set of eight criteria to rule out PE (Pulmonary Embolism) in patients where PE is considered but the patient is deemed low-risk. PE can be ruled out if the patient is deemed low-risk and does not satisfy any of the PERC criteria.
+
+#### Archetype dependency
+- OBSERVATION.perc.v1 (NEW)
+- EVALUATION.perc_assessment.v1 (NEW)
+
+#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/PERC/1?language=en))
+----------
 # Rheumatology
 ### <b>ACR/EULAR Rheumatoid Arthritis</b>
 #### Description
