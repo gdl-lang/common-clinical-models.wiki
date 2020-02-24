@@ -4,7 +4,7 @@ This page contains detailed information about the clinical decision support (CDS
 
 Please note that the apps have been published for **demonstration purposes** only and should **NOT** be used to make medical decisions in their current state. 
 
-### *Published Apps: 171*
+### *Published Apps: 172*
 ----------
 ### <b>Categories by specialty</b>
 _Select a medical specialty below to view the available apps._
@@ -1471,6 +1471,15 @@ _Select a medical specialty below to view the available apps._
 - openEHR-EHR-EVALUATION.rome_iii_for_ibs_assessment.v1 (NEW)
 
 #### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Rome_III_IBS_combined/1?language=en))/([SWE](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Rome_III_IBS_combined/1?language=sv))
+----------
+### <b>ROME IV for Constipation</b> 
+#### Description
+- An evaluation tool for diagnosis of functional constipation based on Rome IV criteria.
+
+#### Archetype dependencies
+- openEHR-EHR-EVALUATION.rome_iv_diagnostic_criteria_for_constipation.v1 (NEW)
+
+#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Rome_IV_constipation/1?language=en))
 ----------
 ### <b>Stress and Crisis Inventory 93</b> (SCI-93)
 #### Description
