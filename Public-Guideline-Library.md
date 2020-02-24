@@ -4,7 +4,7 @@ This page contains detailed information about the clinical decision support (CDS
 
 Please note that the apps have been published for **demonstration purposes** only and should **NOT** be used to make medical decisions in their current state. 
 
-### *Published Apps: 170*
+### *Published Apps: 171*
 ----------
 ### <b>Categories by specialty</b>
 _Select a medical specialty below to view the available apps._
@@ -664,6 +664,16 @@ _Select a medical specialty below to view the available apps._
 #### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Wells_Criteria_PE_combined/1?language=en))/([SWE](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Wells_Criteria_PE_combined/1?language=sv))
 ----------
 # Gastroenterology
+### <b>Harvey-Bradshaw Index for Crohn's Disease</b> (HBI)
+#### Description
+- To register the Harvey-Bradshaw Index (HBI) for Crohn's Disease patients.
+
+#### Archetype dependencies
+- openEHR-EHR-OBSERVATION.hbi.v1 (NEW)
+- openEHR-EHR-EVALUATION.hbi_assessment.v1 (NEW)
+
+#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/HBI/1?language=en))
+----------
 ### <b>Hepatic encephalopathy grades</b>
 #### Description
 - The Hepatic encephalopathy grading system uses the West Haven Criteria for staging hepatic encephalopathy.
