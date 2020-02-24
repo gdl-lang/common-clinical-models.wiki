@@ -4,7 +4,7 @@ This page contains detailed information about the clinical decision support (CDS
 
 Please note that the apps have been published for **demonstration purposes** only and should **NOT** be used to make medical decisions in their current state. 
 
-### *Published Apps: 168*
+### *Published Apps: 169*
 ----------
 ### <b>Categories by specialty</b>
 _Select a medical specialty below to view the available apps._
@@ -79,6 +79,17 @@ _Select a medical specialty below to view the available apps._
 - openEHR-EHR-OBSERVATION.lab_test_microalbumin.v1 (openEHR CKM)
 
 #### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/ATRIA_stroke_risk_score_combined/1?language=en))/([SWE](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/ATRIA_stroke_risk_score_combined/1?language=sv))
+----------
+### <b>CHA2DS2 Score</b>
+#### Description
+- Risk stratification for stroke based on the CHADS2 score helping to determine the 1 year risk of an ischemic stroke in a non-anticoagulated patient with non-valvular atrial fibrillation. The result is interpreted as 0p - low risk, 1p - 2p - intermediate risk, 3p or more - high risk.
+
+#### Archetype dependencies
+- openEHR-EHR-OBSERVATION.basic_demographic.v1 (NEW)
+- openEHR-EHR-OBSERVATION.chads2_score.v1 (NEW)
+- openEHR-EHR-EVALUATION.chads2_assessment.v1 (NEW)
+
+#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/CHADS2_combined/1?language=en))
 ----------
 ### <b>CHA2DS2-VASc Score</b>
 #### Description
@@ -295,8 +306,8 @@ _Select a medical specialty below to view the available apps._
 - RCRI (Revised Cardiac Risk Index) considers six risk factors to predicted an increased risk for cardiac complications. A patient's risk for perioperative cardiac complications increases with the number of present risk factors.
 
 #### Archetype dependencies
-- OBSERVATION.rcri.v1 (NEW)
-- EVALUATION.rcri_assessment.v1(NEW)
+- openEHR-EHR-OBSERVATION.rcri.v1 (NEW)
+- openEHR-EHR-EVALUATION.rcri_assessment.v1(NEW)
 
 #### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/RCRI/1?language=en))
 ----------
@@ -740,8 +751,8 @@ _Select a medical specialty below to view the available apps._
 - Absolute Neutrophil Count (ANC), used to assess neutropenic fever in chemotherapy patients.
 
 #### Archetype dependencies
-- OBSERVATION.lab_test-full_blood_count_anc.v1 (NEW)
-- EVALUATION.anc_assessment.v1 (NEW)
+- openEHR-EHR-OBSERVATION.lab_test-full_blood_count_anc.v1 (NEW)
+- openEHR-EHR-EVALUATION.anc_assessment.v1 (NEW)
 
 #### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/ANC/1?language=en))
 ----------
@@ -1724,8 +1735,8 @@ _Select a medical specialty below to view the available apps._
 - A set of eight criteria to rule out PE (Pulmonary Embolism) in patients where PE is considered but the patient is deemed low-risk. PE can be ruled out if the patient is deemed low-risk and does not satisfy any of the PERC criteria.
 
 #### Archetype dependency
-- OBSERVATION.perc.v1 (NEW)
-- EVALUATION.perc_assessment.v1 (NEW)
+- openEHR-EHR-OBSERVATION.perc.v1 (NEW)
+- openEHR-EHR-EVALUATION.perc_assessment.v1 (NEW)
 
 #### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/PERC/1?language=en))
 ----------
