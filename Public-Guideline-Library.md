@@ -687,6 +687,17 @@ _Select a medical specialty below to view the available apps._
 #### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/MELD.v1.dsv?token=4d454c442e7631:1546300799000:fe4879610a670690b829250a44e41cfc&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/MELD.v1.dsv?token=4d454c442e7631:1546300799000:fe4879610a670690b829250a44e41cfc&language=sv))
 ----------
 # Geriatrics
+### <b>4A's Test for Delirium Screening</b>
+#### Description
+- The 4A's Test is used to screen for delirium in older patients. According to the result of a set of questions to the patient, a total score and an interpretation of the cognitive impairment is generated.
+
+#### Archetype dependencies
+- openEHR-EHR-OBSERVATION.aaaa_test.v1 (NEW)
+- openEHR-EHR-EVALUATION.aaaa_test_assessment.v1 (NEW)
+
+
+#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/4As_test/1?language=en))
+----------
 ### <b>Abbey Pain Scale</b> (APS)
 #### Description
 - The Abbey pain scale for dementia patients (APS) is a tool to help grade the severity of pain in patients with advanced dementia.
