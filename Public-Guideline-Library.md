@@ -80,7 +80,7 @@ _Select a medical specialty below to view the available apps._
 
 #### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/ATRIA_stroke_risk_score_combined/1?language=en))/([SWE](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/ATRIA_stroke_risk_score_combined/1?language=sv))
 ----------
-### <b>CHA2DS2 Score</b>
+### <b>CHADS2 Score</b>
 #### Description
 - Risk stratification for stroke based on the CHADS2 score helping to determine the 1 year risk of an ischemic stroke in a non-anticoagulated patient with non-valvular atrial fibrillation. The result is interpreted as 0p - low risk, 1p - 2p - intermediate risk, 3p or more - high risk.
 
