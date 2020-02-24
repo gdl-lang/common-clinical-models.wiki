@@ -4,7 +4,7 @@ This page contains detailed information about the clinical decision support (CDS
 
 Please note that the apps have been published for **demonstration purposes** only and should **NOT** be used to make medical decisions in their current state. 
 
-### *Published Apps: 173*
+### *Published Apps: 174*
 ----------
 ### <b>Categories by specialty</b>
 _Select a medical specialty below to view the available apps._
@@ -664,6 +664,20 @@ _Select a medical specialty below to view the available apps._
 #### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Wells_Criteria_PE_combined/1?language=en))/([SWE](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Wells_Criteria_PE_combined/1?language=sv))
 ----------
 # Gastroenterology
+### <b>ABIC Score for Alcoholic Hepatitis</b>
+#### Description
+- ABIC Score predicting survival for Alcoholic Hepatitis.
+
+#### Archetype dependencies
+- openEHR-EHR-OBSERVATION.lab_test_creatinine.v1 (NEW)
+- openEHR-EHR-OBSERVATION.basic_demographic.v1 (NEW)
+- openEHR-EHR-OBSERVATION.inr.v1 (NEW)
+- openEHR-EHR-OBSERVATION.lab_test-bilirubin.v1 (openEHR CKM)
+- openEHR-EHR-OBSERVATION.abic_score.v1 (NEW)
+- openEHR-EHR-EVALUATION.abic_assessment.v1 (NEW)
+
+#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/ABIC/1?language=en))
+----------
 ### <b>Harvey-Bradshaw Index for Crohn's Disease</b> (HBI)
 #### Description
 - To register the Harvey-Bradshaw Index (HBI) for Crohn's Disease patients.
