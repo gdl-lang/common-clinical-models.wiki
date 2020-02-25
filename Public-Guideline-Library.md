@@ -665,7 +665,7 @@ _Select a medical specialty below to view the available apps._
 
 #### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Wells_Criteria_PE_combined/1?language=en))/([SWE](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Wells_Criteria_PE_combined/1?language=sv))
 ----------
-# Emergency Medicine
+# Endocrinology
 
 # Gastroenterology
 ### <b>ABIC Score for Alcoholic Hepatitis</b>
