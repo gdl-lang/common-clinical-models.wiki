@@ -4,7 +4,7 @@ This page contains detailed information about the clinical decision support (CDS
 
 Please note that the apps have been published for **demonstration purposes** only and should **NOT** be used to make medical decisions in their current state. 
 
-### *Published Apps: 179*
+### *Published Apps: 180*
 ----------
 ### <b>Categories by specialty</b>
 _Select a medical specialty below to view the available apps._
@@ -806,6 +806,16 @@ _Select a medical specialty below to view the available apps._
 #### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/ANC/1?language=en))
 ----------
 # Intensive Care
+### <b>Apfel Score for Postoperative Nausea and Vomiting</b>
+#### Description
+- Predicts risk of postoperative nausea and vomiting (PONV).
+
+#### Archetype dependencies
+- openEHR-EHR-OBSERVATION.apfel_score_for_postoperative_nausea_and_vomiting.v0 (NEW)
+- openEHR-EHR-EVALUATION.apfel_score_for_postoperative_nausea_and_vomiting.v0 (NEW)
+
+#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Apfel_Score_for_Postoperative_Nausea_and_Vomiting/1?language=en))
+----------
 ### <b>AVPU</b>
 #### Description
 - Simple scale used as part of an assessment to measure and record a patient's responsiveness, indicating their level of consciousness. AVPU is an acronym for 'Alert', 'Voice', 'Pain', 'Unresponsive'.
