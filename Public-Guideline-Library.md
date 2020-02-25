@@ -4,7 +4,7 @@ This page contains detailed information about the clinical decision support (CDS
 
 Please note that the apps have been published for **demonstration purposes** only and should **NOT** be used to make medical decisions in their current state. 
 
-### *Published Apps: 177*
+### *Published Apps: 178*
 ----------
 ### <b>Categories by specialty</b>
 _Select a medical specialty below to view the available apps._
@@ -14,6 +14,8 @@ _Select a medical specialty below to view the available apps._
 [Clinical Chemistry](https://github.com/gdl-lang/common-clinical-models/wiki/Public-Guideline-Library#clinical-chemistry)
 
 [Emergency Medicine](https://github.com/gdl-lang/common-clinical-models/wiki/Public-Guideline-Library#emergency-medicine)
+
+[Endocrinology](https://github.com/gdl-lang/common-clinical-models/wiki/Public-Guideline-Library#emergency-medicine)
 
 [Gastroenterology](https://github.com/gdl-lang/common-clinical-models/wiki/Public-Guideline-Library#gastroenterology)
 
@@ -663,6 +665,8 @@ _Select a medical specialty below to view the available apps._
 
 #### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Wells_Criteria_PE_combined/1?language=en))/([SWE](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Wells_Criteria_PE_combined/1?language=sv))
 ----------
+# Emergency Medicine
+
 # Gastroenterology
 ### <b>ABIC Score for Alcoholic Hepatitis</b>
 #### Description
