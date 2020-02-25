@@ -1769,6 +1769,15 @@ _Select a medical specialty below to view the available apps._
 
 #### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/du_Bois_IPF_combined/1?language=en))
 ----------
+### <b>COPD Assessment Test (CAT)</b>
+#### Description
+- The scoring tool to assess COPD symptom burden on patients' overall health.
+
+#### Archetype dependency
+- openEHR-EHR-EVALUATION.cat_copd_assessment_test.v1 (NEW)
+
+#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/CAT_COPD_Assessment_Test/1?language=en))
+----------
 ### <b>GAP Index for idiopathic pulmonary fibrosis mortality</b>
 #### Description
 - The GAP (“Gender, Age, and Physiology”)  index for idiopathic pulmonary fibrosis mortality Score provides 1, 2, and 3-year mortality estimates for patients with IPF (Idiopathic Pulmonary Fibrosis) and needing lung transplantation.
