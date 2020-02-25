@@ -4,7 +4,7 @@ This page contains detailed information about the clinical decision support (CDS
 
 Please note that the apps have been published for **demonstration purposes** only and should **NOT** be used to make medical decisions in their current state. 
 
-### *Published Apps: 178*
+### *Published Apps: 179*
 ----------
 ### <b>Categories by specialty</b>
 _Select a medical specialty below to view the available apps._
@@ -1782,6 +1782,16 @@ _Select a medical specialty below to view the available apps._
 - openEHR-EHR-EVALUATION.du_bois_ipf_assessment.v1 (NEW)
 
 #### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/du_Bois_IPF_combined/1?language=en))
+----------
+### <b>Bova Score for Pulmonary Embolism Complications</b>
+#### Description
+- Bova Score is used to predict the intermediate and high-risk levels of developing pulmonary embolism (PE) related complications and mortality in hemodynamically stable (Systolic BP >=90mmhg) patients. It considers four attributes, namely, heart rate, systolic BP, elevated cardiac troponin levels and Right Ventricular (RV) dysfunction
+
+#### Archetype dependency
+- openEHR-EHR-OBSERVATION.bova_score_for_pulmonary_embolism_complications.v1 (NEW)
+- openEHR-EHR-EVALUATION.bova_score_assessment.v1 (NEW)
+
+#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Bova_Score/1?language=en))
 ----------
 ### <b>COPD Assessment Test (CAT)</b>
 #### Description
