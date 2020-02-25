@@ -15,7 +15,7 @@ _Select a medical specialty below to view the available apps._
 
 [Emergency Medicine](https://github.com/gdl-lang/common-clinical-models/wiki/Public-Guideline-Library#emergency-medicine)
 
-[Endocrinology](https://github.com/gdl-lang/common-clinical-models/wiki/Public-Guideline-Library#emergency-medicine)
+[Endocrinology](https://github.com/gdl-lang/common-clinical-models/wiki/Public-Guideline-Library#endocrinology)
 
 [Gastroenterology](https://github.com/gdl-lang/common-clinical-models/wiki/Public-Guideline-Library#gastroenterology)
 
@@ -666,6 +666,16 @@ _Select a medical specialty below to view the available apps._
 #### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Wells_Criteria_PE_combined/1?language=en))/([SWE](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Wells_Criteria_PE_combined/1?language=sv))
 ----------
 # Endocrinology
+### <b>PEDIS Score for Diabetic Foot Ulcers</b>
+#### Description
+- The PEDIS Scoring system for diabetic foot ulcer considers five attributes, Perfusion, Extent, Depth, Infection and Sensation (PEDIS). This predicts the risk for adverse outcome, which could be a non-healing ulcer, need for amputation or death at 6 months. This is applied only in hospitalized patients with diabetic foot ulcer.
+
+#### Archetype dependencies
+- openEHR-EHR-OBSERVATION.pedis_score_for_dibetic_foot_ulcer.v1 (NEW)
+- openEHR-EHR-EVALUATION.pedis_score_assessment.v1 (NEW)
+
+#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/PEDIS_Score/0?language=en))
+----------
 
 # Gastroenterology
 ### <b>ABIC Score for Alcoholic Hepatitis</b>
