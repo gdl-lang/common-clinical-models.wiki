@@ -4,7 +4,7 @@ This page contains detailed information about the clinical decision support (CDS
 
 Please note that the apps have been published for **demonstration purposes** only and should **NOT** be used to make medical decisions in their current state. 
 
-### *Published Apps: 176*
+### *Published Apps: 177*
 ----------
 ### <b>Categories by specialty</b>
 _Select a medical specialty below to view the available apps._
@@ -1810,6 +1810,16 @@ _Select a medical specialty below to view the available apps._
 - openEHR-EHR-EVALUATION.perc_assessment.v1 (NEW)
 
 #### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/PERC/1?language=en))
+----------
+### <b>RAPID Score for Pleural Infection</b>
+#### Description
+- The RAPID Score is used to assess the risk levels in the patients with pleural infection. It is based on five attributes, namely, Serum Urea, Age, Purulence of the pleuritic fluid, Infection source and Serum albumin. Each attribute is given points from 0 to 2. This is one of the useful factor in determining the treatment regime in such cases.
+
+#### Archetype dependency
+- openEHR-EHR-OBSERVATION.rapid_score_for_pleural_infection.v1 (NEW)
+- openEHR-EHR-EVALUATION.rapid_score_assessment.v1 (NEW)
+
+#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Rapid_Score/0?language=en))
 ----------
 # Rheumatology
 ### <b>ACR/EULAR Rheumatoid Arthritis</b>
