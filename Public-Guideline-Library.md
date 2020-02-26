@@ -4,7 +4,7 @@ This page contains detailed information about the clinical decision support (CDS
 
 Please note that the apps have been published for **demonstration purposes** only and should **NOT** be used to make medical decisions in their current state. 
 
-### *Published Apps: 184*
+### *Published Apps: 185*
 ----------
 ### <b>Categories by specialty</b>
 _Select a medical specialty below to view the available apps._
@@ -858,6 +858,19 @@ _Select a medical specialty below to view the available apps._
 - openEHR-EHR-EVALUATION.behavioural_pain_scale_assessment.v1 (NEW)
 
 #### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/BPS_combined/1?language=en))
+----------
+### <b>Cardiac Arrest Risk Triage Score</b> (CART)
+#### Description
+- The tool to predict the risk of cardiac arrest during hospitalisation.
+
+#### Archetype dependencies
+- openEHR-EHR-OBSERVATION.respiration.v1 (openEHR CKM)
+- openEHR-EHR-OBSERVATION.pulse.v1 (openEHR CKM)
+- openEHR-EHR-OBSERVATION.blood_pressure.v1 (openEHR CKM)
+- openEHR-EHR-OBSERVATION.basic_demographic.v1 (NEW)
+- openEHR-EHR-EVALUATION.cart_score.v1 (NEW)
+
+#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/CART_score_cardiac_arrest_risk/1?language=en))
 ----------
 ### <b>Modified Early Warning Score</b> (MEWS)
 #### Description
