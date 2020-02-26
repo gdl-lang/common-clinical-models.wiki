@@ -1176,6 +1176,16 @@ _Select a medical specialty below to view the available apps._
 
 #### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/ECOG_performance_status/1?language=en))/([SWE](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/ECOG_performance_status/1?language=sv))
 ----------
+### <b>ECOG Zubrod Performance Status</b>
+#### Description
+- Eastern Cooperative Oncology Group (ECOG) / Zubrod Score, provides a simple method to describe the functional capacity of a patient undergoing treatment for cancer, such as chemotherapy.
+
+#### Archetype dependencies
+- openEHR-EHR-OBSERVATION.eastern_cooperative_oncology_group_zubrod_score.v1 (NEW)
+- openEHR-EHR-EVALUATION.ecog_zubrod_score_assessment.v1 (NEW)
+
+#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/latest/view/ECOG_zubrod_combined/1?language=en))
+----------
 ### <b>EORTC QLQ C30</b>
 #### Description
 - The EORTC QLQ-C30 (version 3) quality of life questionnaire (QLQ) is an integrated system for assessing the health-related quality of life (QoL) of cancer patients participating in international clinical trials.
