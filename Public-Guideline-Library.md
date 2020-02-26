@@ -4,7 +4,7 @@ This page contains detailed information about the clinical decision support (CDS
 
 Please note that the apps have been published for **demonstration purposes** only and should **NOT** be used to make medical decisions in their current state. 
 
-### *Published Apps: 180*
+### *Published Apps: 181*
 ----------
 ### <b>Categories by specialty</b>
 _Select a medical specialty below to view the available apps._
@@ -1912,6 +1912,15 @@ _Select a medical specialty below to view the available apps._
 - openEHR-EHR-OBSERVATION.patient_global_assessment_arthritis_activity.v1 (NEW)
 
 #### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/DAS28-ESR.v1.dsv?token=44415332382d4553522e7631:1546300799000:c560a70d375ca02abf1ef59ec1d568aa&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/DAS28-ESR.v1.dsv?token=44415332382d4553522e7631:1546300799000:c560a70d375ca02abf1ef59ec1d568aa&language=sv))
+----------
+### <b>Jones Criteria for Acute Rheumatic Fever Diagnosis</b>
+#### Description
+- ones Criteria is used to diagnose the initial attacks of Acute Rheumatic Fever (ARF). It consists of 2 Required criteria, 5 Major criteria and 6 Minor criteria ( 2 Clicinal findings and 4 lab findings). The presence of at least 1 Required criteria and 2 Major criteria or 1 major criteria and 2 minor criteria and 1 Required criteria is suggestive of positive ARF diagnosis.
+
+#### Archetype dependencies
+- openEHR-EHR-OBSERVATION.jones_criteria.v1 (NEW)
+
+#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/JonesCriteria/1?language=en))
 ----------
 ### <b>Simplified Disease Activity Index</b> (SDAI)
 #### Description
