@@ -1980,7 +1980,7 @@ ABC score was the simplest and the quickest, but least accurate (13.1%), in an e
 - openEHR-EHR-OBSERVATION.imaging_exam-FAST.v1 (NEW)
 - openEHR-EHR-OBSERVATION.pulse.v1 (openEHR CKM)
 
-#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/ABC_massive_transfusion.v1.dsv?token=4142435f6d6173736976655f7472616e73667573696f6e2e7631:1546300799000:f116ac3223887878f943dbf44215e021&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/ABC_massive_transfusion.v1.dsv?token=4142435f6d6173736976655f7472616e73667573696f6e2e7631:1546300799000:f116ac3223887878f943dbf44215e021&language=sv))
+#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/ABC_score_massive_transfusion_combined/1?language=en))/([SWE](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/ABC_score_massive_transfusion_combined/1?language=sv))
 ----------
 ### <b>Blast Lung Injury Severity Score</b> (BLI)
 #### Description
