@@ -4,7 +4,7 @@ This page contains detailed information about the clinical decision support (CDS
 
 Please note that the apps have been published for **demonstration purposes** only and should **NOT** be used to make medical decisions in their current state. 
 
-### *Published Apps: 186*
+### *Published Apps: 187*
 ----------
 ### <b>Categories by specialty</b>
 _Select a medical specialty below to view the available apps._
@@ -1844,6 +1844,18 @@ _Select a medical specialty below to view the available apps._
 - openEHR-EHR-EVALUATION.du_bois_ipf_assessment.v1 (NEW)
 
 #### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/du_Bois_IPF_combined/1?language=en))
+----------
+### <b>BODE Index for COPD Survival</b>
+#### Description
+- The tool to predict the 4-year survival rate in COPD patients.
+
+#### Archetype dependency
+- openEHR-EHR-EVALUATION.bode_index_for_copd_survival.v0 (NEW)
+- openEHR-EHR-OBSERVATION.body_weight.v1 (openEHR CKM)
+- openEHR-EHR-OBSERVATION.height.v1 (openEHR CKM)
+- openEHR-EHR-OBSERVATION.body_mass_index.v1 (openEHR CKM)
+
+#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/latest/view/BODE_Index_COPD_survival/1?language=en))
 ----------
 ### <b>Bova Score for Pulmonary Embolism Complications</b>
 #### Description
