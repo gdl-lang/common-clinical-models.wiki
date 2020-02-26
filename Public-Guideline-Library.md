@@ -155,7 +155,7 @@ _Select a medical specialty below to view the available apps._
 - openEHR-EHR-OBSERVATION.emergency_department_assessment_of_chest_pain_score.v1 (NEW)
 - openEHR-EHR-EVALUATION.edacs_adp_evaluation.v1 (NEW)
 
-#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/EDACS-ADP.v1.dsv?token=45444143532d4144502e7631:1546214400000:85d545f3cc553e545770b065c06a3b91&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/EDACS-ADP.v1.dsv?token=45444143532d4144502e7631:1546214400000:85d545f3cc553e545770b065c06a3b91&language=sv))
+#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/latest/view/EDACS-ADP/1?language=en))/([SWE](https://development.cds-platform.com/ckm/clinical-knowledge-manager/latest/view/EDACS-ADP/1?language=sv))
 ----------
 ### <b>Emergency Heart Failure Mortality Risk Grade</b> (EHMRG)
 #### Description
