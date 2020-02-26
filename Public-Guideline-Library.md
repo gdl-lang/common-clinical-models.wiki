@@ -4,7 +4,7 @@ This page contains detailed information about the clinical decision support (CDS
 
 Please note that the apps have been published for **demonstration purposes** only and should **NOT** be used to make medical decisions in their current state. 
 
-### *Published Apps: 183*
+### *Published Apps: 184*
 ----------
 ### <b>Categories by specialty</b>
 _Select a medical specialty below to view the available apps._
@@ -1968,6 +1968,16 @@ ABC score was the simplest and the quickest, but least accurate (13.1%), in an e
 - openEHR-EHR-OBSERVATION.pulse.v1 (openEHR CKM)
 
 #### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/ABC_massive_transfusion.v1.dsv?token=4142435f6d6173736976655f7472616e73667573696f6e2e7631:1546300799000:f116ac3223887878f943dbf44215e021&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/ABC_massive_transfusion.v1.dsv?token=4142435f6d6173736976655f7472616e73667573696f6e2e7631:1546300799000:f116ac3223887878f943dbf44215e021&language=sv))
+----------
+### <b>Blast Lung Injury Severity Score</b> (BLI)
+#### Description
+- Blast lung injury severity score used to Stratify primary blast lung injuries into three categories to guide ventilator treatment.
+
+#### Archetype dependency
+- openEHR-EHR-OBSERVATION.blast_lung_injury_severity_score.v0 (NEW)
+- openEHR-EHR-EVALUATION.blast_lung_injury_severity_score.v0 (NEW)
+
+#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Blast_Lung_Injury_Severity_Score/1?language=en))
 ----------
 ### <b>Canadian C-Spine Rule</b> (CCR)
 #### Description
