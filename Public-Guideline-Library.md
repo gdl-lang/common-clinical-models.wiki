@@ -4,7 +4,7 @@ This page contains detailed information about the clinical decision support (CDS
 
 Please note that the apps have been published for **demonstration purposes** only and should **NOT** be used to make medical decisions in their current state. 
 
-### *Published Apps: 185*
+### *Published Apps: 186*
 ----------
 ### <b>Categories by specialty</b>
 _Select a medical specialty below to view the available apps._
@@ -816,6 +816,25 @@ _Select a medical specialty below to view the available apps._
 #### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/ANC/1?language=en))
 ----------
 # Intensive Care
+### <b>APACHE II Score</b>
+#### Description
+- APACHE II is a severity of disease classification system. It calculates a score based upon values of 12 routine physiologic measurements, age, and previous health status to provide a mortality prediction.
+
+#### Archetype dependencies
+- openEHR-EHR-OBSERVATION.basic_demographic.v1 (NEW)
+- openEHR-EHR-OBSERVATION.apache_ii.v1 (NEW)
+- openEHR-EHR-OBSERVATION.body_temperature.v1 (openEHR CKM)
+- openEHR-EHR-OBSERVATION.blood_pressure.v1 (openEHR CKM)
+- openEHR-EHR-OBSERVATION.pulse.v1 (openEHR CKM)
+- openEHR-EHR-OBSERVATION.respiration.v1 (openEHR CKM)
+- openEHR-EHR-OBSERVATION.lab_test-serum_sodium.v1 (openEHR CKM)
+- openEHR-EHR-OBSERVATION.lab_test_serum_potassium.v1 (openEHR CKM)
+- openEHR-EHR-OBSERVATION.lab_test_creatinine.v1 (NEW)
+- openEHR-EHR-OBSERVATION.lab_test-full_blood_count.v1 (openEHR CKM)
+- openEHR-EHR-EVALUATION.apache_ii_assessment.v1 (NEW)
+
+#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/latest/view/APACHE_II/1?language=en))
+----------
 ### <b>Apfel Score for Postoperative Nausea and Vomiting</b>
 #### Description
 - Predicts risk of postoperative nausea and vomiting (PONV).
