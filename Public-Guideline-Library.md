@@ -2031,7 +2031,7 @@ ABC score was the simplest and the quickest, but least accurate (13.1%), in an e
 - openEHR-EHR-OBSERVATION.canadian_c_spine_rule.v1 (NEW)
 - openEHR-EHR-EVALUATION.canadian_c_spine_assessment.v1 (NEW)
 
-#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/CCR.v1.dsv?token=4343522e7631:1546214400000:c33b42d0ee6ed44e3fa721456777c20a&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/CCR.v1.dsv?token=4343522e7631:1546214400000:c33b42d0ee6ed44e3fa721456777c20a&language=sv))
+#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/latest/view/CCR_combined/1?language=en))/([SWE](https://development.cds-platform.com/ckm/clinical-knowledge-manager/latest/view/CCR_combined/1?language=sv))
 ----------
 ### <b>Injury Severity Score</b> (ISS)
 #### Description
