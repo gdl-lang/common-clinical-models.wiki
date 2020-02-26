@@ -4,7 +4,7 @@ This page contains detailed information about the clinical decision support (CDS
 
 Please note that the apps have been published for **demonstration purposes** only and should **NOT** be used to make medical decisions in their current state. 
 
-### *Published Apps: 182*
+### *Published Apps: 183*
 ----------
 ### <b>Categories by specialty</b>
 _Select a medical specialty below to view the available apps._
@@ -1014,6 +1014,16 @@ _Select a medical specialty below to view the available apps._
 - openEHR-EHR-OBSERVATION.abc2_for_intracerebral_hemorrhage_volume.v1 (NEW)
 
 #### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/ABC_div_2/1?language=en))
+----------
+### <b>Bacterial Meningitis Score for Children</b>
+#### Description
+- Score to asses risk of bacterial meningitis.
+
+#### Archetype dependencies
+- openEHR-EHR-OBSERVATION.bacterial_meningitis_score_for_children.v0 (NEW)
+- openEHR-EHR-EVALUATION.bacterial_meningitis_score_for_children.v0 (NEW)
+
+#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Bacterial_Meningitis_Score_for_Children/1?language=en))
 ----------
 ### <b>Douleur Neuropathique 4 Questions</b> (DN4)
 #### Description
