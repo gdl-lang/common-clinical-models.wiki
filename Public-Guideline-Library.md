@@ -4,7 +4,7 @@ This page contains detailed information about the clinical decision support (CDS
 
 Please note that the apps have been published for **demonstration purposes** only and should **NOT** be used to make medical decisions in their current state. 
 
-### *Published Apps: 181*
+### *Published Apps: 182*
 ----------
 ### <b>Categories by specialty</b>
 _Select a medical specialty below to view the available apps._
@@ -794,6 +794,16 @@ _Select a medical specialty below to view the available apps._
 - openEHR-EHR-OBSERVATION.four_ts_heparin_induced_thrombocytopenia.v1 (NEW)
 
 #### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/4TS_HIT_combined/1?language=en))/([SWE](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/4TS_HIT_combined/1?language=sv))
+----------
+### <b>Absolute Lymphocyte Count</b> (ALC)
+#### Description
+- Serves as a surrogate for CD4 count in HIV patients who are naive to antiretroviral therapy in resource-limited areas.
+
+#### Archetype dependencies
+- openEHR-EHR-OBSERVATION.absolute_lymphocyte_count.v0 (NEW)
+- openEHR-EHR-EVALUATION.absolute_lymphocyte_count.v0 (NEW)
+
+#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Absolute_Lymphocyte_Count/1?language=en))
 ----------
 ### <b>Absolute Neutrophil Count</b> (ANC)
 #### Description
