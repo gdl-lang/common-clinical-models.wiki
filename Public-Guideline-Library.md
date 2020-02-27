@@ -4,7 +4,7 @@ This page contains detailed information about the clinical decision support (CDS
 
 Please note that the apps have been published for **demonstration purposes** only and should **NOT** be used to make medical decisions in their current state. 
 
-### *Published Apps: 189*
+### *Published Apps: 190*
 ----------
 ### <b>Categories by specialty</b>
 _Select a medical specialty below to view the available apps._
@@ -1088,6 +1088,16 @@ _Select a medical specialty below to view the available apps._
 - openEHR-EHR-EVALUATION.func_score_assessment.v1 (NEW)
 
 #### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/FUNC_ICH_Score_combined/1?language=en))
+----------
+### <b>Hunt & Hess Classification of Subarachnoid Hemorrhage</b>
+#### Description
+- The Hunt & Hess Classification of Subarachnoid Hemorrhage (SAH), predicts mortality by classifying the grade or severity of patients with aneurysmal subarachnoid haemorrhage.
+
+#### Archetype dependencies
+- openEHR-EHR-OBSERVATION.hunt_and_hess_classification_of_subarachnoid_haemorrhage.v1 (NEW)
+- openEHR-EHR-EVALUATION.hunt_and_hess_for_sah_assessment.v1 (NEW)
+
+#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/latest/view/Hunt_and_Hess_Classification_SAH_combined/1?language=en))
 ----------
 ### <b>Intracerebral Haemorrhage Risk Tool</b> (ICH) 
 #### Description
