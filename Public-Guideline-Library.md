@@ -1959,7 +1959,7 @@ _Select a medical specialty below to view the available apps._
 - openEHR-EHR-OBSERVATION.gap_index_for_idiopathic_pulmonary_fibrosis_mortality.v1 (NEW)
 - openEHR-EHR-EVALUATION.gap_index_assessment.v1 (NEW)
 
-#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/GAP_Index.v1.dsv?token=4741505f496e6465782e7631:1523836800000:f6439cc7730e9adee70587e954a8eacb&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/GAP_Index.v1.dsv?token=4741505f496e6465782e7631:1523836800000:f6439cc7730e9adee70587e954a8eacb&language=sv))
+#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/latest/view/Gap_index_for_IPF_mortality_combined/1?language=en))/([SWE](https://development.cds-platform.com/ckm/clinical-knowledge-manager/latest/view/Gap_index_for_IPF_mortality_combined/1?language=sv))
 ----------
 ### <b>Manchester Score for small cell lung cancer</b>
 #### Description
