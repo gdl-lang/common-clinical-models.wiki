@@ -4,7 +4,7 @@ This page contains detailed information about the clinical decision support (CDS
 
 Please note that the apps have been published for **demonstration purposes** only and should **NOT** be used to make medical decisions in their current state. 
 
-### *Published Apps: 190*
+### *Published Apps: 191*
 ----------
 ### <b>Categories by specialty</b>
 _Select a medical specialty below to view the available apps._
@@ -1127,6 +1127,16 @@ _Select a medical specialty below to view the available apps._
 - openEHR-EHR-OBSERVATION.modified_fatigue_impact_scale.v1 (NEW)
 
 #### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/MFIS_shortened/1?language=en))/([SWE](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/MFIS_shortened/1?language=sv))
+----------
+### <b>Modified Fisher Scale for SAH</b> 
+#### Description
+- The Modified Fischer scale for SAH (Subarachnoid Haemorrhage) provides a grade of SAH based on amount and type of blood on CT with associated vasospasm risk.
+
+#### Archetype dependencies
+- openEHR-EHR-OBSERVATION.modified_fisher_grading_scale_for_sah.v1 (NEW)
+- openEHR-EHR-EVALUATION.modified_fisher_for_sah_assessment.v1 (NEW)
+
+#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/latest/view/Modified_Fisher_Scale_SAH_combined/1?language=en))
 ----------
 ### <b>Modified National Institutes of Health Stroke Scale</b> (mNIHSS)
 #### Description
