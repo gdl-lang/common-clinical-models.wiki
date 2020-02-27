@@ -126,7 +126,7 @@ _Select a medical specialty below to view the available apps._
 - openEHR-EHR-OBSERVATION.pulse.v1 (openEHR CKM)
 - openEHR-EHR-EVALUATION.crusade_bleeding_score_assessment.v1 (NEW)
 
-#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/Crusade_score.v1.dsv?token=437275736164655f73636f72652e7631:1523836800000:2ebc7e193267accd29d2a519d43ca85d&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/Crusade_score.v1.dsv?token=437275736164655f73636f72652e7631:1523836800000:2ebc7e193267accd29d2a519d43ca85d&language=sv))
+#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/latest/view/CRUSADE_for_post-MI_bleeding_risk_combined/1?language=en))/([SWE](https://development.cds-platform.com/ckm/clinical-knowledge-manager/latest/view/CRUSADE_for_post-MI_bleeding_risk_combined/1?language=sv))
 ----------
 ### <b>DASH Prediction Score for Recurrent VTE</b>
 #### Description
