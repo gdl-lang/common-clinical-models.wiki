@@ -4,7 +4,7 @@ This page contains detailed information about the clinical decision support (CDS
 
 Please note that the apps have been published for **demonstration purposes** only and should **NOT** be used to make medical decisions in their current state. 
 
-### *Published Apps: 192*
+### *Published Apps: 193*
 ----------
 ### <b>Categories by specialty</b>
 _Select a medical specialty below to view the available apps._
@@ -1309,6 +1309,20 @@ _Select a medical specialty below to view the available apps._
 - openEHR-EHR-EVALUATION.tnm_rcc_assessment.v1 (NEW)
 
 #### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/TNM_renal.v1.dsv?token=544e4d5f72656e616c2e7631:1546214400000:cb6d83d6901e516624520cfd139c05c6&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/TNM_renal.v1.dsv?token=544e4d5f72656e616c2e7631:1546214400000:cb6d83d6901e516624520cfd139c05c6&language=sv))
+----------
+### <b>UCSF-CAPRA Score for Prostate Cancer Risk</b>
+#### Description
+- The UCSF CAPRA score for prostate cancer risk provides an outcome prediction for patients with prostate cancer, post treatment.
+
+#### Archetype dependencies
+- openEHR-EHR-OBSERVATION.basic_demographic.v1 (NEW)
+- openEHR-EHR-OBSERVATION.lab_test_psa.v1 (NEW)
+- openEHR-EHR-OBSERVATION.gleason_score_for_prostate_cancer.v1 (NEW)
+- openEHR-EHR-OBSERVATION.prostate_cancer_tnm_staging.v1 (NEW)
+- openEHR-EHR-OBSERVATION.ucsf_capra_for_prostate_cancer_risk.v1 (NEW)
+- openEHR-EHR-EVALUATION.ucsf_capra_for_prostate_cancer_assessment.v1 (NEW)
+
+#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/latest/view/UCSF_CAPRA_prostate_cancer_risk_combined/1?language=en))/([SWE](https://development.cds-platform.com/ckm/clinical-knowledge-manager/latest/view/UCSF_CAPRA_prostate_cancer_risk_combined/1?language=sv))
 ----------
 # Orthopedic surgery
 ### <b>Kocher Criteria</b>
