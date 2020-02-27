@@ -2152,7 +2152,7 @@ ABC score was the simplest and the quickest, but least accurate (13.1%), in an e
 - openEHR-EHR-OBSERVATION.tash.v1 (NEW)
 - openEHR-EHR-EVALUATION.trauma_associated_severe_hemorrhage_assessment.v1 (NEW)
 
-#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/TASH.v1.dsv?token=544153482e7631:1546300799000:562a198b04b4d001211cf50c145b2fe3&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/TASH.v1.dsv?token=544153482e7631:1546300799000:562a198b04b4d001211cf50c145b2fe3&language=sv))
+#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/latest/view/TASH_combined/1?language=en))/([SWE](https://development.cds-platform.com/ckm/clinical-knowledge-manager/latest/view/TASH_combined/1?language=sv))
 ----------
 ### <b>Canadian CT Head Injury/Trauma Rule</b> (CCHR)
 #### Description
