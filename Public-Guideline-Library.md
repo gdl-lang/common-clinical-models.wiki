@@ -618,7 +618,7 @@ _Select a medical specialty below to view the available apps._
 - openEHR-EHR-OBSERVATION.san_francisco_syncope_rule.v1 (NEW)
 - openEHR-EHR-EVALUATION.san_francisco_syncope_rule.v1 (NEW)
 
-#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/SFSR.v1.dsv?token=534653522e7631:1546300799000:b2246461662589744ce62b5b2e83ef51&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/SFSR.v1.dsv?token=534653522e7631:1546300799000:b2246461662589744ce62b5b2e83ef51&language=sv))
+#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/latest/view/SFSR/1?language=en))/([SWE](https://development.cds-platform.com/ckm/clinical-knowledge-manager/latest/view/SFSR/1?language=sv))
 ----------
 ### <b>Simplified Pulmonary Embolism Severity Index</b> (sPESI)
 #### Description
