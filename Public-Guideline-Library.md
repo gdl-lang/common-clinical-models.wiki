@@ -642,7 +642,7 @@ _Select a medical specialty below to view the available apps._
 - openEHR-EHR-OBSERVATION.basic_demographic.v1 (openEHR CKM)
 - openEHR-EHR-OBSERVATION.vancouver_cpr_score.v1 (NEW)
 
-#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/Vancouver_CPR.v1.dsv?token=56616e636f757665725f4350522e7631:1546300799000:9296d606513ca5e7268bde5a1a2b1e68&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/Vancouver_CPR.v1.dsv?token=56616e636f757665725f4350522e7631:1546300799000:9296d606513ca5e7268bde5a1a2b1e68&language=sv))
+#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/latest/view/Vancouver_CPR/1?language=en))/([SWE](https://development.cds-platform.com/ckm/clinical-knowledge-manager/latest/view/Vancouver_CPR/1?language=sv))
 ----------
 ### <b>Wells’ Criteria for DVT</b>
 #### Description
