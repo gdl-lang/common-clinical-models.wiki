@@ -4,7 +4,7 @@ This page contains detailed information about the clinical decision support (CDS
 
 Please note that the apps have been published for **demonstration purposes** only and should **NOT** be used to make medical decisions in their current state. 
 
-### *Published Apps: 193*
+### *Published Apps: 194*
 ----------
 ### <b>Categories by specialty</b>
 _Select a medical specialty below to view the available apps._
@@ -991,6 +991,17 @@ _Select a medical specialty below to view the available apps._
 - openEHR-EHR-OBSERVATION.cci_scoring_system.v1 (NEW)
 
 #### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/CCI.v1.dsv?token=4343492e7631:1546300799000:c06d112b9082ee9626f2f6ffaadb4fc7&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/CCI.v1.dsv?token=4343492e7631:1546300799000:c06d112b9082ee9626f2f6ffaadb4fc7&language=sv))
+----------
+### <b>CKD Classification</b>
+#### Description
+- Classifies chronic kidney disease (CKD) using GFR and ACR categories as set by the KDIGO Work Group, prognosticates on the risk of adverse outcome of CKD and gives recommendations on the frequency of monitoring of GFR and ACR annually in individuals with CKD.
+
+#### Archetype dependencies
+- openEHR-EHR-EVALUATION.gfr_assessment_kdigo.v1 (NEW)
+- openEHR-EHR-EVALUATION.acr_assessment_kdigo.v1 (NEW)
+- openEHR-EHR-EVALUATION.ckd_classification_kdigo.v1 (NEW)
+
+#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/latest/view/CKD_classification/1?language=en))
 ----------
 ### <b>Fractional Excretion of Sodium</b> (FENa)
 #### Description
