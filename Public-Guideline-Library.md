@@ -1586,7 +1586,7 @@ _Select a medical specialty below to view the available apps._
 - openEHR-EHR-OBSERVATION.height.v1 (openEHR CKM)
 - openEHR-EHR-OBSERVATION.ideal_body_weight.v1 (NEW)
 
-#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/IBW.v1.dsv?token=4942572e7631:1546300799000:9546ca74e9e710d599008c55763d8ef9&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/IBW.v1.dsv?token=4942572e7631:1546300799000:9546ca74e9e710d599008c55763d8ef9&language=sv))
+#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/latest/view/IBW/1?language=en))/([SWE](https://development.cds-platform.com/ckm/clinical-knowledge-manager/latest/view/IBW/1?language=sv))
 ----------
 ### <b>International Prostate Symptom Score</b> (IPSS)
 #### Description
