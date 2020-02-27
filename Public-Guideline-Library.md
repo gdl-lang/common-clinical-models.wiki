@@ -1465,7 +1465,7 @@ _Select a medical specialty below to view the available apps._
 - openEHR-EHR-OBSERVATION.blood_pressure.v1 (openEHR CKM)
 - openEHR-EHR-OBSERVATION.lab_test_lipids.v1 (openEHR CKM)
 
-#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/ASSIGN.v1.dsv?token=41535349474e2e7631:1546300799000:b2e8159eb4e8dc235e52107a5fe2af73&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/ASSIGN.v1.dsv?token=41535349474e2e7631:1546300799000:b2e8159eb4e8dc235e52107a5fe2af73&language=sv))
+#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/latest/view/ASSIGN_original/1?language=en))
 ----------
 ### <b>Body Mass Index</b> (BMI)
 #### Description
