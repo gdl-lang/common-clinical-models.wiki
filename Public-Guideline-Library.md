@@ -1267,7 +1267,7 @@ _Select a medical specialty below to view the available apps._
 - openEHR-EHR-OBSERVATION.lab_test_serum_calcium.v1 (openEHR CKM)
 - openEHR-EHR-EVALUATION.heng_score_for_mrcc_assessment.v1 (NEW)
 
-#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/Heng_score.v1.dsv?token=48656e675f73636f72652e7631:1523836800000:733446229c8b5b834d8cea2f852011dd&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/Heng_score.v1.dsv?token=48656e675f73636f72652e7631:1523836800000:733446229c8b5b834d8cea2f852011dd&language=sv))
+#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Heng_mRCC_combined/1?language=en))/([SWE](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Heng_mRCC_combined/1?language=sv))
 ----------
 ### <b>Karnofsky Performance Status Scale</b>
 #### Description
