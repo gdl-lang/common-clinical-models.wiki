@@ -1043,7 +1043,7 @@ _Select a medical specialty below to view the available apps._
 - openEHR-EHR-OBSERVATION.lab_test-urea_and_electrolytes.v1 (openEHR CKM)
 - openEHR-EHR-EVALUATION.stages_chronic_kidney_disease.v1 (NEW)
 
-#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/GFR_CKD-EPI.v1.dsv?token=4746525f434b442d4550492e7631:1546300799000:72fbba6d7307d85d33e95f973bc404fe&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/GFR_CKD-EPI.v1.dsv?token=4746525f434b442d4550492e7631:1546300799000:72fbba6d7307d85d33e95f973bc404fe&language=sv))
+#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/CKD-EPI_combined/1?language=en))/([SWE](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/CKD-EPI_combined/1?language=sv))
 ----------
 ### <b>Glomerular Filtration Rate (Cockcroft-Gault)</b> 
 #### Description
