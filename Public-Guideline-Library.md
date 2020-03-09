@@ -4,7 +4,7 @@ This page contains detailed information about the clinical decision support (CDS
 
 Please note that the apps have been published for **demonstration purposes** only and should **NOT** be used to make medical decisions in their current state. 
 
-### *Published Apps: 202*
+### *Published Apps: 203*
 ----------
 ### <b>Categories by specialty</b>
 _Select a medical specialty below to view the available apps._
@@ -954,6 +954,15 @@ _Select a medical specialty below to view the available apps._
 - openEHR-EHR-EVALUATION.cart_score.v1 (NEW)
 
 #### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/CART_score_cardiac_arrest_risk/1?language=en))
+----------
+### <b>Critical Care Pain Observation Tool</b> (CPOT)
+#### Description
+- The Critical Care Pain Observation Tool (CPOT) provides a method to rate pain among critically ill patients using clinical observations alone.
+#### Archetype dependencies
+- openEHR-EHR-OBSERVATION.critical_care_pain_observation_tool.v1 (NEW)
+- openEHR-EHR-EVALUATION.critical_care_pain_observation_tool_assessment.v1 (NEW)
+
+#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/CPOT_combined/1?language=en))
 ----------
 ### <b>Modified Early Warning Score</b> (MEWS)
 #### Description
