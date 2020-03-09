@@ -4,7 +4,7 @@ This page contains detailed information about the clinical decision support (CDS
 
 Please note that the apps have been published for **demonstration purposes** only and should **NOT** be used to make medical decisions in their current state. 
 
-### *Published Apps: 203*
+### *Published Apps: 204*
 ----------
 ### <b>Categories by specialty</b>
 _Select a medical specialty below to view the available apps._
@@ -322,6 +322,18 @@ _Select a medical specialty below to view the available apps._
 - openEHR-EHR-EVALUATION.rcri_assessment.v1(NEW)
 
 #### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/RCRI/1?language=en))
+----------
+### <b>THRIVE Score for Stroke Outcome</b>
+#### Description
+- THRIVE Score for Stroke Outcome provides an estimated prognosis after an acute ischemic stroke.
+
+#### Archetype dependencies
+- openEHR-EHR-OBSERVATION.nihss.v1 (NEW)
+- openEHR-EHR-OBSERVATION.basic_demographic.v1 (NEW)
+- openEHR-EHR-OBSERVATION.thrive_score_for_stroke_outcome.v1 (NEW)
+- openEHR-EHR-EVALUATION.thrive_score_assessment.v1 (NEW)
+
+#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/THRIVE_for_Stroke_combined/1?language=en))
 ----------
 ### <b>TIMI Risk Index (TRI)</b>
 #### Description
