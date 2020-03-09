@@ -4,7 +4,7 @@ This page contains detailed information about the clinical decision support (CDS
 
 Please note that the apps have been published for **demonstration purposes** only and should **NOT** be used to make medical decisions in their current state. 
 
-### *Published Apps: 206*
+### *Published Apps: 205*
 ----------
 ### <b>Categories by specialty</b>
 _Select a medical specialty below to view the available apps._
@@ -1579,23 +1579,6 @@ _Select a medical specialty below to view the available apps._
 - openEHR-EHR-OBSERVATION.body_weight.v1 (openEHR CKM)
 
 #### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Pediatric_ins_and_outs/1?language=en))
-----------
-### <b>Pediatric SIRS 2</b>
-#### Description
-- This GDL is a rule-based program that creates CDS notifications/alerts for recognition of critical illness in patients of all ages. The design uses current critical illness (including sepsis) identification approaches specific to pediatric and adult medicine, respectively. This makes the tool useful for all age patients, as an application valid across the entire age range from 0-100+yrs. The inputs are common vital signs and laboratory data. The abnormal ranges and rules applied are determined by specific, appropriate ranges of age, and provided by current research and practice.
-
-#### Archetype dependencies
-- openEHR-EHR-OBSERVATION.basic_demographic_ped_sirs2.v1 (NEW)
-- openEHR-EHR-OBSERVATION.pulse.v1 (openEHR CKM)
-- openEHR-EHR-OBSERVATION.body_temperature.v1 (openEHR CKM)
-- openEHR-EHR-OBSERVATION.blood_pressure.v1 (openEHR CKM)
-- openEHR-EHR-OBSERVATION.respiration.v1 (openEHR CKM)
-- openEHR-EHR-OBSERVATION.lab_test-full_blood_count.v1 (openEHR CKM)
-- openEHR-EHR-OBSERVATION.vital_sign_alerts.v0 (NEW)
-- openEHR-EHR-OBSERVATION.vitals_alert_details.v0 (NEW)
-- openEHR-EHR-OBSERVATION.shock_index.v1 (NEW)
-
-#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Pediatrics_Sirs2/1?language=en))
 ----------
 ### <b>STRONGkids Nutritional Risk Screening</b>
 #### Description
