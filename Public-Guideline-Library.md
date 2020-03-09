@@ -4,7 +4,7 @@ This page contains detailed information about the clinical decision support (CDS
 
 Please note that the apps have been published for **demonstration purposes** only and should **NOT** be used to make medical decisions in their current state. 
 
-### *Published Apps: 196*
+### *Published Apps: 197*
 ----------
 ### <b>Categories by specialty</b>
 _Select a medical specialty below to view the available apps._
@@ -1261,6 +1261,18 @@ _Select a medical specialty below to view the available apps._
 - openEHR-EHR-OBSERVATION.eortc_qlq_c30.v1 (NEW)
 
 #### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/EORTC_QLQ_C30_Version3/1?language=en))
+----------
+### <b>Follicular Lymphoma International Prognostic Index</b> (FLIPI)
+#### Description
+- Follicular Lymphoma International Prognostic Index (FLIPI) provides an overall estimate of survival among lymphoma patients based on clinical information.
+
+#### Archetype dependencies
+- openEHR-EHR-OBSERVATION.follicular_lymphoma_international_prognostic_index.v1 (NEW)
+- openEHR-EHR-OBSERVATION.basic_demographic.v1 (NEW)
+- openEHR-EHR-OBSERVATION.lab_test-full_blood_count.v1 (openEHR CKM)
+- openEHR-EHR-EVALUATION.follicular_lymphoma_index_assessment.v1 (NEW)
+
+#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/FLIPI_combined/1?language=en))
 ----------
 ### <b>Fuhrman Nuclear Grade for Clear Cell Renal Cell Carcinoma</b>
 #### Description
