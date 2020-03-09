@@ -1376,7 +1376,7 @@ _Select a medical specialty below to view the available apps._
 - openEHR-EHR-OBSERVATION.gleason_score_for_prostate_cancer.v1 (NEW)
 - openEHR-EHR-EVALUATION.gleason_assessment.v1 (NEW)
 
-#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/Gleason_score.v1.dsv?token=476c6561736f6e5f73636f72652e7631:1546214400000:fa1179e548a277a24329aa838e3c3ab6&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/Gleason_score.v1.dsv?token=476c6561736f6e5f73636f72652e7631:1546214400000:fa1179e548a277a24329aa838e3c3ab6&language=sv))
+#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Gleason_score_combined/1?language=en))/([SWE](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Gleason_score_combined/1?language=sv))
 ----------
 ### <b>Heng Score for metastatic renal cell carcinoma prognosis</b>
 #### Description
