@@ -545,7 +545,7 @@ _Select a medical specialty below to view the available apps._
 - openEHR-EHR-OBSERVATION.lab_test-urea_and_electrolytes.v1 (openEHR CKM)
 - openEHR-EHR-EVALUATION.glasgow_imrie_for_acute_pancreatitis_evaluation.v1 (NEW)
 
-#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/Glasgow_imrie.v1.dsv?token=476c6173676f775f696d7269652e7631:1523836800000:d338ad1bd9519267146f47c7f2a47dbb&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/Glasgow_imrie.v1.dsv?token=476c6173676f775f696d7269652e7631:1523836800000:d338ad1bd9519267146f47c7f2a47dbb&language=sv))
+#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Glasgow-Imrie_Criteria_for_Acute_Pancreatitis_combined/1?language=en))/([SWE](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Glasgow-Imrie_Criteria_for_Acute_Pancreatitis_combined/1?language=sv))
 ----------
 ### <b>HEART Score</b> 
 #### Description
