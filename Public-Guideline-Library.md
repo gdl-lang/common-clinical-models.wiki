@@ -54,7 +54,20 @@ _Select a medical specialty below to view the available apps._
 
 ----------
 # Cardiology
+### <b>ABC Stroke Risk Score</b>
+#### Description
+- ABC-stroke score is a biomarker-based risk score for predicting stroke in individuals with atrial fibrillation. Points between 0.0 - 10.0 plotted on a nomogram are assigned to the individual based on each of A = the age (years), B = the plasma concentration of two biomarkers: cTnT-hs (cardiac troponin-T high-sensitivity) and NT-proBNP (N-terminal fragment B-type natriuretic peptide) both in ng/L, and C = a clinical history of prior stroke or transient ischaemic attack (TIA) answered as yes or no. The sum total of the points assigned for the four predictors is the ABC-stroke score and takes a value minimum = 0.0 and maximum = 30.0, and this score is used in predicting the 1-year and 3-year risk of stroke or systemic embolism (SE) in individuals with atrial fibrillation. An ABC-stroke score less than 4.0 predicts a 3-year risk of stroke/SE less than 1%; while the presence of a prior stroke or TIA implies a minimum score of 5.5 and 3-year risk of stroke/SE greater than 1%.
 
+#### Archetype dependencies
+- openEHR-EHR-OBSERVATION.history_prior_stroke_tia.v1 (NEW)
+- openEHR-EHR-OBSERVATION.abc_stroke_risk_score.v1 (NEW)
+- openEHR-EHR-OBSERVATION.lab_test-cardiac_enzymes.v1 (NEW)
+- openEHR-EHR-OBSERVATION.basic_demographic.v1 (NEW)
+- openEHR-EHR-OBSERVATION.lab_test-cardiac_hormones.v1 (NEW)
+- openEHR-EHR-EVALUATION.abc_stroke_risk.v1 (NEW)
+
+#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/ABC_stroke_risk_score_combined/1?language=en))
+----------
 ### <b>ATRIA Bleeding Risk Score</b>
 #### Description
 - A risk stratification score to predict warfarin-associated hemorrhage and guide physician decision-making regarding warfarin use in atrial fibrillation. This hemorrhage risk stratification scheme is based on the ATRIA (Anticoagulation and Risk Factors in Atrial Fibrillation) study and classifies individuals with atrial fibrillation as low, intermediate or high risk of major hemorrhage (fatal OR requiring ≥2 U of packed red blood cells OR hemorrhage into a critical anatomical site e.g intracranial or retroperitoneal). Points are assigned based on the presence of the following 5 easily assessable clinical variables: anemia = 3 points; severe renal disease (estimated glomerular filtration rate <30 ml/min or on dialysis) = 3 points; age ≥75 years = 2 points; prior bleeding = 1 point and hypertension = 1 point, with a minimum = 0 and a maximum = 10. Individuals with total score <4 are at low risk (0.8%) of warfarin-associated hemorrhage, score of 4 is intermediate risk (2.6 %) and score >4 is classified as high risk (5.8%). It has been validated as simple and effective particularly in predicting external hemorrhage risk, but is out-performed by HAS-BLED score, particularly in predicting risk of  internal hemorrhage.
