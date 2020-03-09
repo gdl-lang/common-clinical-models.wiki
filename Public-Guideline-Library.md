@@ -1464,7 +1464,7 @@ _Select a medical specialty below to view the available apps._
 - openEHR-EHR-OBSERVATION.acr_eular_gout_classification.v1 (NEW)
 - openEHR-EHR-EVALUATION.acr_eular_gout_assessment.v1 (NEW)
 
-#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/ACR_EULAR_Gout.v1.dsv?token=4143525f45554c41525f476f75742e7631:1546214400000:289da41d3ef45ac6d5b1c2cbd9525942&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/ACR_EULAR_Gout.v1.dsv?token=4143525f45554c41525f476f75742e7631:1546214400000:289da41d3ef45ac6d5b1c2cbd9525942&language=sv))
+#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/ACR_EULAR_Gout_combined/1?language=en))/([SWE](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/ACR_EULAR_Gout_combined/1?language=sv))
 ----------
 ### <b>ASSIGN Score</b>
 #### Description
