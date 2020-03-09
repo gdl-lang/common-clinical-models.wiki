@@ -1870,7 +1870,7 @@ _Select a medical specialty below to view the available apps._
 #### Archetype dependencies
 - openEHR-EHR-OBSERVATION.drug_use_disorders_id_test.v1 (NEW)
 
-#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/DUDIT.v1.dsv?token=44554449542e7631:1546300799000:6e460f0d438f0ffb14cf2f96609090cf&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/DUDIT.v1.dsv?token=44554449542e7631:1546300799000:6e460f0d438f0ffb14cf2f96609090cf&language=sv))
+#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/DUDIT_score_combined/1?language=en))
 ----------
 ### <b>Generalized Anxiety Disorder Score</b> (GAD-7)
 #### Description
