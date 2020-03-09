@@ -1421,7 +1421,7 @@ _Select a medical specialty below to view the available apps._
 - openEHR-EHR-OBSERVATION.tnm_pancreas_staging.v1 (NEW)
 - openEHR-EHR-EVALUATION.tnm_pancreas_assessment.v1 (NEW)
 
-#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/TNM_pancreas.v1.dsv?token=544e4d5f70616e63726561732e7631:1546214400000:b06d9a2fb64e6f22035b99a53d9c6ebe&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/TNM_pancreas.v1.dsv?token=544e4d5f70616e63726561732e7631:1546214400000:b06d9a2fb64e6f22035b99a53d9c6ebe&language=sv))
+#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/TNM_Pancreas_combined/1?language=en))/([SWE](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/TNM_Pancreas_combined/1?language=sv))
 ----------
 ### <b>TNM for Renal Cell Carcinoma</b>
 #### Description
