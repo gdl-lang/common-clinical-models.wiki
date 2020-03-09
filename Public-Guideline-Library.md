@@ -1411,7 +1411,7 @@ _Select a medical specialty below to view the available apps._
 - openEHR-EHR-OBSERVATION.tnm_breast_cancer_staging.v1 (NEW)
 - openEHR-EHR-EVALUATION.tnm_breast_cancer_assessment.v1 (NEW)
 
-#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/TNM_breast_cancer.v1.dsv?token=544e4d5f6272656173745f63616e6365722e7631:1546214400000:4edda3514d2951adb55d3fe4506e46d0&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/TNM_breast_cancer.v1.dsv?token=544e4d5f6272656173745f63616e6365722e7631:1546214400000:4edda3514d2951adb55d3fe4506e46d0&language=sv))
+#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/TNM_Breast_combined/1?language=en))/([SWE](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/TNM_Breast_combined/1?language=sv))
 ----------
 ### <b>TNM for Pancreatic Cancer</b>
 #### Description
