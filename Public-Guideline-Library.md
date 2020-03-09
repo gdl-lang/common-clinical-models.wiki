@@ -1431,7 +1431,7 @@ _Select a medical specialty below to view the available apps._
 - openEHR-EHR-OBSERVATION.tnm_renal_cell_carcinoma_staging.v1 (NEW)
 - openEHR-EHR-EVALUATION.tnm_rcc_assessment.v1 (NEW)
 
-#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/TNM_renal.v1.dsv?token=544e4d5f72656e616c2e7631:1546214400000:cb6d83d6901e516624520cfd139c05c6&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/TNM_renal.v1.dsv?token=544e4d5f72656e616c2e7631:1546214400000:cb6d83d6901e516624520cfd139c05c6&language=sv))
+#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/TNM_RCC_combined/1?language=en))/([SWE](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/TNM_RCC_combined/1?language=sv))
 ----------
 ### <b>UCSF-CAPRA Score for Prostate Cancer Risk</b>
 #### Description
