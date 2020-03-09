@@ -4,7 +4,7 @@ This page contains detailed information about the clinical decision support (CDS
 
 Please note that the apps have been published for **demonstration purposes** only and should **NOT** be used to make medical decisions in their current state. 
 
-### *Published Apps: 200*
+### *Published Apps: 201*
 ----------
 ### <b>Categories by specialty</b>
 _Select a medical specialty below to view the available apps._
@@ -606,6 +606,22 @@ _Select a medical specialty below to view the available apps._
 - openEHR-EHR-EVALUATION.geneva_score_revised_for_pe_assessment.v1 (NEW)
 
 #### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/rGeneva_combined/1?language=en))/([SWE](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/rGeneva_combined/1?language=sv))
+----------
+### <b>Rapid emergency medicine score</b> (REMS)
+#### Description
+- Rapid emergency medicine score (REMS) predicting in-hospital mortality in nonsurgical adult patients presenting to the ED.
+
+#### Archetype dependencies
+- openEHR-EHR-OBSERVATION.pulse.v1 (openEHR CKM)
+- openEHR-EHR-OBSERVATION.blood_pressure.v1 (openEHR CKM)
+- openEHR-EHR-OBSERVATION.respiration.v1 (openEHR CKM)
+- openEHR-EHR-OBSERVATION.basic_demographic.v1 (NEW)
+- openEHR-EHR-OBSERVATION.glasgow_coma_scale.v1 (openEHR CKM)
+- openEHR-EHR-OBSERVATION.rems.v0 (NEW)
+- openEHR-EHR-OBSERVATION.lab_test-blood_gases.v1 (openEHR CKM)
+- openEHR-EHR-EVALUATION.rems_assessment.v0 (NEW)
+
+#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/REMS/1?language=en))
 ----------
 ### <b>San Francisco Syncope Rule</b> (SFSR)
 #### Description
