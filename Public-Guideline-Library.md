@@ -761,7 +761,7 @@ _Select a medical specialty below to view the available apps._
 - openEHR-EHR-OBSERVATION.basic_demographic.v1 (NEW)
 - openEHR-EHR-EVALUATION.ransons_criteria_pancreatitis_assessment.v1 (NEW)
 
-#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Ransons_Criteria_Pancreatitis_Mortality_combined/1?language=en))
+#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Ransons_Criteria_Pancreatitis_Mortality_combined/1?language=en))/([SWE](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Ransons_Criteria_Pancreatitis_Mortality_combined/1?language=sv))
 ----------
 # Geriatrics
 ### <b>4A's Test for Delirium Screening</b>
