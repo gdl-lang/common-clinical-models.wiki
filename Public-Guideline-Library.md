@@ -360,7 +360,7 @@ _Select a medical specialty below to view the available apps._
 - openEHR-EHR-OBSERVATION.timi_risk_for_stemi.v1 (NEW)
 - openEHR-EHR-EVALUATION.killip_categorisation.v1 (NEW)
 
-#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/TIMI_STEMI.v1.dsv?token=54494d495f5354454d492e7631:1546300799000:b09ce69af0d1c9a4f12a6c1cfcb4beb2&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/TIMI_STEMI.v1.dsv?token=54494d495f5354454d492e7631:1546300799000:b09ce69af0d1c9a4f12a6c1cfcb4beb2&language=sv))
+#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/TIMI_STEMI_combined/1?language=en))
 ----------
 # Clinical Chemistry
 ### <b>Anion Gap</b> 
