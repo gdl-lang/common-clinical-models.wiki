@@ -1732,7 +1732,7 @@ _Select a medical specialty below to view the available apps._
 - openEHR-EHR-OBSERVATION.basic_demographic.v1 (NEW)
 - openEHR-EHR-OBSERVATION.opioid_risk_tool.v1 (NEW)
 
-#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/ORT.v1.dsv?token=4f52542e7631:1546300799000:b6df2f8497823c7f0f3e658fbe736646&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/ORT.v1.dsv?token=4f52542e7631:1546300799000:b6df2f8497823c7f0f3e658fbe736646&language=sv))
+#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/ORT_combined/1?language=en))/([SWE](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/ORT_combined/1?language=sv))
 ----------
 ### <b>ROME III for IBS</b> 
 #### Description
