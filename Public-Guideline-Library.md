@@ -429,7 +429,7 @@ _Select a medical specialty below to view the available apps._
 - openEHR-EHR-OBSERVATION.creatinine_clearance_cockcroft_gault_equation.v1 (NEW)
 - openEHR-EHR-OBSERVATION.lab_test-urea_and_electrolytes.v1 (openEHR CKM)
 
-#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/CrCl.v1.dsv?token=4372436c2e7631:1546214400000:942fff05a3aa47668a6738557f75c693&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/CrCl.v1.dsv?token=4372436c2e7631:1546214400000:942fff05a3aa47668a6738557f75c693&language=sv))
+#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Creatinine_Clearance_Cockcroft_Gault/1?language=en))/([SWE](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Creatinine_Clearance_Cockcroft_Gault/1?language=sv))
 ----------
 ### <b>Estimated Average Glucose</b> (eAG)
 #### Description
