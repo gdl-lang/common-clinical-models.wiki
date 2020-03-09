@@ -192,7 +192,7 @@ _Select a medical specialty below to view the available apps._
 - openEHR-EHR-OBSERVATION.lab_test-lipids.v1 (openEHR CKM)
 - openEHR-EHR-EVALUATION.framingham_chd_risk_score_assessment.v1 (NEW)
 
-#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/Framingham_CHD.v1.dsv?token=4672616d696e6768616d5f4348442e7631:1546214400000:fb7544bdf96baf219378f3373e769dd7&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/Framingham_CHD.v1.dsv?token=4672616d696e6768616d5f4348442e7631:1546214400000:fb7544bdf96baf219378f3373e769dd7&language=sv))
+#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Framingham_CHD_combined/1?language=en))
 ----------
 ### <b>Get With The Guidelines in Heart Failure Risk Score</b> (GWTG-HF)
 #### Description
