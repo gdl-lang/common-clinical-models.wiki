@@ -4,7 +4,7 @@ This page contains detailed information about the clinical decision support (CDS
 
 Please note that the apps have been published for **demonstration purposes** only and should **NOT** be used to make medical decisions in their current state. 
 
-### *Published Apps: 201*
+### *Published Apps: 202*
 ----------
 ### <b>Categories by specialty</b>
 _Select a medical specialty below to view the available apps._
@@ -788,8 +788,17 @@ _Select a medical specialty below to view the available apps._
 - openEHR-EHR-OBSERVATION.aaaa_test.v1 (NEW)
 - openEHR-EHR-EVALUATION.aaaa_test_assessment.v1 (NEW)
 
-
 #### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/4As_test/1?language=en))
+----------
+### <b>Abbreviated Mental Test 4</b> (AMT-4)
+#### Description
+- The Abbreviated Mental Test 4 (AMT-4) score assesses mental impairment in elderly patients. It is easy to use and yields a simple dichotomous outcome. The full AMT (AMT-9) has been shown to be infrequently and incorrectly used in practice. The AMT-4 has been shown to have statistically significant close correlation with the full AMT score throughout its range of values. 
+
+#### Archetype dependencies
+- openEHR-EHR-OBSERVATION.abbreviated_mental_test_4.v1 (NEW)
+- openEHR-EHR-EVALUATION.abbreviated_mental_test_4_assessment.v1 (NEW)
+
+#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/amt-4/1?language=en))
 ----------
 ### <b>Abbey Pain Scale</b> (APS)
 #### Description
