@@ -1065,7 +1065,7 @@ _Select a medical specialty below to view the available apps._
 - openEHR-EHR-OBSERVATION.basic_demographic.v1 (NEW)
 - openEHR-EHR-OBSERVATION.cci_scoring_system.v1 (NEW)
 
-#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/CCI.v1.dsv?token=4343492e7631:1546300799000:c06d112b9082ee9626f2f6ffaadb4fc7&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/CCI.v1.dsv?token=4343492e7631:1546300799000:c06d112b9082ee9626f2f6ffaadb4fc7&language=sv))
+#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/CCI/1?language=en))
 ----------
 ### <b>CKD Classification</b>
 #### Description
