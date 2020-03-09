@@ -4,7 +4,7 @@ This page contains detailed information about the clinical decision support (CDS
 
 Please note that the apps have been published for **demonstration purposes** only and should **NOT** be used to make medical decisions in their current state. 
 
-### *Published Apps: 194*
+### *Published Apps: 195*
 ----------
 ### <b>Categories by specialty</b>
 _Select a medical specialty below to view the available apps._
@@ -701,6 +701,18 @@ _Select a medical specialty below to view the available apps._
 - openEHR-EHR-EVALUATION.abic_assessment.v1 (NEW)
 
 #### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/ABIC/1?language=en))
+----------
+### <b>Child Pugh Score for Cirrhosis Mortality</b>
+#### Description
+- The Child pugh score for cirrhosis mortality score provides an estimate of the severity of cirrhosis.
+
+#### Archetype dependencies
+- openEHR-EHR-OBSERVATION.lab_test-bilirubin.v1 (openEHR CKM)
+- openEHR-EHR-OBSERVATION.lab_test-serum_albumin.v1 (openEHR CKM)
+- openEHR-EHR-OBSERVATION.child_pugh_score_for_cirrhosis_mortality.v1 (NEW)
+- openEHR-EHR-EVALUATION.child_pugh_score_assessment.v1 (NEW)
+
+#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Child_pugh_score_for_cirrhosis_combined/1?language=en))
 ----------
 ### <b>Harvey-Bradshaw Index for Crohn's Disease</b> (HBI)
 #### Description
