@@ -4,7 +4,7 @@ This page contains detailed information about the clinical decision support (CDS
 
 Please note that the apps have been published for **demonstration purposes** only and should **NOT** be used to make medical decisions in their current state. 
 
-### *Published Apps: 199*
+### *Published Apps: 200*
 ----------
 ### <b>Categories by specialty</b>
 _Select a medical specialty below to view the available apps._
@@ -745,6 +745,23 @@ _Select a medical specialty below to view the available apps._
 - openEHR-EHR-OBSERVATION.meld_score.v1
 
 #### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/MELD.v1.dsv?token=4d454c442e7631:1546300799000:fe4879610a670690b829250a44e41cfc&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/MELD.v1.dsv?token=4d454c442e7631:1546300799000:fe4879610a670690b829250a44e41cfc&language=sv))
+----------
+### <b>Ranson's Criteria for Pancreatitis Mortality</b>
+#### Description
+- The Ranson's criteria for pancreatitis mortality helps to calculate both on admission and at 48 hours after admission, the estimated mortality from pancreatitis.
+
+#### Archetype dependencies
+- openEHR-EHR-OBSERVATION.ransons_criteria_for_pancreatitis_mortality.v1 (NEW)
+- openEHR-EHR-OBSERVATION.lab_test-ast.v1 (openEHR CKM)
+- openEHR-EHR-OBSERVATION.lab_test-blood_gases.v1 (openEHR CKM)
+- openEHR-EHR-OBSERVATION.lab_test-full_blood_count.v1 (openEHR CKM)
+- openEHR-EHR-OBSERVATION.lab_test_ldh.v1 (openEHR CKM)
+- openEHR-EHR-OBSERVATION.lab_test_serum_calcium.v1 (openEHR CKM)
+- openEHR-EHR-OBSERVATION.lab_test_glucose.v1 (openEHR CKM)
+- openEHR-EHR-OBSERVATION.basic_demographic.v1 (NEW)
+- openEHR-EHR-EVALUATION.ransons_criteria_pancreatitis_assessment.v1 (NEW)
+
+#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Ransons_Criteria_Pancreatitis_Mortality_combined/1?language=en))
 ----------
 # Geriatrics
 ### <b>4A's Test for Delirium Screening</b>
