@@ -4,7 +4,7 @@ This page contains detailed information about the clinical decision support (CDS
 
 Please note that the apps have been published for **demonstration purposes** only and should **NOT** be used to make medical decisions in their current state. 
 
-### *Published Apps: 195*
+### *Published Apps: 196*
 ----------
 ### <b>Categories by specialty</b>
 _Select a medical specialty below to view the available apps._
@@ -1099,6 +1099,20 @@ _Select a medical specialty below to view the available apps._
 - openEHR-EHR-EVALUATION.dn4.v1 (NEW)
 
 #### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/DN4.v1.dsv?token=444e342e7631:1523836800000:3b3b634a720c72b3c1b66d7450864437&language=en))
+----------
+### <b>DRAGON Score for Post-TPA Stroke Outcome</b>
+#### Description
+- The Dragon score for post-tPA stroke outcome provides a 3 month outcome prediction in patients with ischemic stroke whilst receiving tPA.
+
+#### Archetype dependencies
+- openEHR-EHR-OBSERVATION.dragon_score_for_post_tpa_stroke_outcome.v1 (NEW)
+- openEHR-EHR-OBSERVATION.basic_demographic.v1 (NEW)
+- openEHR-EHR-OBSERVATION.lab_test_glucose.v1 (openEHR CKM)
+- openEHR-EHR-OBSERVATION.nihss.v1 (NEW)
+- openEHR-EHR-OBSERVATION.modified_rankin_scale_for_neurologic_disability.v1 (NEW)
+- openEHR-EHR-EVALUATION.dragon_score_stroke_evaluation.v1 (NEW)
+
+#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Dragon_tPA_Score_combined/1?language=en))
 ----------
 ### <b>Functional Outcome in Patients With Primary Intracerebral Hemorrhage Score</b> (FUNC)
 #### Description
