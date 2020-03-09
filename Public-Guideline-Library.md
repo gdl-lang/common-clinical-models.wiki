@@ -2231,7 +2231,7 @@ ABC score was the simplest and the quickest, but least accurate (13.1%), in an e
 #### Archetype dependencies
 - openEHR-EHR-OBSERVATION.injury_severity_score.v1 (NEW)
 
-#### Launch ([ENG](https://common-clinical-models.cambiocds.com/km/views/execution/ISS.v1.dsv?token=4953532e7631:1546300799000:2c055844543615831795d634d86099ed&language=en))/([SWE](https://common-clinical-models.cambiocds.com/km/views/execution/ISS.v1.dsv?token=4953532e7631:1546300799000:2c055844543615831795d634d86099ed&language=sv))
+#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/ISS/1?language=en))/([SWE](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/ISS/1?language=sv))
 ----------
 ### <b>Revised Trauma Score</b> (RTS)
 #### Description
