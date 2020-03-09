@@ -4,7 +4,7 @@ This page contains detailed information about the clinical decision support (CDS
 
 Please note that the apps have been published for **demonstration purposes** only and should **NOT** be used to make medical decisions in their current state. 
 
-### *Published Apps: 197*
+### *Published Apps: 198*
 ----------
 ### <b>Categories by specialty</b>
 _Select a medical specialty below to view the available apps._
@@ -1058,6 +1058,17 @@ _Select a medical specialty below to view the available apps._
 - openEHR-EHR-EVALUATION.stages_chronic_kidney_disease.v1 (NEW)
 
 #### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Estimated_GFR_Cockcroft_Gault_combined/1?language=en))/([SWE](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Estimated_GFR_Cockcroft_Gault_combined/1?language=sv))
+----------
+### <b>Revised Lund-Malmö eGFR</b> 
+#### Description
+- Revised Lund-Malmö eGFR calculates the relative glomerular filtration rate (GFR) in adults ≥ 18 years and provides a superior estimate of the GFR compared with the MDRD, CKD-EPI and original LM equations. Input variables include gender, age (in years) and plasma creatinine value. GFR is calculated as ml/min/1.73m2.
+
+#### Archetype dependencies
+- openEHR-EHR-OBSERVATION.lab_test-urea_and_electrolytes.v1 (openEHR CKM)
+- openEHR-EHR-OBSERVATION.basic_demographic.v1 (NEW)
+- openEHR-EHR-OBSERVATION.estimated_glomerular_filtration_rate.v1 (openEHR CKM)
+
+#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/LM_Revised_eGFR/0?language=en))
 ----------
 # Neurology
 ### <b>ABCD2 Score</b> 
