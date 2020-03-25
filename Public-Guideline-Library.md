@@ -4,7 +4,7 @@ This page contains detailed information about the clinical decision support (CDS
 
 Please note that the apps have been published for **demonstration purposes** only and should **NOT** be used to make medical decisions in their current state. 
 
-### *Published Apps: 207*
+### *Published Apps: 208*
 ----------
 ### <b>Categories by specialty</b>
 _Select a medical specialty below to view the available apps._
@@ -2117,6 +2117,16 @@ _Select a medical specialty below to view the available apps._
 - openEHR-EHR-EVALUATION.perc_assessment.v1 (NEW)
 
 #### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/PERC/1?language=en))
+----------
+### <b>PSI/PORT Score</b>
+#### Description
+- The PSI/PORT Score is the rule and scoring system for risk stratification in patient with community acquired pneumonia.
+
+#### Archetype dependency
+- openEHR-EHR-OBSERVATION.psi_port_score.v1 (NEW)
+- openEHR-EHR-EVALUATION.psi_port_score.v1 (NEW)
+
+#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/PSI-PORT_Pneumonia_Risk_Stratification/1?language=en))
 ----------
 ### <b>RAPID Score for Pleural Infection</b>
 #### Description
