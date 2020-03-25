@@ -4,7 +4,7 @@ This page contains detailed information about the clinical decision support (CDS
 
 Please note that the apps have been published for **demonstration purposes** only and should **NOT** be used to make medical decisions in their current state. 
 
-### *Published Apps: 205*
+### *Published Apps: 206*
 ----------
 ### <b>Categories by specialty</b>
 _Select a medical specialty below to view the available apps._
@@ -2127,6 +2127,17 @@ _Select a medical specialty below to view the available apps._
 - openEHR-EHR-EVALUATION.rapid_score_assessment.v1 (NEW)
 
 #### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Rapid_Score/0?language=en))
+----------
+### <b>Respiratory ECMO Survival Prediction (RESP) Score </b>
+#### Description
+- RESP (Respiratory ECMO Survival Prediction) Score is a tool to predict in-hospital survival for patients with adult respiratory failure treated with ECMO.
+
+#### Archetype dependency
+- openEHR-EHR-OBSERVATION.basic_demographic.v1 (NEW)
+- openEHR-EHR-OBSERVATION.resp_score.v1 (NEW)
+- openEHR-EHR-EVALUATION.resp_score.v1 (NEW)
+
+#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/RESP_score_respiratory_ecmo_survival_prediction/1?language=en))
 ----------
 # Rheumatology
 ### <b>ACR/EULAR Rheumatoid Arthritis</b>
