@@ -4,7 +4,7 @@ This page contains detailed information about the clinical decision support (CDS
 
 Please note that the apps have been published for **demonstration purposes** only and should **NOT** be used to make medical decisions in their current state. 
 
-### *Published Apps: 209*
+### *Published Apps: 210*
 ----------
 ### <b>Categories by specialty</b>
 _Select a medical specialty below to view the available apps._
@@ -2289,6 +2289,18 @@ ABC score was the simplest and the quickest, but least accurate (13.1%), in an e
 
 #### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/latest/view/CCR_combined/1?language=en))/([SWE](https://development.cds-platform.com/ckm/clinical-knowledge-manager/latest/view/CCR_combined/1?language=sv))
 ----------
+### <b>Canadian CT Head Injury/Trauma Rule</b> (CCHR)
+#### Description
+- The Canadian CT Head Injury/Trauma Rule (CCHR) provides clinicians a method to exclude patients with a head injury from having to have unnecessary imaging.
+
+#### Archetype dependencies
+- openEHR-EHR-OBSERVATION.canadian_ct_head_injury_rule.v1 (NEW)
+- openEHR-EHR-OBSERVATION.basic_demographic.v1 (NEW)
+- openEHR-EHR-OBSERVATION.glasgow_coma_scale.v1 (openEHR CKM)
+- openEHR-EHR-EVALUATION.canadian_ct_head_injury_assessment.v1 (NEW)
+
+#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Canadian_CT_head_injury_rule_combined/1?language=en))
+----------
 ### <b>Injury Severity Score</b> (ISS)
 #### Description
 - Anatomical based scoring system for numerical description of the severity of injury in persons who have sustained trauma to mutiple body regions. ISS = A*A + B*B + C*C, where A, B and C are the AIS (abbreviated injury scale) scores assigned to the most severe injuries in the three most severely injured body regions (head/neck, face, chest, abdomen, extremities and skin). Possible AIS scores range from 0 = no injury to 5 = critical injury, while possible ISS ranges from 0 - 75. An unsurvivable injury (AIS score of 6) in any body region results in the individual automatically assigned an ISS of 75 - an injury incompatible with life. ISS shows linear correlation with hospitalisation, morbidity and mortality following trauma.
@@ -2321,7 +2333,7 @@ ABC score was the simplest and the quickest, but least accurate (13.1%), in an e
 
 #### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/SMS_combined/1?language=en))/([SWE](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/SMS_combined/1?language=sv))
 ----------
-### <b>Trauma Associated Severe Hemorrhage</b> (TASH)
+### <b>Trauma Associated Severe Hemorrhage - version 1</b> (TASH)
 #### Description
 - Trauma Associated Severe Hemorrhage (TASH) score is used in the management of severe haemorrhage and to predict the risk of needing to provide a massive transfusion for a trauma patient.
 
@@ -2336,17 +2348,15 @@ ABC score was the simplest and the quickest, but least accurate (13.1%), in an e
 
 #### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/latest/view/TASH_combined/1?language=en))/([SWE](https://development.cds-platform.com/ckm/clinical-knowledge-manager/latest/view/TASH_combined/1?language=sv))
 ----------
-### <b>Canadian CT Head Injury/Trauma Rule</b> (CCHR)
+### <b>Trauma Associated Severe Hemorrhage version 2</b> (TASH)
 #### Description
-- The Canadian CT Head Injury/Trauma Rule (CCHR) provides clinicians a method to exclude patients with a head injury from having to have unnecessary imaging.
+- TASH Score helps in determining the need for massive transfusion in trauma patients with severe hemorrhage. The score is based on clinical signs and laboratory test results. This score therefore helps in reducing the risk of morbidity and mortality in trauma patients caused either by delaying the initiation of massive transfusion or by transfusing blood products unnecessarily.
 
 #### Archetype dependencies
-- openEHR-EHR-OBSERVATION.canadian_ct_head_injury_rule.v1 (NEW)
-- openEHR-EHR-OBSERVATION.basic_demographic.v1 (NEW)
-- openEHR-EHR-OBSERVATION.glasgow_coma_scale.v1 (openEHR CKM)
-- openEHR-EHR-EVALUATION.canadian_ct_head_injury_assessment.v1 (NEW)
+- openEHR-EHR-OBSERVATION.tash_score.v1 (NEW)
+- openEHR-EHR-EVALUATION.tash_score_assessment.v1 (NEW)
 
-#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Canadian_CT_head_injury_rule_combined/1?language=en))
+#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/TASh_Score/2?language=en))
 ----------
 # Urology
 ### <b>Urine output fluid balance</b>
