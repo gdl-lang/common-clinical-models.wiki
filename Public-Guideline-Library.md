@@ -2333,7 +2333,7 @@ ABC score was the simplest and the quickest, but least accurate (13.1%), in an e
 
 #### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/SMS_combined/1?language=en))/([SWE](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/SMS_combined/1?language=sv))
 ----------
-### <b>Trauma Associated Severe Hemorrhage - version 1</b> (TASH)
+### <b>Trauma Associated Severe Hemorrhage</b> (TASH.v1)
 #### Description
 - Trauma Associated Severe Hemorrhage (TASH) score is used in the management of severe haemorrhage and to predict the risk of needing to provide a massive transfusion for a trauma patient.
 
@@ -2348,7 +2348,7 @@ ABC score was the simplest and the quickest, but least accurate (13.1%), in an e
 
 #### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/latest/view/TASH_combined/1?language=en))/([SWE](https://development.cds-platform.com/ckm/clinical-knowledge-manager/latest/view/TASH_combined/1?language=sv))
 ----------
-### <b>Trauma Associated Severe Hemorrhage version 2</b> (TASH)
+### <b>Trauma Associated Severe Hemorrhage</b> (TASH.v2)
 #### Description
 - TASH Score helps in determining the need for massive transfusion in trauma patients with severe hemorrhage. The score is based on clinical signs and laboratory test results. This score therefore helps in reducing the risk of morbidity and mortality in trauma patients caused either by delaying the initiation of massive transfusion or by transfusing blood products unnecessarily.
 
