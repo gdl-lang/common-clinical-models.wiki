@@ -4,7 +4,7 @@ This page contains detailed information about the clinical decision support (CDS
 
 Please note that the apps have been published for **demonstration purposes** only and should **NOT** be used to make medical decisions in their current state. 
 
-### *Published Apps: 206*
+### *Published Apps: 207*
 ----------
 ### <b>Categories by specialty</b>
 _Select a medical specialty below to view the available apps._
@@ -2138,6 +2138,21 @@ _Select a medical specialty below to view the available apps._
 - openEHR-EHR-EVALUATION.resp_score.v1 (NEW)
 
 #### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/RESP_score_respiratory_ecmo_survival_prediction/1?language=en))
+----------
+### <b>SMART-COP Score </b>
+#### Description
+- SMART-COP Score is used to predict the need for intensive respiratory or vasopressor support (IRVS) in community-acquired pneumonia (CAP)
+
+#### Archetype dependency
+- openEHR-EHR-OBSERVATION.basic_demographic.v1 (NEW)
+- openEHR-EHR-OBSERVATION.blood_pressure.v1 (openEHR CKM)
+- openEHR-EHR-OBSERVATION.smart_cop_score_for_pneuminia_severity.v1 (NEW)
+- openEHR-EHR-OBSERVATION.lab_test-serum_albumin.v1 (openEHR CKM)
+- openEHR-EHR-OBSERVATION.respiration.v1 (openEHR CKM)
+- openEHR-EHR-OBSERVATION.lab_test-blood_gases.v1 (openEHR CKM)
+- openEHR-EHR-EVALUATION.smart_cop_score_for_pneumonia_severity_assessment.v1 (NEW)
+
+#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/SMART-COP_Score/1?language=en))
 ----------
 # Rheumatology
 ### <b>ACR/EULAR Rheumatoid Arthritis</b>
