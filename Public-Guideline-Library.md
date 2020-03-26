@@ -4,7 +4,7 @@ This page contains detailed information about the clinical decision support (CDS
 
 Please note that the apps have been published for **demonstration purposes** only and should **NOT** be used to make medical decisions in their current state. 
 
-### *Published Apps: 217*
+### *Published Apps: 218*
 ----------
 ### <b>Categories by specialty</b>
 _Select a medical specialty below to view the available apps._
@@ -1816,6 +1816,16 @@ _Select a medical specialty below to view the available apps._
 - openEHR-EHR-OBSERVATION.opioid_risk_tool.v1 (NEW)
 
 #### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/ORT_combined/1?language=en))/([SWE](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/ORT_combined/1?language=sv))
+----------
+### <b>Prediction of Alcohol Withdrawal Severity Scale</b> (ORT)
+#### Description
+- Prediction of Alcohol Withdrawal Severity Scale screens hospitalized patients for complicated alcohol withdrawal (seizures, delirium tremens).
+
+#### Archetype dependencies
+- openEHR-EHR-OBSERVATION.prediction_of_alcohol_withdrawal_severity_scale.v1 (NEW)
+- openEHR-EHR-EVALUATION.prediction_of_alcohol_withdrawal_severity_scale.v1 (NEW)
+
+#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Prediction_of_Alcohol_Withdrawal_Severity_Scale/1?language=en))
 ----------
 ### <b>ROME III for IBS</b> 
 #### Description
