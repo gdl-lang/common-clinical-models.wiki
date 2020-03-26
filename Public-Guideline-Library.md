@@ -4,7 +4,7 @@ This page contains detailed information about the clinical decision support (CDS
 
 Please note that the apps have been published for **demonstration purposes** only and should **NOT** be used to make medical decisions in their current state. 
 
-### *Published Apps: 210*
+### *Published Apps: 211*
 ----------
 ### <b>Categories by specialty</b>
 _Select a medical specialty below to view the available apps._
@@ -1331,6 +1331,16 @@ _Select a medical specialty below to view the available apps._
 #### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/VBAC_combined/1?language=en))/([SWE](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/VBAC_combined/1?language=sv))
 ----------
 # Oncology
+### <b>Asymptomatic Myeloma Prognosis</b>
+#### Description
+- Predicts risk of progression of asymptomatic (smoldering) multiple myeloma to active myeloma or amyloidosis.
+
+#### Archetype dependencies
+- openEHR-EHR-OBSERVATION.asymptomatic_myeloma_prognosis.v1 (NEW)
+- openEHR-EHR-EVALUATION.asymptomatic_myeloma_prognosis.v1 (NEW)
+
+#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Asymptomatic_Myeloma_Prognosis/1?language=en))
+----------
 ### <b>ECOG Performance Status</b>
 #### Description
 - The Eastern Cooperative Oncology Group (ECOG) Scale of Performance Status is an ordinal assessment scale for measuring how cancer impacts a patient’s ability to perform activities of daily living - ability to care for themself, daily activity, and physical ability. Graded from zero (0 = fully active and able to carry on all pre-disease performance without restriction) to five (5 = dead), it provides a standardized way for clinicians and researchers to classify patients according to their level of functioning, for comparing effectiveness/appropriateness of therapies, assessing disease progression and assessing patient prognosis.
