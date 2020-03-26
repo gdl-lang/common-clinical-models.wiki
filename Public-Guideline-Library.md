@@ -1817,7 +1817,7 @@ _Select a medical specialty below to view the available apps._
 
 #### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/ORT_combined/1?language=en))/([SWE](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/ORT_combined/1?language=sv))
 ----------
-### <b>Prediction of Alcohol Withdrawal Severity Scale</b> (ORT)
+### <b>Prediction of Alcohol Withdrawal Severity Scale</b>
 #### Description
 - Prediction of Alcohol Withdrawal Severity Scale screens hospitalized patients for complicated alcohol withdrawal (seizures, delirium tremens).
 
