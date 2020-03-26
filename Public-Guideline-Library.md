@@ -4,7 +4,7 @@ This page contains detailed information about the clinical decision support (CDS
 
 Please note that the apps have been published for **demonstration purposes** only and should **NOT** be used to make medical decisions in their current state. 
 
-### *Published Apps: 212*
+### *Published Apps: 213*
 ----------
 ### <b>Categories by specialty</b>
 _Select a medical specialty below to view the available apps._
@@ -1556,6 +1556,18 @@ _Select a medical specialty below to view the available apps._
 - openEHR-EHR-EVALUATION.lansky_play_performance_scale_assessment.v1 (NEW)
 
 #### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Lansky_play_performance_combined/1?language=en))/([SWE](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Lansky_play_performance_combined/1?language=sv))
+----------
+### <b>Pediatric Asthma Score</b> (PAS) 
+#### Description
+- Pediatric Asthma Score (PAS) to stratify asthma severity in children
+
+#### Archetype dependencies
+- openEHR-EHR-OBSERVATION.respiration.v1 (openEHR CKM)
+- openEHR-EHR-OBSERVATION.basic_demographic.v1 (NEW)
+- openEHR-EHR-OBSERVATION.pediatric_asthma_score.v0 (NEW)
+- openEHR-EHR-EVALUATION.pas_assessment.v0 (NEW)
+
+#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/PAS/1?language=en))
 ----------
 ### <b>Pediatric Crohn's Disease Activity Index</b> (PCDAI)
 #### Description
