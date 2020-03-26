@@ -4,7 +4,7 @@ This page contains detailed information about the clinical decision support (CDS
 
 Please note that the apps have been published for **demonstration purposes** only and should **NOT** be used to make medical decisions in their current state. 
 
-### *Published Apps: 218*
+### *Published Apps: 219*
 ----------
 ### <b>Categories by specialty</b>
 _Select a medical specialty below to view the available apps._
@@ -1076,6 +1076,16 @@ _Select a medical specialty below to view the available apps._
 - openEHR-EHR-OBSERVATION.parkland_formula_for_burns.v1 (NEW)
 
 #### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Parkland_formula/1?language=en))/([SWE](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Parkland_formula/1?language=sv))
+----------
+### <b>Richmond Agitation Sedation Scale</b> (RASS)
+#### Description
+- The Richmond Agitation and Sedation Scale (RASS) is a validated and reliable method to assess patients’ level of sedation in the intensive care unit.
+
+#### Archetype dependencies
+- openEHR-EHR-OBSERVATION.richmond_agitation_sedation_scale.v1 (NEW)
+- openEHR-EHR-EVALUATION.richmond_agitation_sedation_scale.v1 (NEW)
+
+#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Richmond_Agitation_Sedation_Scale/1?language=en))
 ----------
 ### <b>Sequential Organ Failure Assessment</b> (SOFA)
 #### Description
