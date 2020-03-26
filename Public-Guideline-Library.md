@@ -4,7 +4,7 @@ This page contains detailed information about the clinical decision support (CDS
 
 Please note that the apps have been published for **demonstration purposes** only and should **NOT** be used to make medical decisions in their current state. 
 
-### *Published Apps: 222*
+### *Published Apps: 223*
 ----------
 ### <b>Categories by specialty</b>
 _Select a medical specialty below to view the available apps._
@@ -1209,6 +1209,17 @@ _Select a medical specialty below to view the available apps._
 - openEHR-EHR-EVALUATION.stages_chronic_kidney_disease.v1 (NEW)
 
 #### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Estimated_GFR_Cockcroft_Gault_combined/1?language=en))/([SWE](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Estimated_GFR_Cockcroft_Gault_combined/1?language=sv))
+----------
+### <b>MDRD GFR Equation</b> 
+#### Description
+- MDRD GFR equation is the equation to calculate the glomerular filtration rate (GFR) on stable chronic kidney disease (CKD) patient.
+
+#### Archetype dependencies
+- openEHR-EHR-OBSERVATION.basic_demographic_mdrd_gfr.v1 (NEW)
+- openEHR-EHR-OBSERVATION.lab_test_creatinine.v1 (NEW)
+- openEHR-EHR-OBSERVATION.mdrd_gfr_equation.v1 (NEW)
+
+#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/MDRD_GFR_equation/1?language=en))
 ----------
 ### <b>Revised Lund-Malmö eGFR</b> 
 #### Description
