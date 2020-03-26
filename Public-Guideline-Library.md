@@ -4,7 +4,7 @@ This page contains detailed information about the clinical decision support (CDS
 
 Please note that the apps have been published for **demonstration purposes** only and should **NOT** be used to make medical decisions in their current state. 
 
-### *Published Apps: 220*
+### *Published Apps: 221*
 ----------
 ### <b>Categories by specialty</b>
 _Select a medical specialty below to view the available apps._
@@ -329,6 +329,16 @@ _Select a medical specialty below to view the available apps._
 - openEHR-EHR-OBSERVATION.blood.pressure.v1 (openEHR CKM)
 
 #### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/MAP/1?language=en))/([SWE](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/MAP/1?language=sv))
+----------
+### <b>Modified SOAR Score for Stroke</b>
+#### Description
+- The SOAR Score was originally derived by Myint et al in a UK-based prospectively-collected analysis from 2013 that investigated whether 4 static variables at presentation (stroke type, age, premorbid functional status, and Oxfordshire Community Stroke Project (OCSP) classification) accurately predicted early mortality
+
+#### Archetype dependencies
+- openEHR-EHR-OBSERVATION.modified_soar_score_for_stroke.v0 (NEW)
+- openEHR-EHR-EVALUATION.modified_soar_score_for_stroke.v0 (NEW)
+
+#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Modified_SOAR_Score_for_Stroke/1?language=en))
 ----------
 ### <b>New York Heart Association Functional Classification</b> (NYHA)
 #### Description
