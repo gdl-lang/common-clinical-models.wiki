@@ -4,7 +4,7 @@ This page contains detailed information about the clinical decision support (CDS
 
 Please note that the apps have been published for **demonstration purposes** only and should **NOT** be used to make medical decisions in their current state. 
 
-### *Published Apps: 219*
+### *Published Apps: 220*
 ----------
 ### <b>Categories by specialty</b>
 _Select a medical specialty below to view the available apps._
@@ -67,6 +67,18 @@ _Select a medical specialty below to view the available apps._
 - openEHR-EHR-EVALUATION.abc_stroke_risk.v1 (NEW)
 
 #### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/ABC_stroke_risk_score_combined/1?language=en))
+----------
+### <b>ACEF II Risk Score for Cardiac Surgery</b>
+#### Description
+- ACEF II Risk score predicts 30-day mortality after elective or emergency cardiac surgery. It is based on 5 variables, Age, Serum creatinine, ejection fraction, need for emergency surgery and hematocrit.
+
+#### Archetype dependencies
+- openEHR-EHR-OBSERVATION.basic_demographic.v1 (NEW)
+- openEHR-EHR-OBSERVATION.lab_test_creatinine.v1 (NEW)
+- openEHR-EHR-OBSERVATION.lab_test-full_blood_count.v1 (openEHR CKM)
+- openEHR-EHR-OBSERVATION.acef_ii_risk_score_for_cardiac_surgery.v1 (NEW)
+
+#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/ACEF-II_Score/1?language=en))
 ----------
 ### <b>ADAPT Protocol for Cardiac Event Risk</b>
 #### Description
