@@ -4,7 +4,7 @@ This page contains detailed information about the clinical decision support (CDS
 
 Please note that the apps have been published for **demonstration purposes** only and should **NOT** be used to make medical decisions in their current state. 
 
-### *Published Apps: 221*
+### *Published Apps: 222*
 ----------
 ### <b>Categories by specialty</b>
 _Select a medical specialty below to view the available apps._
@@ -1405,6 +1405,16 @@ _Select a medical specialty below to view the available apps._
 - openEHR-EHR-EVALUATION.asymptomatic_myeloma_prognosis.v1 (NEW)
 
 #### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Asymptomatic_Myeloma_Prognosis/1?language=en))
+----------
+### <b>Dynamic International Prognostic Scoring System for Myelofibrosis</b> (DIPSS)
+#### Description
+- Dynamic international prognostic scoring system for myelofibrosis
+
+#### Archetype dependencies
+- openEHR-EHR-OBSERVATION.dynamic_international_prognostic_scoring_system_for_myelofibrosis.v0 (NEW)
+- openEHR-EHR-EVALUATION.dynamic_international_prognostic_scoring_system_for_myelofibrosis.v0 (NEW)
+
+#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Dynamic_International_Prognostic_Scoring_System_for_Myelofibrosis/1?language=en))
 ----------
 ### <b>ECOG Performance Status</b>
 #### Description
