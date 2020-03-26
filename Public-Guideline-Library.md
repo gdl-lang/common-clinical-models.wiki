@@ -4,7 +4,7 @@ This page contains detailed information about the clinical decision support (CDS
 
 Please note that the apps have been published for **demonstration purposes** only and should **NOT** be used to make medical decisions in their current state. 
 
-### *Published Apps: 215*
+### *Published Apps: 216*
 ----------
 ### <b>Categories by specialty</b>
 _Select a medical specialty below to view the available apps._
@@ -2148,6 +2148,19 @@ _Select a medical specialty below to view the available apps._
 - openEHR-EHR-EVALUATION.cat_copd_assessment_test.v1 (NEW)
 
 #### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/CAT_COPD_Assessment_Test/1?language=en))
+----------
+### <b>DECAF Score for Acute Exacerbation of COPD</b>
+#### Description
+- The interpretation of DECAF score to predict in-hospital mortality risk for patient with acute exacerbation of COPD.
+
+#### Archetype dependency
+- openEHR-EHR-OBSERVATION.extended_mrc_emrc_dyspnea_scale.v1 (NEW)
+- openEHR-EHR-OBSERVATION.lab_test-full_blood_count.v1 (openEHR CKM)
+- openEHR-EHR-OBSERVATION.lab_test-blood_gases.v1 (openEHR CKM)
+- openEHR-EHR-OBSERVATION.decaf_score_copd.v1 (NEW)
+- openEHR-EHR-EVALUATION.decaf_score_copd.v1 (NEW)
+
+#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/DECAF_score_COPD/1?language=en))
 ----------
 ### <b>GAP Index for idiopathic pulmonary fibrosis mortality</b>
 #### Description
