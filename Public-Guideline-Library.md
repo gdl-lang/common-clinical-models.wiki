@@ -4,7 +4,7 @@ This page contains detailed information about the clinical decision support (CDS
 
 Please note that the apps have been published for **demonstration purposes** only and should **NOT** be used to make medical decisions in their current state. 
 
-### *Published Apps: 214*
+### *Published Apps: 215*
 ----------
 ### <b>Categories by specialty</b>
 _Select a medical specialty below to view the available apps._
@@ -670,6 +670,17 @@ _Select a medical specialty below to view the available apps._
 - openEHR-EHR-EVALUATION.san_francisco_syncope_rule.v1 (NEW)
 
 #### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/latest/view/SFSR/1?language=en))/([SWE](https://development.cds-platform.com/ckm/clinical-knowledge-manager/latest/view/SFSR/1?language=sv))
+----------
+### <b>Shock Index</b>
+#### Description
+- Shock index is the ratio of Heart rate to systolic blood pressure and is considered more sensitive in identifying occult shock than individual vitals especially in the event of major trauma associated with severe hemorrhage.
+
+#### Archetype dependencies
+- openEHR-EHR-OBSERVATION.pulse.v1 (openEHR CKM)
+- openEHR-EHR-OBSERVATION.blood_pressure.v1 (openEHR CKM)
+- openEHR-EHR-OBSERVATION.shock_index.v2 (NEW)
+
+#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Shock_Index/1?language=en))
 ----------
 ### <b>Simplified Pulmonary Embolism Severity Index</b> (sPESI)
 #### Description
