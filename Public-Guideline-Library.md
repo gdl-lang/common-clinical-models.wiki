@@ -4,7 +4,7 @@ This page contains detailed information about the clinical decision support (CDS
 
 Please note that the apps have been published for **demonstration purposes** only and should **NOT** be used to make medical decisions in their current state. 
 
-### *Published Apps: 216*
+### *Published Apps: 217*
 ----------
 ### <b>Categories by specialty</b>
 _Select a medical specialty below to view the available apps._
@@ -67,6 +67,18 @@ _Select a medical specialty below to view the available apps._
 - openEHR-EHR-EVALUATION.abc_stroke_risk.v1 (NEW)
 
 #### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/ABC_stroke_risk_score_combined/1?language=en))
+----------
+### <b>ADAPT Protocol for Cardiac Event Risk</b>
+#### Description
+- ADAPT Protocol for Cardiac Event Risk
+
+#### Archetype dependencies
+- openEHR-EHR-OBSERVATION.basic_demographic.v1 (NEW)
+- openEHR-EHR-OBSERVATION.timi_risk_ua_nstemi.v1 (NEW)
+- openEHR-EHR-EVALUATION.adapt_assignment.v1 (NEW)
+- openEHR-EHR-OBSERVATION.adapt.v1 (NEW)
+
+#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/ADAPT/1?language=en))
 ----------
 ### <b>ATRIA Bleeding Risk Score</b>
 #### Description
