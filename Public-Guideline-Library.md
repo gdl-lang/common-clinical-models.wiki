@@ -4,7 +4,7 @@ This page contains detailed information about the clinical decision support (CDS
 
 Please note that the apps have been published for **demonstration purposes** only and should **NOT** be used to make medical decisions in their current state. 
 
-### *Published Apps: 213*
+### *Published Apps: 214*
 ----------
 ### <b>Categories by specialty</b>
 _Select a medical specialty below to view the available apps._
@@ -1773,6 +1773,16 @@ _Select a medical specialty below to view the available apps._
 - openEHR-EHR-OBSERVATION.lab_test-lipids.v1 (openEHR CKM)
 
 #### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/LDL/1?language=en))/([SWE](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/LDL/1?language=sv))
+----------
+### <b>Manning Criteria for IBS</b>
+#### Description
+- Manning Criteria for Diagnosis of Irritable Bowel Syndrome (IBS)
+
+#### Archetype dependencies
+- openEHR-EHR-OBSERVATION.manning_criteria.v0 (NEW)
+- openEHR-EHR-EVALUATION.manning_assessment.v0 (NEW)
+
+#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Manning_Criteria_for_IBS/1?language=en))
 ----------
 ### <b>Opioid Risk Tool</b> (ORT)
 #### Description
