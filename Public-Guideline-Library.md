@@ -4,7 +4,7 @@ This page contains detailed information about the clinical decision support (CDS
 
 Please note that the apps have been published for **demonstration purposes** only and should **NOT** be used to make medical decisions in their current state. 
 
-### *Published Apps: 234*
+### *Published Apps: 235*
 ----------
 ### <b>Categories by specialty</b>
 _Select a medical specialty below to view the available apps._
@@ -1972,6 +1972,17 @@ _Select a medical specialty below to view the available apps._
 - openEHR-EHR-EVALUATION.manning_assessment.v0 (NEW)
 
 #### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Manning_Criteria_for_IBS/1?language=en))
+----------
+### <b>Marburg Heart Score</b> (MHS)
+#### Description
+- Marburg heart score Clinical Prediction Rule for Chest Pain in Primare care
+
+#### Archetype dependencies
+- openEHR-EHR-OBSERVATION.basic_demographic.v1 (NEW)
+- openEHR-EHR-OBSERVATION.marburg_heart_score.v0 (NEW)
+- openEHR-EHR-EVALUATION.mhs_assessment.v0 (NEW)
+
+#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Marburg_Heart_Score/1?language=en))
 ----------
 ### <b>Opioid Risk Tool</b> (ORT)
 #### Description
