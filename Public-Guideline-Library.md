@@ -4,7 +4,7 @@ This page contains detailed information about the clinical decision support (CDS
 
 Please note that the apps have been published for **demonstration purposes** only and should **NOT** be used to make medical decisions in their current state. 
 
-### *Published Apps: 236*
+### *Published Apps: 237*
 ----------
 ### <b>Categories by specialty</b>
 _Select a medical specialty below to view the available apps._
@@ -1943,6 +1943,17 @@ _Select a medical specialty below to view the available apps._
 - openEHR-EHR-OBSERVATION.ideal_body_weight.v1 (NEW)
 
 #### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/latest/view/IBW/1?language=en))/([SWE](https://development.cds-platform.com/ckm/clinical-knowledge-manager/latest/view/IBW/1?language=sv))
+----------
+### <b>INTERCHEST</b>
+#### Description
+- INTERCHEST Clinical Prediction Rule for Chest Pain in Primare care
+
+#### Archetype dependencies
+- openEHR-EHR-OBSERVATION.basic_demographic.v1 (NEW)
+- openEHR-EHR-OBSERVATION.interchest.v0 (NEW)
+- openEHR-EHR-EVALUATION.interchest_assessment.v0 (NEW)
+
+#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/INTERCHEST/1?language=en))
 ----------
 ### <b>International Prostate Symptom Score</b> (IPSS)
 #### Description
