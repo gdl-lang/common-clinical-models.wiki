@@ -4,7 +4,7 @@ This page contains detailed information about the clinical decision support (CDS
 
 Please note that the apps have been published for **demonstration purposes** only and should **NOT** be used to make medical decisions in their current state. 
 
-### *Published Apps: 224*
+### *Published Apps: 225*
 ----------
 ### <b>Categories by specialty</b>
 _Select a medical specialty below to view the available apps._
@@ -374,6 +374,16 @@ _Select a medical specialty below to view the available apps._
 - openEHR-EHR-OBSERVATION.padua_prediction_score.v1 (NEW)
 
 #### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Padua_prediction_combined/1?language=en))/([SWE](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Padua_prediction_combined/1?language=sv))
+----------
+### <b>Rapid Arterial oCclusion Evaluation Scale for Stroke</b> (RACE)
+#### Description
+- RACE score is a rapid quantitative assessment tool to predict Large Vessel Occlusion (LVO) in patients with acute stroke. It is used in prehospital settings, by EMS providers to predict LVO in stroke patients and decide on transferring the patient to comprehensive stroke units.
+
+#### Archetype dependencies
+- openEHR-EHR-OBSERVATION.rapid_arterial_occlusion_evaluation.v1 (NEW)
+- openEHR-EHR-EVALUATION.rapid_arterial_occlusion_evaluation_score_assessment.v1 (NEW)
+
+#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/RACE/1?language=en))
 ----------
 ### <b>Rated Perceived Exertion Scale</b>
 #### Description
