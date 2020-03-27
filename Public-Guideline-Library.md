@@ -4,7 +4,7 @@ This page contains detailed information about the clinical decision support (CDS
 
 Please note that the apps have been published for **demonstration purposes** only and should **NOT** be used to make medical decisions in their current state. 
 
-### *Published Apps: 230*
+### *Published Apps: 231*
 ----------
 ### <b>Categories by specialty</b>
 _Select a medical specialty below to view the available apps._
@@ -1430,6 +1430,16 @@ _Select a medical specialty below to view the available apps._
 - openEHR-EHR-OBSERVATION.neuropathy_pain_scale.v1 (NEW)
 
 #### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Neuropathy_pain_scale/1?language=en))/([SWE](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Neuropathy_pain_scale/1?language=sv))
+----------
+### <b>Webster Rating Scale for Parkinson’s Disease</b>
+#### Description
+- Webster Rating Scales is a quantitative scale for clinical state assessment in Parkinson's disease.
+
+#### Archetype dependencies
+- openEHR-EHR-OBSERVATION.webster_rating_scale_for_parkinsons_disease.v0 (NEW)
+- openEHR-EHR-EVALUATION.webster_rating_scale_for_parkinsons_disease.v0 (NEW)
+
+#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Webster_Rating_Scale_for_Parkinsons_Disease_guideline/1?language=en))
 ----------
 # Obstetrics
 ### <b>Bishop Score</b>
