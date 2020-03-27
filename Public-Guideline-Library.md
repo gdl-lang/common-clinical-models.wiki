@@ -4,7 +4,7 @@ This page contains detailed information about the clinical decision support (CDS
 
 Please note that the apps have been published for **demonstration purposes** only and should **NOT** be used to make medical decisions in their current state. 
 
-### *Published Apps: 226*
+### *Published Apps: 227*
 ----------
 ### <b>Categories by specialty</b>
 _Select a medical specialty below to view the available apps._
@@ -892,6 +892,16 @@ _Select a medical specialty below to view the available apps._
 - openEHR-EHR-EVALUATION.ransons_criteria_pancreatitis_assessment.v1 (NEW)
 
 #### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Ransons_Criteria_Pancreatitis_Mortality_combined/1?language=en))/([SWE](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Ransons_Criteria_Pancreatitis_Mortality_combined/1?language=sv))
+----------
+### <b>Simplified Autoimmune Hepatitis (AIH) Score</b>
+#### Description
+- Simplified Autoimmune Hepatitis (AIH) Score will be used for diagnoses autoimmune hepatitis.
+
+#### Archetype dependencies
+- openEHR-EHR-OBSERVATION.simplified_autoimmune_hepatitis_aih_score.v1 (NEW)
+- openEHR-EHR-EVALUATION.simplified_autoimmune_hepatitis_aih_score.v1 (NEW)
+
+#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Simplified_Autoimmune_Hepatitis_AIH_Score_guideline/1?language=en))
 ----------
 # Geriatrics
 ### <b>4A's Test for Delirium Screening</b>
