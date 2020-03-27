@@ -9,6 +9,8 @@ Please note that the apps have been published for **demonstration purposes** onl
 ### <b>Categories by specialty</b>
 _Select a medical specialty below to view the available apps._
 
+[Anesthesia](https://github.com/gdl-lang/common-clinical-models/wiki/Public-Guideline-Library#anesthesia)
+
 [Cardiology](https://github.com/gdl-lang/common-clinical-models/wiki/Public-Guideline-Library#cardiology)
 
 [Clinical Chemistry](https://github.com/gdl-lang/common-clinical-models/wiki/Public-Guideline-Library#clinical-chemistry)
@@ -52,6 +54,8 @@ _Select a medical specialty below to view the available apps._
 [Urology](https://github.com/gdl-lang/common-clinical-models/wiki/Public-Guideline-Library#urology)
 
 
+----------
+# Anesthesia
 ----------
 # Cardiology
 ### <b>ABC Stroke Risk Score</b>
