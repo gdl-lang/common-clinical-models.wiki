@@ -49,6 +49,8 @@ _Select a medical specialty below to view the available apps._
 
 [Rheumatology](https://github.com/gdl-lang/common-clinical-models/wiki/Public-Guideline-Library#rheumatology)
 
+[Surgery](https://github.com/gdl-lang/common-clinical-models/wiki/Public-Guideline-Library#surgery)
+
 [Trauma Care](https://github.com/gdl-lang/common-clinical-models/wiki/Public-Guideline-Library#trauma-care)
 
 [Urology](https://github.com/gdl-lang/common-clinical-models/wiki/Public-Guideline-Library#urology)
@@ -2379,6 +2381,17 @@ _Select a medical specialty below to view the available apps._
 - openEHR-EHR-EVALUATION.smart_cop_score_for_pneumonia_severity_assessment.v1 (NEW)
 
 #### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/SMART-COP_Score/1?language=en))
+----------
+# Surgery
+### <b>Surgical Apgar Score for Postoperative Risk</b> (SAS)
+#### Description
+- Surgical Apgar Score (SAS) for Postoperative Risk predicts postoperative risk of major complication, including death.
+
+#### Archetype dependency
+- openEHR-EHR-OBSERVATION.surgical_apgar_score_sas_for_postoperative_risk.v0 (NEW)
+- openEHR-EHR-EVALUATION.surgical_apgar_score_sas_for_postoperative_risk.v0 (NEW)
+
+#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Surgical_Apgar_Score_SAS_for_Postoperative_Risk/1?language=en))
 ----------
 # Rheumatology
 ### <b>ACR/EULAR Rheumatoid Arthritis</b>
