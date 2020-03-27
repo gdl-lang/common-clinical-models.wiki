@@ -4,7 +4,7 @@ This page contains detailed information about the clinical decision support (CDS
 
 Please note that the apps have been published for **demonstration purposes** only and should **NOT** be used to make medical decisions in their current state. 
 
-### *Published Apps: 227*
+### *Published Apps: 228*
 ----------
 ### <b>Categories by specialty</b>
 _Select a medical specialty below to view the available apps._
@@ -1002,6 +1002,16 @@ _Select a medical specialty below to view the available apps._
 - openEHR-EHR-EVALUATION.anc_assessment.v1 (NEW)
 
 #### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/ANC/1?language=en))
+----------
+### <b>Ganzoni Equation for Iron Deficiency Anemia</b>
+#### Description
+- Absolute Neutrophil Count (ANC), used to assess neutropenic fever in chemotherapy patients.The equation to calculate total iron deficit in iron deficiency anemia.
+#### Archetype dependencies
+- openEHR-EHR-OBSERVATION.body_weight.v1 (openEHR CKM)
+- openEHR-EHR-OBSERVATION.lab_test-full_blood_count.v1 (openEHR CKM)
+- openEHR-EHR-EVALUATION.ganzoni_equation_for_iron_deficiency_anemia.v1 (NEW)
+
+#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Ganzoni_equation_for_iron_deficiency_anemia/1?language=en))
 ----------
 # Intensive Care
 ### <b>APACHE II Score</b>
