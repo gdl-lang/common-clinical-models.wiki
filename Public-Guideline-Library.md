@@ -4,7 +4,7 @@ This page contains detailed information about the clinical decision support (CDS
 
 Please note that the apps have been published for **demonstration purposes** only and should **NOT** be used to make medical decisions in their current state. 
 
-### *Published Apps: 225*
+### *Published Apps: 226*
 ----------
 ### <b>Categories by specialty</b>
 _Select a medical specialty below to view the available apps._
@@ -1788,6 +1788,16 @@ _Select a medical specialty below to view the available apps._
 - openEHR-EHR-EVALUATION.centor_criteria.v1 (NEW)
 
 #### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Centor_Criteria/1?language=en))/([SWE](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Centor_Criteria/1?language=sv))
+----------
+### <b>Denver HIV Risk Score</b>
+#### Description
+- Predicts probability of undiagnosed HIV infection.
+
+#### Archetype dependency
+- openEHR-EHR-OBSERVATION.denver_hiv_risk_score.v1 (NEW)
+- openEHR-EHR-EVALUATION.denver_hiv_risk_score.v1 (NEW)
+
+#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Denver_HIV_Risk_Score_guideline/1?language=en))
 ----------
 ### <b>Dutch Lipid Clinic Network Criteria</b> (DLCN)
 #### Description
