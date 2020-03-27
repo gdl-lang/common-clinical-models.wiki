@@ -4,7 +4,7 @@ This page contains detailed information about the clinical decision support (CDS
 
 Please note that the apps have been published for **demonstration purposes** only and should **NOT** be used to make medical decisions in their current state. 
 
-### *Published Apps: 233*
+### *Published Apps: 234*
 ----------
 ### <b>Categories by specialty</b>
 _Select a medical specialty below to view the available apps._
@@ -1159,6 +1159,16 @@ _Select a medical specialty below to view the available apps._
 - openEHR-EHR-EVALUATION.news2_assessment.v1 (NEW)
 
 #### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/NEWS2/1?language=en))
+----------
+### <b>Nonverbal Pain Scale</b> (NVPS)
+#### Description
+- Quantifies pain in patients unable to speak (due to intubation, dementia, etc).
+
+#### Archetype dependencies
+- openEHR-EHR-OBSERVATION.nonverbal_pain_scale_nvps_for_nonverbal_patients.v0 (NEW)
+- openEHR-EHR-EVALUATION.nonverbal_pain_scale_nvps_for_nonverbal_patients.v0 (NEW)
+
+#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Nonverbal_Pain_Scale_NVPS_for_Nonverbal_Patients_guideline/1?language=en))
 ----------
 ### <b>Parkland Formula</b> 
 #### Description
