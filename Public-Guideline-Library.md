@@ -4,7 +4,7 @@ This page contains detailed information about the clinical decision support (CDS
 
 Please note that the apps have been published for **demonstration purposes** only and should **NOT** be used to make medical decisions in their current state. 
 
-### *Published Apps: 235*
+### *Published Apps: 236*
 ----------
 ### <b>Categories by specialty</b>
 _Select a medical specialty below to view the available apps._
@@ -2635,6 +2635,16 @@ ABC score was the simplest and the quickest, but least accurate (13.1%), in an e
 #### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/TASh_Score/2?language=en))
 ----------
 # Urology
+### <b>Revised Urinary Incontinence Scale</b> (RUIS)
+#### Description
+- To assess urinary incontinence and to monitor patient outcomes following treatment.
+
+#### Archetype dependency
+- openEHR-EHR-OBSERVATION.revised_urinary_incontinence_scale_ruis.v1 (NEW)
+- openEHR-EHR-EVALUATION.revised_urinary_incontinence_scale_ruis.v1 (NEW)
+
+#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Revised_urinary_incontinence_scale_ruis_guideline/1?language=en))
+----------
 ### <b>Urine output fluid balance</b>
 #### Description
 - Calculates the urine output rate and fluid balance, based on fluid intake and total urine output under a specified interval of time. Urine output rate {ml/kg/hr} = total urine output {ml} / (weight {kg} x specified interval {hours}); Fluid balance {ml} = fluid intake {ml} - total urine output {ml}. These calculations help identify oliguria, defined as urine output <500 ml in 24 hr (0.5 ml/kg/h) in an adult, and <1 L in 24 hr (1 mL/kg/h) in a child; acute kidney injury (AKI) or acute renal failure (ARF).
