@@ -4,7 +4,7 @@ This page contains detailed information about the clinical decision support (CDS
 
 Please note that the apps have been published for **demonstration purposes** only and should **NOT** be used to make medical decisions in their current state. 
 
-### *Published Apps: 223*
+### *Published Apps: 224*
 ----------
 ### <b>Categories by specialty</b>
 _Select a medical specialty below to view the available apps._
@@ -56,6 +56,16 @@ _Select a medical specialty below to view the available apps._
 
 ----------
 # Anesthesia
+### <b>El-Ganzouri Risk Index for Difficult Airway</b> (EGRI)
+#### Description
+- El-Ganzouri Risk Index (EGRI) is used in patients undergoing general anesthesia to predict the difficult airway for endotracheal intubation. The preoperative prediction of difficult airway for intubation can reduce the incidence of catastrophic complications or unnecessary maneuvers.
+
+#### Archetype dependencies
+- openEHR-EHR-OBSERVATION.el_ganzouri_risk_index.v1 (NEW)
+- openEHR-EHR-OBSERVATION.body_weight.v1 (openEHR CKM)
+- openEHR-EHR-EVALUATION.el_ganzouri_risk_index_assessment.v1 (NEW)
+
+#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/EGRI/1?language=en))
 ----------
 # Cardiology
 ### <b>ABC Stroke Risk Score</b>
