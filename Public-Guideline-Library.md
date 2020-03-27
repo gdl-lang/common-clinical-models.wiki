@@ -4,7 +4,7 @@ This page contains detailed information about the clinical decision support (CDS
 
 Please note that the apps have been published for **demonstration purposes** only and should **NOT** be used to make medical decisions in their current state. 
 
-### *Published Apps: 232*
+### *Published Apps: 233*
 ----------
 ### <b>Categories by specialty</b>
 _Select a medical specialty below to view the available apps._
@@ -1323,6 +1323,18 @@ _Select a medical specialty below to view the available apps._
 - openEHR-EHR-OBSERVATION.abc2_for_intracerebral_hemorrhage_volume.v1 (NEW)
 
 #### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/ABC_div_2/1?language=en))
+----------
+### <b>ASTRAL Score for Ischemic Stroke</b> 
+#### Description
+- ASTRAL Score can provide additional information on medium-term functional outcome in patients that have suffered acute ischemic stroke, in addition to clinical judgment based on relevant clinical and laboratory variables. Does not need neuro-imaging data to calculate.Can be used to adjust for functional outcome in multivariate models in acute stroke-related research studies.
+
+#### Archetype dependencies
+- openEHR-EHR-OBSERVATION.basic_demographic.v1 (NEW)
+- openEHR-EHR-OBSERVATION.nihss.v1 (NEW)
+- openEHR-EHR-OBSERVATION.astral_score_for_ischemic_stroke.v0 (NEW)
+- openEHR-EHR-EVALUATION.astral_score_for_ischemic_stroke.v0 (NEW)
+
+#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/ASTRAL_Score_for_Ischemic_Stroke_guideline/1?language=en))
 ----------
 ### <b>Bacterial Meningitis Score for Children</b>
 #### Description
