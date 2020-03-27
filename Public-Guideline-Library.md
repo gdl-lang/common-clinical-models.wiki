@@ -4,7 +4,7 @@ This page contains detailed information about the clinical decision support (CDS
 
 Please note that the apps have been published for **demonstration purposes** only and should **NOT** be used to make medical decisions in their current state. 
 
-### *Published Apps: 228*
+### *Published Apps: 229*
 ----------
 ### <b>Categories by specialty</b>
 _Select a medical specialty below to view the available apps._
@@ -81,6 +81,16 @@ _Select a medical specialty below to view the available apps._
 - openEHR-EHR-EVALUATION.abc_stroke_risk.v1 (NEW)
 
 #### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/ABC_stroke_risk_score_combined/1?language=en))
+----------
+### <b>ACC/AHA Heart Failure Staging</b>
+#### Description
+- Describes stages of heart failure and provides recommendations for therapy by stage.
+
+#### Archetype dependencies
+- openEHR-EHR-OBSERVATION.acc_aha_heart_failure_staging.v1 (NEW)
+- openEHR-EHR-EVALUATION.acc_aha_heart_failure_staging.v1 (NEW)
+
+#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/ACC-AHA_Heart_Failure_Staging/1?language=en))
 ----------
 ### <b>ACEF II Risk Score for Cardiac Surgery</b>
 #### Description
