@@ -4,7 +4,7 @@ This page contains detailed information about the clinical decision support (CDS
 
 Please note that the apps have been published for **demonstration purposes** only and should **NOT** be used to make medical decisions in their current state. 
 
-### *Published Apps: 237*
+### *Published Apps: 238*
 ----------
 ### <b>Categories by specialty</b>
 _Select a medical specialty below to view the available apps._
@@ -50,6 +50,8 @@ _Select a medical specialty below to view the available apps._
 [Rheumatology](https://github.com/gdl-lang/common-clinical-models/wiki/Public-Guideline-Library#rheumatology)
 
 [Surgery](https://github.com/gdl-lang/common-clinical-models/wiki/Public-Guideline-Library#surgery)
+
+
 
 [Trauma Care](https://github.com/gdl-lang/common-clinical-models/wiki/Public-Guideline-Library#trauma-care)
 
@@ -2452,6 +2454,16 @@ _Select a medical specialty below to view the available apps._
 #### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/SMART-COP_Score/1?language=en))
 ----------
 # Surgery
+### <b>Preoperative Mortality Predictor Score</b> (PMP)
+#### Description
+- Predicts risk of perioperative mortality in general surgery patients.
+
+#### Archetype dependency
+- openEHR-EHR-OBSERVATION.preoperative_mortality_predictor_pmp_score.v0 (NEW)  
+- openEHR-EHR-EVALUATION.preoperative_mortality_predictor_pmp_score.v0 (NEW)
+
+#### Launch ([ENG](https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Preoperative_Mortality_Predictor_PMP_Score_guideline/1?language=en))
+----------
 ### <b>Surgical Apgar Score for Postoperative Risk</b> (SAS)
 #### Description
 - Surgical Apgar Score (SAS) for Postoperative Risk predicts postoperative risk of major complication, including death.
