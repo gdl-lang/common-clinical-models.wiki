@@ -15,6 +15,6 @@ Public archetype repositories (CKMs):
 2. The Nasjonal IKT CKM (Norway): http://arketyper.no/ckm/
 3. The Apperta Foundation CKM (UK): http://clinicalmodels.org.uk/ckm/
 
-To view the latest GDL specifications please visit: http://www.openehr.org/releases/CDS/latest/docs/GDL/GDL.html.
+To view the latest GDL specifications please visit: https://specifications.openehr.org/releases/CDS/latest/GDL2.html.
 
 --------
