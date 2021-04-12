@@ -1,22 +1,8 @@
 = Archetype content and style guide: Scores & Scales
-WORK IN PROGRESS
-v1.0, 2020-11-05
-// Settings:
-:icons: font
-:doctype: book
-:figure-caption: Figure
-:toc: macro
-:toc-title: Content
-:toclevels: 5
-:chapter-label:
-:sectnums:
-:table-caption!:
-:pygments-style: tango
-:source-highlighter: coderay
 
 == Archetype concept name and ID
 
-[cols="15%h,35%d,50%a"]
+[cols="15%h,35%d,50%a",stripes=none]
 |===
 ||Description|Example
 
