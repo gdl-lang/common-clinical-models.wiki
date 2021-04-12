@@ -1,0 +1,70 @@
+= Archetype content and style guide: Scores & Scales
+WORK IN PROGRESS
+v1.0, 2020-11-05
+// Settings:
+:icons: font
+:doctype: book
+:figure-caption: Figure
+:toc: macro
+:toc-title: Content
+:toclevels: 5
+:chapter-label:
+:sectnums:
+:table-caption!:
+:pygments-style: tango
+:source-highlighter: coderay
+
+== Archetype concept name and ID
+
+[cols="15%h,35%d,50%a"]
+|===
+||Description|Example
+
+|Archetype ID
+|Use only the acronym (where possible) without the word 'scale' or 'score' - unless it is necessary to distinguish from another archetypes with a similar name.
+
+Use lowercase.
+
+If special charachters are used in the acronym replace them with underscores.
+|
+[quote.excerpt]
+Apgar score - OBSERVATION.apgar +
+Braden scale - OBSERVATION.braden
+
+[quote.excerpt]
+(ESAS-r) - OBSERVATION.esas_r
+
+|Concept name
+|Model as the full name of the score or scale.
+
+If the name is also used as an acronym, model the name in capitals, including the acronym in parenthesis.
+
+If the most common known name is an acronym, use the acronym as the name.
+|
+[quote.excerpt]
+Edmonton Symptom Assessment System Revised (ESAS-r) +
+HAS-BLED score +
+ACVPU score
+
+|===
+
+
+
+== Metadata
+
+All text should have a full stop or equivalent at the end of the description. No additional spaces or empty lines should be present after the full stop.
+
+[cols="15%h,35%d,50%a"]
+|===
+||Description|Example
+
+|Concept description
+|Record an explanation of the concept being recorded.
+|
+[quote.excerpt]
+An assessment score used to predict the risk of stroke in patients with atrial fibrillation.
+
+|Concept comment
+|
+|
+|===
