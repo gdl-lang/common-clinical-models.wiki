@@ -32,6 +32,7 @@ Edmonton Symptom Assessment System Revised (ESAS-r) +
 HAS-BLED score +
 ACVPU score
 
+image::https://github.com/gdl-lang/common-clinical-models/blob/master/img/test.PNG[]
 |===
 
 
