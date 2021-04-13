@@ -1,4 +1,4 @@
-= Archetype content and style guide: Scores & Scales
+= Scores & Scales
 
 == Archetype concept name and ID
 
