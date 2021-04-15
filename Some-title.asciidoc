@@ -1,0 +1,55 @@
+= Some title
+
+== Archetypes ready for publication
+
+|===
+|Archetype ID|Archetype Concept|Guideline
+
+|openEHR-EHR-OBSERVATION.prevail.v0
+|PREVAIL model for prostate cancer survival
+|https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/PREVAIL_Model_guideline/1?language=en[PREVAIL model]
+
+|openEHR-EHR-OBSERVATION.possum.v0
+|POSSUM for Operative Morbidity and Mortality Risk
+|https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/POSSUM_Score_guideline/1?language=en[POSSUM Score]
+
+|openEHR-EHR-OBSERVATION.trunk_impairment_scale.v0
+|Trunk Impairment Scale (TIP)
+|https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/trunk_impairment_scale/0?language=en[Trunk Impairment Scale]
+
+|openEHR-EHR-OBSERVATION.alsfrs_r.v0
+|Revised Amyotrophic Lateral Sclerosis Functional Rating Scale (ALSFRS-R)
+|https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/ALSFRS-R_guideline/1?language=en[ALSFRS-R]
+
+|openEHR-EHR-OBSERVATION.mskcc_motzer.v0
+|Memorial Sloan-Kettering Cancer Center (MSKCC/Motzer) score
+|https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/MSKCC_Motzer_Score_guideline/1?language=en[MSKCC/Motzer Score]
+
+|openEHR-EHR-OBSERVATION.r_iss.v0
+|Revised Multiple Myeloma International Staging System (R-ISS)
+|https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/R-ISS_guideline/1?language=en[R-ISS]
+
+|openEHR-EHR-OBSERVATION.reach_b.v0
+|REACH-B score
+|https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/REACH_B_Score_guideline/1?language=en[REACH-B Score]
+
+|openEHR-EHR-OBSERVATION.wexner.v0
+|Wexner score for Obstructed Defecation Syndrome (ODS)
+|https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Wexner_score_ODS/1?language=en[Wexner Score for Obstructed Defecation Syndrome (ODS)]
+
+|openEHR-EHR-OBSERVATION.rosier.v0
+|Recognition of stroke in the emergency room (ROSIER)
+|https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Recognition_of_stroke_in_the_emergency_room_ROSIER_scale/1?language=en[Recognition of Stroke in the Emergency Room ROSIER Scale]
+
+|openEHR-EHR-OBSERVATION.pediatric_nexus_ii_head_ct_decision.v0
+|Pediatric NEXUS II head CT decision
+|https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Pediatric_NEXUS_II_Head_CT_Decision_guideline/1?language=en[Pediatric NEXUS II Head CT Decision]
+
+|openEHR-EHR-OBSERVATION.rope.v0
+|Risk of Paradoxical Embolism (RoPE) score
+|https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/RoPE_Score_guideline/1?language=en[RoPE Score]
+
+|openEHR-EHR-OBSERVATION.rule_of_7s.v0
+|Rule of 7s
+|https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Rule_of_7s_for_lyme_meningitis/1?language=en[Rule of 7s for Lyme Meningitis]
+|===
