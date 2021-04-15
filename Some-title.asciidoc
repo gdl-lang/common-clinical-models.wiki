@@ -1,5 +1,11 @@
 = Some title
 
+== Summary
+
+Archetypes ready for publishing: 22
+
+Archetypes Published: 1
+
 == Archetypes ready for publication
 
 |===
