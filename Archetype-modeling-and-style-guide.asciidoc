@@ -1,5 +1,7 @@
 = Scores & Scales
 
+Sources used in this guide: https://openehr.atlassian.net/wiki/spaces/healthmod/pages/304742407/Archetype+content+style+guide
+
 == Archetype concept name and ID
 
 All score/scale concepts should be modeled using an OBSERVATION ENTRY.
@@ -156,5 +158,134 @@ Seperate each reference with a new line.
 If a reference is available in the https://www.ncbi.nlm.nih.gov/[National Library of Medicine] use the Cite button and on the new dialog select the NLM format.
 
 image::https://github.com/gdl-lang/common-clinical-models/blob/master/img/nlm_cite.png[]
+
+|===
+
+== Data elements
+
+All elements should be listed in the same sequence as the original source. The total score/ratio should always be listed last.
+
+[cols="15%h,35%a,50%a"]
+|===
+|Name
+|The name should be identical to that of the original source. Any information in a parenthesis should be carried to the element description.
+
+The name of a total score or calculated ratio should not contain the name of the score or scale.
+
+For scales or classifications that do not involve calculating a total score, the scale result element should be given the name of the scale or classification.
+|
+[quote.excerpt]
+Original source: Patient touches bed or table with hemiplegic elbow (shortens hemiplegic side and lengthens unaffected side) and returns to starting position +
+Element name: Patient touches bed or table with hemiplegic elbow and returns to starting position
+
+[quote.excerpt]
+"Total score" instead of "CHA2DS2-VASc score"
+
+[quote.excerpt]
+"ACVPU" instead of "ACVPU score"
+
+|Description
+|Add any supplementary information from the original source (usually in the form of footnotes) related to a variable.
+
+If no description is available for an element remove the '*' and leave it empty.
+|
+[IMPORTANT]
+====
+The removal of * is only done by reviewers +
+due to a bug in the archetype editor.
+====
+
+|Numeric variables
+|Elements that are modeled after numeric variables should have:
+
+* Max and Min attributes set when applicable
+* Decimal places should be set by defaul to 3 unless specified otherwise by the original source, or for the needs of better accuracy in consequent calculations.
+* All available units included in the original source
+
+If the element is a total score/ratio and a DV_QUANTITYE is used select the property "Qualified real" and unit "1".
+|
+
+|Variables with multiple selections
+|Use DV_ORDINAL for elements that are modeled after selection variables that are used in the calculation of a total score.
+
+Use DV_CODED_TEXT for elements that are modeled after selection variables that are **not** used in the calculation of a total score.
+|
+[NOTE]
+====
+DV_ORDINAL can be used to also model selection variables +
+with negative values +
+(requires editing the archetype outside of archetype editor).
+
+openEHR has implemented a new type DV_SCALE +
+which allows the modeling of selection +
+variables with decimal values. +
+However this type of element is not available currently +
+in any of the archetype editing tools or +
+supported by the GDL2 editor. +
+Therefore DV_ORDINAL should also be used +
+(requires editing the archetype outside of archetype editor)
+====
+
+[IMPORTANT]
+====
+It will not be possible to open an archetype +
+in the archetype editor after adding +
+a negative or decimal value to an ordinal.
+====
+
+[NOTE]
+====
+In some rare cases DV_ORDINAL might be preferable +
+compared to a DV_CODED_TEXT +
+element, even if it's not used in a total score +
+calculation in order to reduce the complexity +
+of the rules in a GDL2 guideline.
+====
+
+|Value name
+|The name should be identical to that of the original source. Any information in a parenthesis should be carried to the value description.
+
+Elements that use the same names for their values should re-use the existing names (terms) instead of recreating them (same at code).
+|To re-use existing terms for a DV_CODED_TEXT click on the '...' icon and from the new dialog window select the desired names.
+image::https://github.com/gdl-lang/common-clinical-models/blob/master/img/reuse_terms.png[]
+
+It is not possible to re-use existing terms for a DV_ORDINAL within the Archetype Editor. Instead the archetype must be edited outside of archetype editor.
+
+|Value description
+|Add any supplementary information from the original source (usually in the form of footnotes) related to a value.
+
+If no description is available for a value remove the '*' and leave it empty.
+|
+[IMPORTANT]
+====
+The removal of * is only done by reviewers +
+due to a bug in the archetype editor.
+====
+
+|Groups
+|Do not use any grouping for the variables or result(s). The data should be modeled flat. Exceptions to this are scales that require grouping.
+|
+Assessment:
+
+* Activity
+* Respiration
+* Circulation
+
+Results:
+
+* Total score
+
+The above grouping should be avoided
+
+Example of a scale that requires grouping: https://www.mdcalc.com/trunk-impairment-scale#evidence
+
+|Clinical interpretation
+|Only to be added to a score/scale archetype if it is usually part of the formal score/scale representation.
+
+Although the archetype https://ckm.openehr.org/ckm/archetypes/1013.1.176[openEHR-EHR-EVALUATION.health_risk.v1] should be used for the interpretation of a score/scale, that is not possible due to DV_ANY and DV_CHOICE not being supported by the GDL2 editor. Therefore, the interpretation should be modeled in a new EVALUATION archetype. The id of the archetype should contain the same id of the score/scale archetype with the "_assessment" added to it.
+|
+[quote.excerpt]
+openEHR-EHR-OBSERVATION.msofa.v0 +
+openEHR-EHR-EVALUATION.msofa_assessment.v0
 
 |===
