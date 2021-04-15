@@ -4,7 +4,7 @@ Sources used in this guide: https://openehr.atlassian.net/wiki/spaces/healthmod/
 
 == Archetype concept name and ID
 
-All score/scale concepts should be modeled using an OBSERVATION ENTRY.
+All score/scale concepts should be modeled using an OBSERVATION ENTRY and English as the default language.
 
 [cols="15%h,35%d,50%a",stripes=none]
 |===
@@ -165,7 +165,7 @@ image::https://github.com/gdl-lang/common-clinical-models/blob/master/img/nlm_ci
 
 All elements should be listed in the same sequence as the original source. The total score/ratio should always be listed last.
 
-[cols="10%h,45%a,45%a"]
+[cols="15%h,35%a,50%a"]
 |===
 |Name
 |The name should be identical to that of the original source. Any information in a parenthesis should be carried to the element description.
@@ -290,3 +290,25 @@ openEHR-EHR-OBSERVATION.msofa.v0 +
 openEHR-EHR-EVALUATION.msofa_assessment.v0
 
 |===
+
+== Events
+
+If only to be used at a single point in time, set the default event to 'Any point in time event' (0..*) unless it is clinically reasonable to record interval events with multiple records committed over a time period, averages or maximums etc. This is unusual with scores or scales (as opposed to being a common requirement with clinical measurements such as weight or pulse rate).
+
+Add the following text in the description: "Default, unspecified point in time or interval event which may be explicitly defined in a template or at run-time."
+
+image::https://github.com/gdl-lang/common-clinical-models/blob/master/img/archetype_events.png[]
+
+== Protocol
+
+Enable Protocol in the archetype and add a CLUSTER type slot. Name the cluster "Extension".
+
+Add the following text in the description: "Additional information required to extend the model with local content or to align with other reference models or formalisms."
+
+Add the following text in the the comment "For example: local information requirements; or additional metadata to align with FHIR.".
+
+Select "Include all".
+
+image::https://github.com/gdl-lang/common-clinical-models/blob/master/img/archetype_protocol.png[]
+
+image::https://github.com/gdl-lang/common-clinical-models/blob/master/img/archetype_protocol_comment.png[]
