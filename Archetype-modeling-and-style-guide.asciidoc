@@ -1,5 +1,6 @@
 = Scores & Scales
-
+:toc: macro
+:toc-title: Content
 ifdef::env-github[]
 :tip-caption: :bulb:
 :note-caption: :information_source:
@@ -7,6 +8,8 @@ ifdef::env-github[]
 :caution-caption: :fire:
 :warning-caption: :warning:
 endif::[]
+
+toc::[]
 
 Sources used in this guide: https://openehr.atlassian.net/wiki/spaces/healthmod/pages/304742407/Archetype+content+style+guide
 
