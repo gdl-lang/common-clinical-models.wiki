@@ -1,5 +1,10 @@
 = Archetypes publication status
 
+:toc: macro
+:toc-title: Content
+
+toc::[]
+
 == Summary
 
 Archetypes ready for publishing: 22
