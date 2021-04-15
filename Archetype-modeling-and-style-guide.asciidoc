@@ -210,10 +210,10 @@ due to a bug in the archetype editor.
 |Elements that are modeled after numeric variables should have:
 
 * Max and Min attributes set when applicable
-* Decimal places should be set by defaul to 3 unless specified otherwise by the original source, or for the needs of better accuracy in consequent calculations.
+* Decimal places should be set by default to 3 unless specified by the original source, or for the needs of better accuracy in consequent calculations.
 * All available units included in the original source
 
-If the element is a total score/ratio and a DV_QUANTITYE is used select the property "Qualified real" and unit "1".
+If the element is a total score/ratio and a DV_QUANTITY is used select the property "Qualified real" and unit "1".
 |
 
 |Variables with multiple selections
@@ -316,7 +316,7 @@ Enable Protocol in the archetype and add a CLUSTER type slot. Name the cluster "
 
 Add the following text in the description: "Additional information required to extend the model with local content or to align with other reference models or formalisms."
 
-Add the following text in the the comment "For example: local information requirements; or additional metadata to align with FHIR.".
+Add the following text in the comment "For example: local information requirements; or additional metadata to align with FHIR.".
 
 Select "Include all".
 
