@@ -1,5 +1,4 @@
 = Archetypes publication status
-
 :toc: macro
 :toc-title: Content
 
