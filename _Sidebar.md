@@ -5,5 +5,6 @@
   * [Data elements](https://github.com/gdl-lang/common-clinical-models/wiki/Archetype-modeling-and-style-guide#data-elements)
   * [Events](https://github.com/gdl-lang/common-clinical-models/wiki/Archetype-modeling-and-style-guide#events)
   * [Protocol](https://github.com/gdl-lang/common-clinical-models/wiki/Archetype-modeling-and-style-guide#protocol)
+* [Archetypes publication status](https://github.com/gdl-lang/common-clinical-models/wiki/Archetypes-publication-status)
 * [Contact Us](https://github.com/gdl-lang/common-clinical-models/wiki/Contact-Us)
 * [Disclaimer](https://github.com/gdl-lang/common-clinical-models/wiki/Disclaimer)
