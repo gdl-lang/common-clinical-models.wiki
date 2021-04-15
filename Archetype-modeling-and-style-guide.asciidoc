@@ -1,5 +1,13 @@
 = Scores & Scales
 
+ifdef::env-github[]
+:tip-caption: :bulb:
+:note-caption: :information_source:
+:important-caption: :heavy_exclamation_mark:
+:caution-caption: :fire:
+:warning-caption: :warning:
+endif::[]
+
 Sources used in this guide: https://openehr.atlassian.net/wiki/spaces/healthmod/pages/304742407/Archetype+content+style+guide
 
 == Archetype concept name and ID
@@ -226,7 +234,7 @@ Therefore DV_ORDINAL should also be used +
 (requires editing the archetype outside of archetype editor)
 ====
 
-[IMPORTANT]
+[CAUTION]
 ====
 It will not be possible to open an archetype +
 in the archetype editor after adding +
@@ -297,7 +305,7 @@ If only to be used at a single point in time, set the default event to 'Any poin
 
 Add the following text in the description: "Default, unspecified point in time or interval event which may be explicitly defined in a template or at run-time."
 
-image::https://github.com/gdl-lang/common-clinical-models/blob/master/img/archetype_events.png[]
+image::https://github.com/gdl-lang/common-clinical-models/blob/master/img/archetype_events.png[width=700]
 
 == Protocol
 
@@ -309,6 +317,6 @@ Add the following text in the the comment "For example: local information requir
 
 Select "Include all".
 
-image::https://github.com/gdl-lang/common-clinical-models/blob/master/img/archetype_protocol.png[]
+image::https://github.com/gdl-lang/common-clinical-models/blob/master/img/archetype_protocol.png[width=700]
 
-image::https://github.com/gdl-lang/common-clinical-models/blob/master/img/archetype_protocol_comment.png[]
+image::https://github.com/gdl-lang/common-clinical-models/blob/master/img/archetype_protocol_comment.png[width=700]
