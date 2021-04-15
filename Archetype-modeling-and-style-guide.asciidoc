@@ -165,7 +165,7 @@ image::https://github.com/gdl-lang/common-clinical-models/blob/master/img/nlm_ci
 
 All elements should be listed in the same sequence as the original source. The total score/ratio should always be listed last.
 
-[cols="15%h,35%a,50%a"]
+[cols="10%h,45%a,45%a"]
 |===
 |Name
 |The name should be identical to that of the original source. Any information in a parenthesis should be carried to the element description.
