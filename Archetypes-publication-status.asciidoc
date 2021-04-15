@@ -1,4 +1,4 @@
-= Some title
+= Archetypes publication status
 
 == Summary
 
