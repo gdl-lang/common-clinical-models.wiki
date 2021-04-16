@@ -6,7 +6,7 @@ toc::[]
 
 == Summary
 
-Archetypes ready for publishing: 25
+Archetypes ready for publishing: 27
 
 Archetypes Published: 1
 
@@ -114,6 +114,14 @@ Archetypes Published: 1
 |openEHR-EHR-OBSERVATION.ohfrs.v0
 |Ottawa Heart Failure Risk Scale (OHFRS)
 |https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Ottawa_Heart_Failure_Risk_Scale_OHFRS_guideline/1?language=en[OHFRS]
+
+|openEHR-EHR-OBSERVATION.mcdonald_criteria_for_ms.v0
+|McDonald criteria for multiple sclerosis
+|https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Mcdonald_ms_2017_guideline/1?language=en[McDonald criteria for ms]
+
+|openEHR-EHR-OBSERVATION.risk_e.v0
+|RISK-E score
+|https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/BED_Calculator_guideline/1?language=en[RiskE Score for Cardiac Surgery in Active Infective Endocarditis]
 
 |===
 
