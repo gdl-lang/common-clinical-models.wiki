@@ -8,6 +8,18 @@
 * [Archetypes publication status](https://github.com/gdl-lang/common-clinical-models/wiki/Archetypes-publication-status)
   * [Summary](https://github.com/gdl-lang/common-clinical-models/wiki/Archetypes-publication-status#summary)
   * [Archetypes ready for publication](https://github.com/gdl-lang/common-clinical-models/wiki/Archetypes-publication-status#archetypes-ready-for-publication)
+    * [Cardiology](https://github.com/gdl-lang/common-clinical-models/wiki/Archetypes-publication-status#cardiology)
+    * [Dermatology](https://github.com/gdl-lang/common-clinical-models/wiki/Archetypes-publication-status#dermatology)
+    * [Emergency Medicine
+](https://github.com/gdl-lang/common-clinical-models/wiki/Archetypes-publication-status#emergency-medicine)
+    * [Gastroenterology](https://github.com/gdl-lang/common-clinical-models/wiki/Archetypes-publication-status#gastroenterology)
+    * [Neurology](https://github.com/gdl-lang/common-clinical-models/wiki/Archetypes-publication-status#neurology)
+    * [Nephrology](https://github.com/gdl-lang/common-clinical-models/wiki/Archetypes-publication-status#nephrology)
+    * [Oncology](https://github.com/gdl-lang/common-clinical-models/wiki/Archetypes-publication-status#oncology)
+    * [Pediatrics](https://github.com/gdl-lang/common-clinical-models/wiki/Archetypes-publication-status#pediatrics)
+    * [Surgery](https://github.com/gdl-lang/common-clinical-models/wiki/Archetypes-publication-status#surgery)
+    * [Trauma Care
+](https://github.com/gdl-lang/common-clinical-models/wiki/Archetypes-publication-status#trauma-care)
   * [Published archetypes](https://github.com/gdl-lang/common-clinical-models/wiki/Archetypes-publication-status#published-archetypes)
 * [Contact Us](https://github.com/gdl-lang/common-clinical-models/wiki/Contact-Us)
 * [Disclaimer](https://github.com/gdl-lang/common-clinical-models/wiki/Disclaimer)
