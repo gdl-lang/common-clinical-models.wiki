@@ -223,9 +223,8 @@ Use DV_CODED_TEXT for elements that are modeled after selection variables that a
 |
 [NOTE]
 ====
-DV_ORDINAL can be used to also model selection variables +
-with negative values +
-(requires editing the archetype outside of archetype editor).
+DV_ORDINAL can be used to model selection variables +
+with negative values
 
 openEHR has implemented a new type DV_SCALE +
 which allows the modeling of selection +
