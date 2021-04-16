@@ -241,7 +241,7 @@ Therefore DV_ORDINAL should also be used +
 ====
 It will not be possible to open an archetype +
 in the archetype editor after adding +
-a negative or decimal value to an ordinal.
+a decimal value to an ordinal.
 ====
 
 [NOTE]
