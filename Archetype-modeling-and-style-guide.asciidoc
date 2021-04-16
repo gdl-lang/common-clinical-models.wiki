@@ -199,12 +199,17 @@ Element name: Patient touches bed or table with hemiplegic elbow and returns to 
 |Add any supplementary information from the original source (usually in the form of footnotes) related to a variable.
 
 If no description is available for an element remove the '*' and leave it empty.
+
+Add the following text in the description of a Total score: "The total sum of each component parameter for the 'NAME OF SCORE/SCALE' "
 |
 [IMPORTANT]
 ====
 The removal of * is only done by reviewers +
 due to a bug in the archetype editor.
 ====
+
+[quote.excerpt]
+"The total sum of each component parameter for the Aldrete score."
 
 |Numeric variables
 |Elements that are modeled after numeric variables should have:
