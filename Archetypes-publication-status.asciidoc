@@ -74,6 +74,10 @@ Archetypes Published: 1
 |Mumtaz score
 |https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Mumtaz_score_for_readmission_in_cirrhosis/1?language=en[Mumtaz score for readmission in cirrhosis]
 
+|openEHR-EHR-OBSERVATION.tg18_cholecystitis.v0
+|Tokyo guidelines for acute cholecystitis 2018 (TG18)
+|https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Tokyo_Guidelines_Acute_Cholecystitis_2018_guideline/1?language=en[Tokyo Guidelines for Acute Cholecystitis 2018]
+
 |===
 
 === Neurology
@@ -100,10 +104,6 @@ Archetypes Published: 1
 |openEHR-EHR-OBSERVATION.sich.v0
 |Secondary Intracerebral Hemorrhage (sICH) score
 |https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/sICH_Score_guideline/1?language=en[sICH Score]
-
-|openEHR-EHR-OBSERVATION.tg18_cholecystitis.v0
-|Tokyo guidelines for acute cholecystitis 2018 (TG18)
-|https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Tokyo_Guidelines_Acute_Cholecystitis_2018_guideline/1?language=en[Tokyo Guidelines for Acute Cholecystitis 2018]
 
 |openEHR-EHR-OBSERVATION.mcdonald_criteria_for_ms.v0
 |McDonald criteria for multiple sclerosis
