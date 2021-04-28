@@ -6,7 +6,7 @@ toc::[]
 
 == Summary
 
-Archetypes ready for publishing: 28
+Archetypes ready for publishing: 32
 
 Archetypes Published: 1
 
@@ -24,6 +24,10 @@ Archetypes Published: 1
 |openEHR-EHR-OBSERVATION.ohfrs.v0
 |Ottawa Heart Failure Risk Scale (OHFRS)
 |https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Ottawa_Heart_Failure_Risk_Scale_OHFRS_guideline/1?language=en[OHFRS]
+
+|openEHR-EHR-OBSERVATION.save_score.v0
+|Survival after Veno-Arterial ECMO (SAVE) score
+|https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/SAVE_score/1?language=en[SAVE score]
 
 |===
 
@@ -55,6 +59,10 @@ Archetypes Published: 1
 |NEDOCS score
 |https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/NEDOCS_score_for_emergency_department_overcrowding/1?language=en[NEDOCS score for emergency department overcrowding]
 
+|openEHR-EHR-OBSERVATION.pss_3.v0
+|Patient Safety Screener 3 (PSS-3)
+|https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/PSS_3_guideline/1?language=en[Patient Safety Screener 3 (PSS-3)]
+
 |openEHR-EHR-OBSERVATION.sgarbossa.v0
 |Sgarbossa's criteria
 |https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Sgarbossas_criteria_for_MI_in_LBBB/1?language=en[Sgarbossa's criteria for MI in LBBB]
@@ -66,17 +74,21 @@ Archetypes Published: 1
 |===
 |Archetype ID|Archetype Concept|Guideline
 
-|openEHR-EHR-OBSERVATION.wexner.v0
-|Wexner score for Obstructed Defecation Syndrome (ODS)
-|https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Wexner_score_ODS/1?language=en[Wexner Score for Obstructed Defecation Syndrome (ODS)]
-
 |openEHR-EHR-OBSERVATION.mumtaz.v0
 |Mumtaz score
 |https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Mumtaz_score_for_readmission_in_cirrhosis/1?language=en[Mumtaz score for readmission in cirrhosis]
 
+|openEHR-EHR-OBSERVATION.aih_score_revised.v0
+|Revised original score for Autoimmune Hepatitis (AIH)
+|https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/AIH_Revised_Original_Score_guideline/1?language=en[Revised Original Score for Autoimmune Hepatitis (AIH)]
+
 |openEHR-EHR-OBSERVATION.tg18_cholecystitis.v0
 |Tokyo guidelines for acute cholecystitis 2018 (TG18)
 |https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Tokyo_Guidelines_Acute_Cholecystitis_2018_guideline/1?language=en[Tokyo Guidelines for Acute Cholecystitis 2018]
+
+|openEHR-EHR-OBSERVATION.wexner.v0
+|Wexner score for Obstructed Defecation Syndrome (ODS)
+|https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Wexner_score_ODS/1?language=en[Wexner Score for Obstructed Defecation Syndrome (ODS)]
 
 |===
 
@@ -108,6 +120,10 @@ Archetypes Published: 1
 |openEHR-EHR-OBSERVATION.mcdonald_criteria_for_ms.v0
 |McDonald criteria for multiple sclerosis
 |https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Mcdonald_ms_2017_guideline/1?language=en[McDonald criteria for ms]
+
+|openEHR-EHR-OBSERVATION.moca.v0
+|Montreal Cognitive Assessment (MoCA)
+|https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/MoCA_guideline/1?language=en[Montreal Cognitive Assessment (MoCA)]
 
 |===
 
