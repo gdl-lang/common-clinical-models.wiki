@@ -25,7 +25,7 @@ Archetypes Published: 1
 |Ottawa Heart Failure Risk Scale (OHFRS)
 |https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Ottawa_Heart_Failure_Risk_Scale_OHFRS_guideline/1?language=en[OHFRS]
 
-|openEHR-EHR-OBSERVATION.save_score.v0
+|openEHR-EHR-OBSERVATION.save.v0
 |Survival after Veno-Arterial ECMO (SAVE) score
 |https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/SAVE_score/1?language=en[SAVE score]
 
