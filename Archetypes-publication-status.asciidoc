@@ -6,7 +6,7 @@ toc::[]
 
 == Summary
 
-Archetypes ready for publishing: 32
+Archetypes ready for publishing: 29
 
 Archetypes Published: 4
 
@@ -101,10 +101,6 @@ Archetypes Published: 4
 |Trunk Impairment Scale (TIP)
 |https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/trunk_impairment_scale/0?language=en[Trunk Impairment Scale]
 
-|openEHR-EHR-OBSERVATION.alsfrs_r.v0
-|Revised Amyotrophic Lateral Sclerosis Functional Rating Scale (ALSFRS-R)
-|https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/ALSFRS-R_guideline/1?language=en[ALSFRS-R]
-
 |openEHR-EHR-OBSERVATION.rope.v0
 |Risk of Paradoxical Embolism (RoPE) score
 |https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/RoPE_Score_guideline/1?language=en[RoPE Score]
@@ -147,17 +143,9 @@ Archetypes Published: 4
 |PREVAIL model for prostate cancer survival
 |https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/PREVAIL_Model_guideline/1?language=en[PREVAIL model]
 
-|openEHR-EHR-OBSERVATION.mskcc_motzer.v0
-|Memorial Sloan-Kettering Cancer Center (MSKCC/Motzer) score
-|https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/MSKCC_Motzer_Score_guideline/1?language=en[MSKCC/Motzer Score]
-
 |openEHR-EHR-OBSERVATION.r_iss.v0
 |Revised Multiple Myeloma International Staging System (R-ISS)
 |https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/R-ISS_guideline/1?language=en[R-ISS]
-
-|openEHR-EHR-OBSERVATION.reach_b.v0
-|REACH-B score
-|https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/REACH_B_Score_guideline/1?language=en[REACH-B Score]
 
 |openEHR-EHR-OBSERVATION.mrecist.v0
 |Modified Response Evaluation Criteria in Solid Tumors (mRECIST)
