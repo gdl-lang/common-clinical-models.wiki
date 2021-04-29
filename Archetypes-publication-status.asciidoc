@@ -8,7 +8,7 @@ toc::[]
 
 Archetypes ready for publishing: 32
 
-Archetypes Published: 1
+Archetypes Published: 4
 
 == Archetypes ready for publication
 
@@ -218,5 +218,20 @@ Archetypes Published: 1
 |Aldrete score
 |https://ckm.openehr.org/ckm/archetypes/1013.1.5250[openEHR International CKM]
 |https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Aldrete_score/1?language=en[Aldrete score]
+
+|openEHR-EHR-OBSERVATION.alsfrs_r.v0
+|Revised Amyotrophic Lateral Sclerosis Functional Rating Scale (ALSFRS-R)
+|https://ckm.openehr.org/ckm/archetypes/1013.1.5399[openEHR International CKM]
+|https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/ALSFRS-R_guideline/1?language=en[ALSFRS-R]
+
+|openEHR-EHR-OBSERVATION.reach_b.v0
+|REACH-B score
+|https://ckm.openehr.org/ckm/archetypes/1013.1.5397[openEHR International CKM]
+|https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/REACH_B_Score_guideline/1?language=en[REACH-B Score]
+
+|openEHR-EHR-OBSERVATION.mskcc_motzer.v0
+|Memorial Sloan-Kettering Cancer Center (MSKCC/Motzer) score
+|https://ckm.openehr.org/ckm/archetypes/1013.1.5398[openEHR International CKM]
+|https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/MSKCC_Motzer_Score_guideline/1?language=en[MSKCC/Motzer Score]
 
 |===
