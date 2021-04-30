@@ -183,7 +183,7 @@ Archetypes Published: 4
 
 |openEHR-EHR-OBSERVATION.risk_e.v0
 |RISK-E score
-|https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/BED_Calculator_guideline/1?language=en[RiskE Score for Cardiac Surgery in Active Infective Endocarditis]
+|https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/RiskE_Score_guideline/1?language=en[RiskE Score for Cardiac Surgery in Active Infective Endocarditis]
 |===
 
 === Trauma Care
