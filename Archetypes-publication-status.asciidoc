@@ -121,6 +121,10 @@ Archetypes Published: 4
 |Montreal Cognitive Assessment (MoCA)
 |https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/MoCA_guideline/1?language=en[Montreal Cognitive Assessment (MoCA)]
 
+|openEHR-EHR-OBSERVATION.nihss.v0
+|NIH Stroke Scale (NIHSS)
+|https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/NIHSS_calculator.v1.0/1.0.0?language=en[National Institutes of Health Stroke Scale (en)], https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/NIHSS_calculator.v1.0/1.0.0?language=sv[(sv)]
+
 |===
 
 === Nephrology
