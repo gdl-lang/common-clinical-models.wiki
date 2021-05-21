@@ -6,7 +6,7 @@ toc::[]
 
 == Summary
 
-Archetypes ready for publishing: 30
+Archetypes ready for publishing: 31
 
 Archetypes Published: 4
 
@@ -89,6 +89,17 @@ Archetypes Published: 4
 |openEHR-EHR-OBSERVATION.wexner.v0
 |Wexner score for Obstructed Defecation Syndrome (ODS)
 |https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Wexner_score_ODS/1?language=en[Wexner Score for Obstructed Defecation Syndrome (ODS)]
+
+|===
+
+=== Intensive Care
+
+|===
+|Archetype ID|Archetype Concept|Guideline
+
+|openEHR-EHR-OBSERVATION.apache_ii.v0
+|Acute Physiology And Chronic Health Evaluation (APACHE) II Score
+|https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/APACHE_II_calculator.v1.0/1.0.0?language=en[APACHE II]
 
 |===
 
