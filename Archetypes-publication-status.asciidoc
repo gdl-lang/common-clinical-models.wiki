@@ -6,7 +6,7 @@ toc::[]
 
 == Summary
 
-Archetypes ready for publishing: 32
+Archetypes ready for publishing: 33
 
 Archetypes Published: 4
 
@@ -85,6 +85,10 @@ Archetypes Published: 4
 |openEHR-EHR-OBSERVATION.aih_score_revised.v0
 |Revised original score for Autoimmune Hepatitis (AIH)
 |https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/AIH_Revised_Original_Score_guideline/1?language=en[Revised Original Score for Autoimmune Hepatitis (AIH)]
+
+|openEHR-EHR-OBSERVATION.balthazar.v0
+|Balthazar score
+|https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Balthazar_score_guideline/1?language=en[Balthazar score]
 
 |openEHR-EHR-OBSERVATION.tg18_cholecystitis.v0
 |Tokyo guidelines for acute cholecystitis 2018 (TG18)
