@@ -6,7 +6,7 @@ toc::[]
 
 == Summary
 
-Archetypes ready for publishing: 33
+Archetypes ready for publishing: 34
 
 Archetypes Published: 4
 
