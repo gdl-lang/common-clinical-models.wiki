@@ -40,6 +40,10 @@ Archetypes Published: 4
 |Urticaria Activity Score (UAS)
 |https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/UAS_guideline/1?language=en[UAS]
 
+|openEHR-EHR-OBSERVATION.scorad.v0
+|SCORing Atopic Dermatitis (SCORAD)
+|https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/SCORAD_guideline/1?language=en[SCORAD]
+
 |===
 
 === Emergency Medicine
