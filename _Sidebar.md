@@ -13,6 +13,7 @@
     * [Emergency Medicine
 ](https://github.com/gdl-lang/common-clinical-models/wiki/Archetypes-publication-status#emergency-medicine)
     * [Gastroenterology](https://github.com/gdl-lang/common-clinical-models/wiki/Archetypes-publication-status#gastroenterology)
+    * [Geriatrics](https://github.com/gdl-lang/common-clinical-models/wiki/Archetypes-publication-status#geriatrics)
     * [Neurology](https://github.com/gdl-lang/common-clinical-models/wiki/Archetypes-publication-status#neurology)
     * [Nephrology](https://github.com/gdl-lang/common-clinical-models/wiki/Archetypes-publication-status#nephrology)
     * [Oncology](https://github.com/gdl-lang/common-clinical-models/wiki/Archetypes-publication-status#oncology)
