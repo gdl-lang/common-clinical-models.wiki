@@ -100,6 +100,17 @@ Archetypes Published: 4
 
 |===
 
+=== Geriatrics
+
+|===
+|Archetype ID|Archetype Concept|Guideline
+
+|openEHR-EHR-OBSERVATION.norton.v0
+|Norton score for pressure ulcer risk
+|https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Norton_Score/1?language=en[Norton score]
+
+|===
+
 === Intensive Care
 
 |===
