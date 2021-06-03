@@ -1,4 +1,4 @@
-= Archetypes publication status
+= Archetypes sharing status
 :toc: macro
 :toc-title: Content
 
@@ -6,11 +6,11 @@ toc::[]
 
 == Summary
 
-Archetypes ready for publishing: 32
+Archetypes ready for sharing: 32
 
-Archetypes Published: 6
+Archetypes shared: 6
 
-== Archetypes ready for publication
+== Archetypes ready for sharing
 
 === Cardiology
 
@@ -223,10 +223,10 @@ Archetypes Published: 6
 
 |===
 
-== Published archetypes
+== Shared archetypes
 
 |===
-|Archetype ID|Archetype Concept|Published space|Guideline
+|Archetype ID|Archetype Concept|Shared space|Guideline
 
 |openEHR-EHR-OBSERVATION.aldrete_score.v0
 |Aldrete score
