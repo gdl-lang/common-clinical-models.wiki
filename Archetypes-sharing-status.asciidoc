@@ -254,7 +254,7 @@ Archetypes shared: 6
 |https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/R-ISS_calculator/1?language=en[R-ISS]
 
 |openEHR-EHR-OBSERVATION.trunk_impairment_scale.v0
-|Trunk Impairment Scale (TIP)
+|Trunk Impairment Scale (TIS)
 |https://ckm.openehr.org/ckm/archetypes/1013.1.5461[openEHR International CKM]
-|https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/trunk_impairment_scale/0?language=en[Trunk Impairment Scale]
+|https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/TIS_calculator/1?language=en[Trunk Impairment Scale]
 |===
