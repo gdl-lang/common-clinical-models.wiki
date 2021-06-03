@@ -6,9 +6,9 @@ toc::[]
 
 == Summary
 
-Archetypes ready for publishing: 34
+Archetypes ready for publishing: 33
 
-Archetypes Published: 4
+Archetypes Published: 5
 
 == Archetypes ready for publication
 
@@ -177,10 +177,6 @@ Archetypes Published: 4
 |PREVAIL model for prostate cancer survival
 |https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/PREVAIL_Model_guideline/1?language=en[PREVAIL model]
 
-|openEHR-EHR-OBSERVATION.r_iss.v0
-|Revised Multiple Myeloma International Staging System (R-ISS)
-|https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/R-ISS_guideline/1?language=en[R-ISS]
-
 |openEHR-EHR-OBSERVATION.mrecist.v0
 |Modified Response Evaluation Criteria in Solid Tumors (mRECIST)
 |https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/mRECIST/1?language=en[mRECIST]
@@ -256,4 +252,8 @@ Archetypes Published: 4
 |https://ckm.openehr.org/ckm/archetypes/1013.1.5398[openEHR International CKM]
 |https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/MSKCC_Motzer_Score_guideline/1?language=en[MSKCC/Motzer Score]
 
+|openEHR-EHR-OBSERVATION.iss.v0, openEHR-EHR-OBSERVATION.iss-revised.v0
+|Revised Multiple Myeloma International Staging System (R-ISS)
+|https://ckm.openehr.org/ckm/archetypes/1013.1.5455[openEHR International CKM - ISS], https://ckm.openehr.org/ckm/archetypes/1013.1.5456[openEHR International CKM - R-ISS]
+|https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/R-ISS_guideline/1?language=en[R-ISS]
 |===
