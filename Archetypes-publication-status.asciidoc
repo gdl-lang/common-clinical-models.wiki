@@ -6,9 +6,9 @@ toc::[]
 
 == Summary
 
-Archetypes ready for publishing: 33
+Archetypes ready for publishing: 32
 
-Archetypes Published: 5
+Archetypes Published: 6
 
 == Archetypes ready for publication
 
@@ -126,10 +126,6 @@ Archetypes Published: 5
 
 |===
 |Archetype ID|Archetype Concept|Guideline
-
-|openEHR-EHR-OBSERVATION.trunk_impairment_scale.v0
-|Trunk Impairment Scale (TIP)
-|https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/trunk_impairment_scale/0?language=en[Trunk Impairment Scale]
 
 |openEHR-EHR-OBSERVATION.rope.v0
 |Risk of Paradoxical Embolism (RoPE) score
@@ -256,4 +252,9 @@ Archetypes Published: 5
 |Revised Multiple Myeloma International Staging System (R-ISS)
 |https://ckm.openehr.org/ckm/archetypes/1013.1.5455[openEHR International CKM - ISS], https://ckm.openehr.org/ckm/archetypes/1013.1.5456[openEHR International CKM - R-ISS]
 |https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/R-ISS_guideline/1?language=en[R-ISS]
+
+|openEHR-EHR-OBSERVATION.trunk_impairment_scale.v0
+|Trunk Impairment Scale (TIP)
+|https://ckm.openehr.org/ckm/archetypes/1013.1.5461[openEHR International CKM]
+|https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/trunk_impairment_scale/0?language=en[Trunk Impairment Scale]
 |===
