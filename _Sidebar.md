@@ -21,6 +21,6 @@
     * [Surgery](https://github.com/gdl-lang/common-clinical-models/wiki/Archetypes-sharing-status#surgery)
     * [Trauma Care
 ](https://github.com/gdl-lang/common-clinical-models/wiki/Archetypes-sharing-status#trauma-care)
-  * [Shared archetypes](https://github.com/gdl-lang/common-clinical-models/wiki/Archetypes-sharing-status#published-archetypes)
+  * [Shared archetypes](https://github.com/gdl-lang/common-clinical-models/wiki/Archetypes-sharing-status#shared-archetypes)
 * [Contact Us](https://github.com/gdl-lang/common-clinical-models/wiki/Contact-Us)
 * [Disclaimer](https://github.com/gdl-lang/common-clinical-models/wiki/Disclaimer)
