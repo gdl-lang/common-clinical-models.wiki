@@ -6,7 +6,7 @@ toc::[]
 
 == Summary
 
-Archetypes ready for sharing: 32
+Archetypes ready for sharing: 33
 
 Archetypes shared: 6
 
@@ -220,6 +220,10 @@ Archetypes shared: 6
 |openEHR-EHR-OBSERVATION.pediatric_nexus_ii_head_ct_decision.v0
 |Pediatric NEXUS II head CT decision
 |https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Pediatric_NEXUS_II_Head_CT_Decision_guideline/1?language=en[Pediatric NEXUS II Head CT Decision]
+
+|openEHR-EHR-OBSERVATION.fast.v0
+|Focused Assessment with Sonography for Trauma (FAST)
+|https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/FAST_calculator/1?language=en[FAST]
 
 |===
 
