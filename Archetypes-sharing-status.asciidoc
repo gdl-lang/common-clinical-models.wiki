@@ -6,7 +6,7 @@ toc::[]
 
 == Summary
 
-Archetypes ready for sharing: 35
+Archetypes ready for sharing: 36
 
 Archetypes shared: 6
 
@@ -19,7 +19,7 @@ Archetypes shared: 6
 
 |openEHR-EHR-OBSERVATION.detsky_cardiac_risk
 |Detsky cardiac risk index
-|https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/guideline/Detsky_cardiac?version=1&languageCode=en
+|https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/guideline/Detsky_cardiac_risk_index?version=1&languageCode=en
 
 |openEHR-EHR-OBSERVATION.he_macs.v0
 |History and Electrocardiogram-only Manchester Acute Coronary Syndromes (HE-MACS)
@@ -203,6 +203,17 @@ Archetypes shared: 6
 |openEHR-EHR-OBSERVATION.wat.v0
 |Withdrawal assessment tool (WAT-1) for pediatric withdrawal
 |https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Withdrawal_Assessment_Tool_for_pediatric_withdrawal/1?language=en[Withdrawal Assessment Tool (WAT-1) for Pediatric Withdrawal]
+
+|===
+
+=== Primary care
+
+|===
+|Archetype ID|Archetype Concept|Guideline
+
+|openEHR-EHR-OBSERVATION.lefs
+|Lower Extremity Functional Scale (LEFS)
+|https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/guideline/LEFS?version=1&languageCode=en
 
 |===
 
