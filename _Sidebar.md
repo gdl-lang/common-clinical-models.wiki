@@ -19,6 +19,7 @@
     * [Nephrology](https://github.com/gdl-lang/common-clinical-models/wiki/Archetypes-sharing-status#nephrology)
     * [Oncology](https://github.com/gdl-lang/common-clinical-models/wiki/Archetypes-sharing-status#oncology)
     * [Pediatrics](https://github.com/gdl-lang/common-clinical-models/wiki/Archetypes-sharing-status#pediatrics)
+    * [Primary care](https://github.com/gdl-lang/common-clinical-models/wiki/Archetypes-sharing-status#primary care)
     * [Rheumatology](https://github.com/gdl-lang/common-clinical-models/wiki/Archetypes-sharing-status#rheumatology)
     * [Surgery](https://github.com/gdl-lang/common-clinical-models/wiki/Archetypes-sharing-status#surgery)
     * [Trauma Care
