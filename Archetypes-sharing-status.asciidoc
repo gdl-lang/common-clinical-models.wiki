@@ -6,7 +6,7 @@ toc::[]
 
 == Summary
 
-Archetypes ready for sharing: 33
+Archetypes ready for sharing: 35
 
 Archetypes shared: 6
 
@@ -16,6 +16,10 @@ Archetypes shared: 6
 
 |===
 |Archetype ID|Archetype Concept|Guideline
+
+|openEHR-EHR-OBSERVATION.detsky_cardiac_risk
+|Detsky cardiac risk index
+|https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/guideline/Detsky_cardiac?version=1&languageCode=en
 
 |openEHR-EHR-OBSERVATION.he_macs.v0
 |History and Electrocardiogram-only Manchester Acute Coronary Syndromes (HE-MACS)
@@ -93,6 +97,10 @@ Archetypes shared: 6
 |openEHR-EHR-OBSERVATION.tg18_cholecystitis.v0
 |Tokyo guidelines for acute cholecystitis 2018 (TG18)
 |https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Tokyo_Guidelines_Acute_Cholecystitis_2018_guideline/1?language=en[Tokyo Guidelines for Acute Cholecystitis 2018]
+
+|openEHR-EHR-OBSERVATION.glasgow_pancreatitis
+|Glasgow pancreatitis score
+|https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/guideline/Glasgow_Pancreatitis_score?version=1&languageCode=en
 
 |openEHR-EHR-OBSERVATION.wexner.v0
 |Wexner score for Obstructed Defecation Syndrome (ODS)
@@ -195,6 +203,17 @@ Archetypes shared: 6
 |openEHR-EHR-OBSERVATION.wat.v0
 |Withdrawal assessment tool (WAT-1) for pediatric withdrawal
 |https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Withdrawal_Assessment_Tool_for_pediatric_withdrawal/1?language=en[Withdrawal Assessment Tool (WAT-1) for Pediatric Withdrawal]
+
+|===
+
+=== Rheumatology
+
+|===
+|Archetype ID|Archetype Concept|Guideline
+
+|openEHR-EHR-OBSERVATION.basfi
+|Bath Ankylosing Spondylitis Functional Index (BASFI)
+|https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/BASFI_score_guideline/1?language=en
 
 |===
 
