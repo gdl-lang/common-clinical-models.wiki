@@ -189,6 +189,10 @@ Archetypes shared: 6
 |===
 |Archetype ID|Archetype Concept|Guideline
 
+openEHR-EHR-OBSERVATION.acr_ti_rads.v0
+|ACR TI-RADS Calculator for Thyroid Nodules
+|https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/ACR_TI-RADS_calculator/1?language=en[ACR TI-RADS Calculator for Thyroid Nodules]
+
 |openEHR-EHR-OBSERVATION.mascc.v0
 |Febrile neutropenia MASCC score
 |https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/MASCC_risk_index/1?language=en[MASCC score]
