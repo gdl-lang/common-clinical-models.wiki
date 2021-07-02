@@ -6,7 +6,7 @@ toc::[]
 
 == Summary
 
-Archetypes ready for sharing: 40
+Archetypes ready for sharing: 41
 
 Archetypes shared: 6
 
@@ -32,6 +32,10 @@ Archetypes shared: 6
 |openEHR-EHR-OBSERVATION.save.v0
 |Survival after Veno-Arterial ECMO (SAVE) score
 |https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/SAVE_score/1?language=en[SAVE score]
+
+|openEHR-EHR-OBSERVATION.t_macs.v0
+|Troponin-only Manchester Acute Coronary Syndromes (T-MACS) Decision Aid
+|https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/T_MACS/1?language=en[T-MACS]
 
 |===
 
@@ -241,6 +245,10 @@ Archetypes shared: 6
 |openEHR-EHR-OBSERVATION.basfi.v0
 |Bath Ankylosing Spondylitis Functional Index (BASFI)
 |https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/BASFI_score_guideline/1?language=en[BASFI]
+
+|openEHR-EHR-OBSERVATION.sledai_2k.v0
+|Systemic Lupus Erythematosus Disease Activity Index 2000 (SLEDAI-2K)
+|https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/SLEDAI-2K/1?language=en[SLEDAI-2K]
 
 |===
 
