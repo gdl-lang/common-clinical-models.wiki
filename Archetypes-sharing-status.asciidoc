@@ -6,7 +6,7 @@ toc::[]
 
 == Summary
 
-Archetypes ready for sharing: 36
+Archetypes ready for sharing: 40
 
 Archetypes shared: 6
 
@@ -17,7 +17,7 @@ Archetypes shared: 6
 |===
 |Archetype ID|Archetype Concept|Guideline
 
-|openEHR-EHR-OBSERVATION.detsky_cardiac_risk
+|openEHR-EHR-OBSERVATION.detsky_cardiac_risk.v0
 |Detsky cardiac risk index
 |https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/guideline/Detsky_cardiac_risk_index?version=1&languageCode=en
 
@@ -67,6 +67,10 @@ Archetypes shared: 6
 |NEDOCS score
 |https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/NEDOCS_score_for_emergency_department_overcrowding/1?language=en[NEDOCS score for emergency department overcrowding]
 
+|openEHR-EHR-OBSERVATION.pedocs.v0
+|PEDOCS score
+|https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Pediatric_emergency_department_overcrowding_scale_PEDOCS/1?language=en
+
 |openEHR-EHR-OBSERVATION.pss_3.v0
 |Patient Safety Screener 3 (PSS-3)
 |https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/PSS_3_guideline/1?language=en[Patient Safety Screener 3 (PSS-3)]
@@ -82,10 +86,6 @@ Archetypes shared: 6
 |===
 |Archetype ID|Archetype Concept|Guideline
 
-|openEHR-EHR-OBSERVATION.mumtaz.v0
-|Mumtaz score
-|https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Mumtaz_score_for_readmission_in_cirrhosis/1?language=en[Mumtaz score for readmission in cirrhosis]
-
 |openEHR-EHR-OBSERVATION.aih_score_revised.v0
 |Revised original score for Autoimmune Hepatitis (AIH)
 |https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/AIH_Revised_Original_Score_guideline/1?language=en[Revised Original Score for Autoimmune Hepatitis (AIH)]
@@ -94,11 +94,19 @@ Archetypes shared: 6
 |Balthazar score
 |https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Balthazar_score_guideline/1?language=en[Balthazar score]
 
+|openEHR-EHR-OBSERVATION.mayo.v0
+|Mayo score for ulcaerative colitis
+|https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Mayo_score_ulcerative_colitis/1?language=en
+
+|openEHR-EHR-OBSERVATION.mumtaz.v0
+|Mumtaz score
+|https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Mumtaz_score_for_readmission_in_cirrhosis/1?language=en[Mumtaz score for readmission in cirrhosis]
+
 |openEHR-EHR-OBSERVATION.tg18_cholecystitis.v0
 |Tokyo guidelines for acute cholecystitis 2018 (TG18)
 |https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Tokyo_Guidelines_Acute_Cholecystitis_2018_guideline/1?language=en[Tokyo Guidelines for Acute Cholecystitis 2018]
 
-|openEHR-EHR-OBSERVATION.glasgow_pancreatitis
+|openEHR-EHR-OBSERVATION.glasgow_pancreatitis.v0
 |Glasgow pancreatitis score
 |https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/guideline/Glasgow_Pancreatitis_score?version=1&languageCode=en
 
@@ -177,6 +185,10 @@ Archetypes shared: 6
 |===
 |Archetype ID|Archetype Concept|Guideline
 
+|openEHR-EHR-OBSERVATION.mascc.v0
+|Febrile neutropenia MASCC score
+|https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/MASCC_risk_index/1?language=en
+
 |openEHR-EHR-OBSERVATION.prevail.v0
 |PREVAIL model for prostate cancer survival
 |https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/PREVAIL_Model_guideline/1?language=en[PREVAIL model]
@@ -201,6 +213,10 @@ Archetypes shared: 6
 |Archetype ID|Archetype Concept|Guideline
 
 |openEHR-EHR-OBSERVATION.wat.v0
+|Cornell Assessment of Pediatric Delirium (CAPD)
+|https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Cornell_Assessment_of_Pediatric_Delirium/1?language=en
+
+|openEHR-EHR-OBSERVATION.capd.v0
 |Withdrawal assessment tool (WAT-1) for pediatric withdrawal
 |https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Withdrawal_Assessment_Tool_for_pediatric_withdrawal/1?language=en[Withdrawal Assessment Tool (WAT-1) for Pediatric Withdrawal]
 
@@ -211,7 +227,7 @@ Archetypes shared: 6
 |===
 |Archetype ID|Archetype Concept|Guideline
 
-|openEHR-EHR-OBSERVATION.lefs
+|openEHR-EHR-OBSERVATION.lefs.v0
 |Lower Extremity Functional Scale (LEFS)
 |https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/guideline/LEFS?version=1&languageCode=en
 
@@ -222,7 +238,7 @@ Archetypes shared: 6
 |===
 |Archetype ID|Archetype Concept|Guideline
 
-|openEHR-EHR-OBSERVATION.basfi
+|openEHR-EHR-OBSERVATION.basfi.v0
 |Bath Ankylosing Spondylitis Functional Index (BASFI)
 |https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/BASFI_score_guideline/1?language=en
 
