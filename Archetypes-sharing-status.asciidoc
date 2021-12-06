@@ -6,7 +6,7 @@ toc::[]
 
 == Summary
 
-Archetypes ready for sharing: 51
+Archetypes ready for sharing: 56
 
 Archetypes shared: 6
 
@@ -17,6 +17,10 @@ Archetypes shared: 6
 |===
 |Archetype ID|Archetype Concept|Guideline
 
+|openEHR-EHR-OBSERVATION.cahp.v0
+|CAHP (Cardiac Arrest Hospital Prognosis) Score
+|https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/cahp_guideline/1?language=en[CAHP Score]
+
 |openEHR-EHR-OBSERVATION.detsky_cardiac_risk.v0
 |Detsky cardiac risk index
 |https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/guideline/Detsky_cardiac_risk_index?version=1&languageCode=en[Detsky cardiac risk index]
@@ -24,6 +28,10 @@ Archetypes shared: 6
 |openEHR-EHR-OBSERVATION.he_macs.v0
 |History and Electrocardiogram-only Manchester Acute Coronary Syndromes (HE-MACS)
 |https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/HE_MACS/1?language=en[HE-MACS]
+
+|openEHR-EHR-OBSERVATION.improvedd.v0
+|IMPROVEDD Risk Score for Venous Thromboembolism (VTE)
+|https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/IMPROVEDD_risk_score/1?language=en[IMPROVEDD Risk Score for VTE]
 
 |openEHR-EHR-OBSERVATION.ohfrs.v0
 |Ottawa Heart Failure Risk Scale (OHFRS)
@@ -63,9 +71,9 @@ Archetypes shared: 6
 |===
 |Archetype ID|Archetype Concept|Guideline
 
-|openEHR-EHR-OBSERVATION.rosier.v0
-|Recognition of stroke in the emergency room (ROSIER)
-|https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Recognition_of_stroke_in_the_emergency_room_ROSIER_scale/1?language=en[Recognition of Stroke in the Emergency Room ROSIER Scale]
+|openEHR-EHR-OBSERVATION.four_level_pulmonary_embolism_clinical_probability.v0
+|4-Level Pulmonary Embolism Clinical Probability Score (4PEPS)
+|https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/four_level_pulmonary_embolism_clinical_probability_score/1?language=en[4-Level Pulmonary Embolism Clinical Probability Score (4PEPS)]
 
 |openEHR-EHR-OBSERVATION.msofa.v0
 |Modified Sequential Organ Failure Assessment (mSOFA) score
@@ -82,6 +90,10 @@ Archetypes shared: 6
 |openEHR-EHR-OBSERVATION.pss_3.v0
 |Patient Safety Screener 3 (PSS-3)
 |https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/PSS_3_guideline/1?language=en[Patient Safety Screener 3 (PSS-3)]
+
+|openEHR-EHR-OBSERVATION.rosier.v0
+|Recognition of stroke in the emergency room (ROSIER)
+|https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Recognition_of_stroke_in_the_emergency_room_ROSIER_scale/1?language=en[Recognition of Stroke in the Emergency Room ROSIER Scale]
 
 |openEHR-EHR-OBSERVATION.sgarbossa.v0
 |Sgarbossa's criteria
@@ -129,6 +141,10 @@ Archetypes shared: 6
 |===
 |Archetype ID|Archetype Concept|Guideline
 
+|openEHR-EHR-OBSERVATION.fes-i_.v0
+|Falls Efficacy Scale-I (FES-I)
+|https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Falls_Efficacy_Scale_International/1?language=en[FES-I]
+
 |openEHR-EHR-OBSERVATION.norton.v0
 |Norton score for pressure ulcer risk
 |https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Norton_Score/1?language=en[Norton score]
@@ -150,6 +166,10 @@ Archetypes shared: 6
 
 |===
 |Archetype ID|Archetype Concept|Guideline
+
+|openEHR-EHR-OBSERVATION.rcvs2.v0
+|RCVS₂ Score for Reversible Cerebral Vasoconstriction Syndrome
+|https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/rcvs2_guideline/1?language=en[RCVS2 Score]
 
 |openEHR-EHR-OBSERVATION.rope.v0
 |Risk of Paradoxical Embolism (RoPE) score
