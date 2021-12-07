@@ -6,7 +6,7 @@ toc::[]
 
 == Summary
 
-Archetypes ready for sharing: 56
+Archetypes ready for sharing: 63
 
 Archetypes shared: 6
 
@@ -21,6 +21,10 @@ Archetypes shared: 6
 |CAHP (Cardiac Arrest Hospital Prognosis) Score
 |https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/cahp_guideline/1?language=en[CAHP Score]
 
+|openEHR-EHR-OBSERVATION.procam.v0
+|Cardiovascular Risk PROCAM Score
+|https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/PROCAM_score_guideline/1?language=en[PROCAM Score]
+
 |openEHR-EHR-OBSERVATION.detsky_cardiac_risk.v0
 |Detsky cardiac risk index
 |https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/guideline/Detsky_cardiac_risk_index?version=1&languageCode=en[Detsky cardiac risk index]
@@ -28,6 +32,10 @@ Archetypes shared: 6
 |openEHR-EHR-OBSERVATION.he_macs.v0
 |History and Electrocardiogram-only Manchester Acute Coronary Syndromes (HE-MACS)
 |https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/HE_MACS/1?language=en[HE-MACS]
+
+|openEHR-EHR-OBSERVATION.improve_risk_for_vte.v0
+|IMPROVE Risk Score for Venous Thromboembolism (VTE)
+|https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/IMPROVE_Risk_Score_VTE_guideline/1?language=en[IMPROVE Risk Score for VTE]
 
 |openEHR-EHR-OBSERVATION.improvedd.v0
 |IMPROVEDD Risk Score for Venous Thromboembolism (VTE)
@@ -213,7 +221,7 @@ Archetypes shared: 6
 |===
 |Archetype ID|Archetype Concept|Guideline
 
-openEHR-EHR-OBSERVATION.acr_ti_rads.v0
+|openEHR-EHR-OBSERVATION.acr_ti_rads.v0
 |ACR TI-RADS Calculator for Thyroid Nodules
 |https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/ACR_TI-RADS_calculator/1?language=en[ACR TI-RADS Calculator for Thyroid Nodules]
 
@@ -248,9 +256,24 @@ openEHR-EHR-OBSERVATION.acr_ti_rads.v0
 |Cornell Assessment of Pediatric Delirium (CAPD)
 |https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Cornell_Assessment_of_Pediatric_Delirium/1?language=en[Cornell Assessment of Pediatric Delirium (CAPD)]
 
+|openEHR-EHR-OBSERVATION.thompson.v0
+|Thompson Score for Hypoxic Ischaemic Encephalopathy (HIE)
+|https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Thompson_score/1?language=en[Thompson score]
+
 |openEHR-EHR-OBSERVATION.wat.v0
 |Withdrawal assessment tool (WAT-1) for pediatric withdrawal
 |https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Withdrawal_Assessment_Tool_for_pediatric_withdrawal/1?language=en[Withdrawal Assessment Tool (WAT-1) for Pediatric Withdrawal]
+
+|===
+
+=== Pharmacology
+
+|===
+|Archetype ID|Archetype Concept|Guideline
+
+|openEHR-EHR-OBSERVATION.warfarin_bleeding_risk.v0
+|Warfarin Bleeding Risk Score
+|https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Warfarin_Bleeding_Risk_Score_guideline/1?language=en[Warfarin Bleeding Risk Score]
 
 |===
 
@@ -259,9 +282,21 @@ openEHR-EHR-OBSERVATION.acr_ti_rads.v0
 |===
 |Archetype ID|Archetype Concept|Guideline
 
+|openEHR-EHR-OBSERVATION.fss.v0
+|Fatigue Severity Scale (FSS)
+|https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Fatigue_Severity_Scale_FSS_guideline/1?language=en[Fatigue Severity Scale (FSS)]
+
 |openEHR-EHR-OBSERVATION.lefs.v0
 |Lower Extremity Functional Scale (LEFS)
 |https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/guideline/LEFS?version=1&languageCode=en[Lower Extremity Functional Scale (LEFS)]
+
+|openEHR-EHR-OBSERVATION.morse_fall.v0
+|Morse Fall Scale
+|https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/Morse_Fall_Scale_guideline/1?language=en[Morse Fall Scale]
+
+|openEHR-EHR-OBSERVATION.uefi.v0
+|Upper Extremity Functional Index (UEFI)
+|https://development.cds-platform.com/ckm/clinical-knowledge-manager/demo/view/UEFI_guideline/1?language=en[Upper Extremity Functional Index (UEFI)]
 
 |===
 
